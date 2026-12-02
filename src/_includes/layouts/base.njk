@@ -6,7 +6,7 @@
     <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ description or site.description }}">
     {% if tags and ("posts" in tags) %}
-    {% set shareTitle = title %}
+    {% set shareTitle = ogTitle or title %}
     {% set shareDescription = description or site.description %}
     {% set shareUrl = page.url | siteUrl %}
     {% set shareImagePath = "" %}
