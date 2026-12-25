@@ -1,0 +1,1901 @@
+{
+  "module_id": "module-02",
+  "snapshot_label": "4Q 2026 Market & Filing Snapshot",
+  "as_of": "2026-12-25",
+  "refresh_cadence": "Refresh when the listed 10-Qs and 10-Ks, the Federal Reserve Financial Stability Report, or the CoreWeave and SpaceX facility documents update. Edit tools/build_data.py and regenerate; do not re-render the four chapter videos unless the structural mechanism changes.",
+  "metrics": [
+    {
+      "id": "m02-01",
+      "figure": "Fed: leases not yet commenced",
+      "value": "> $1 trillion",
+      "basis": "Undiscounted; seven firms: Alphabet, Amazon, Meta, Microsoft, Oracle, Broadcom, Nvidia",
+      "as_of": "2026:Q2",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "used_in": "V1.1, V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-02",
+      "figure": "Fed: take-or-pay contracts and residual value guarantees",
+      "value": "> $2 trillion",
+      "basis": "Undiscounted; same seven firms",
+      "as_of": "2026:Q2",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "used_in": "V1.1, Brief, Web",
+      "required_label": "Undiscounted",
+      "status": "verified"
+    },
+    {
+      "id": "m02-03",
+      "figure": "Fed: potential maximum nominal value of other obligations",
+      "value": "> $3 trillion",
+      "basis": "Barr, citing the Financial Stability Report",
+      "as_of": "Nov 16, 2026",
+      "source_ids": [
+        "S24"
+      ],
+      "used_in": "V1.1",
+      "required_label": "Maximum nominal value",
+      "status": "verified"
+    },
+    {
+      "id": "m02-04",
+      "figure": "Fed: advanced computing-related debt issuance",
+      "value": "> $680 billion by October 2026, from $130 billion in 2023",
+      "basis": "Public deals and trackable Rule 144A; excludes Section 4(a)(2) placements",
+      "as_of": "October 2026",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "used_in": "V1.1, Brief",
+      "required_label": "Debt issuance; separate from other obligations",
+      "status": "verified"
+    },
+    {
+      "id": "m02-05",
+      "figure": "Microsoft leases not yet commenced",
+      "value": "$364.6B",
+      "basis": "Starts FY2027-FY2034; terms 1-20 years; some subject to conditions",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S01"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-06",
+      "figure": "Meta leases not yet commenced",
+      "value": "$355.73B",
+      "basis": "Starts rest of 2026-2036; terms more than 1 to 30 years",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S02"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-07",
+      "figure": "Amazon leases not yet commenced",
+      "value": "$164.922B ($164,922M)",
+      "basis": "Commitments table",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S04"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-08",
+      "figure": "Alphabet leases not yet commenced",
+      "value": "$130.5B",
+      "basis": "Starts 2026-2031; terms 1-26 years",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S03"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-09",
+      "figure": "Oracle additional lease commitments",
+      "value": "$263B",
+      "basis": "Starts Q3 FY2027-FY2029; terms 15-19 years; not on the balance sheet",
+      "as_of": "Nov 30, 2026",
+      "source_ids": [
+        "S05"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-10",
+      "figure": "CoreWeave leases not yet commenced",
+      "value": "$47.4B",
+      "basis": "Starts 2026-2029; terms 7-17 years; excluded from the derived sum",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S06"
+      ],
+      "used_in": "V1.4, Brief, Web",
+      "required_label": "Undiscounted; not yet commenced",
+      "status": "verified"
+    },
+    {
+      "id": "m02-11",
+      "figure": "Microsoft operating cash flow and capex line",
+      "value": "$58,000M; $39,367M",
+      "basis": "Additions to property and equipment",
+      "as_of": "3 months to Sep 30, 2026",
+      "source_ids": [
+        "S01"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-12",
+      "figure": "Alphabet operating cash flow and capex line",
+      "value": "$127,149M; $131,953M",
+      "basis": "Purchases of property and equipment",
+      "as_of": "9 months to Sep 30, 2026",
+      "source_ids": [
+        "S03"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-13",
+      "figure": "Amazon operating cash flow and capex line",
+      "value": "$113,841M; $175,670M",
+      "basis": "Purchases of property and equipment",
+      "as_of": "9 months to Sep 30, 2026",
+      "source_ids": [
+        "S04"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-14",
+      "figure": "Meta operating cash flow and capex line",
+      "value": "$96,873M; $83,055M",
+      "basis": "Purchases of property and equipment; excludes finance-lease principal",
+      "as_of": "9 months to Sep 30, 2026",
+      "source_ids": [
+        "S02"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-15",
+      "figure": "Oracle operating cash flow and capex line",
+      "value": "$29,510M; $59,324M",
+      "basis": "Capital expenditures",
+      "as_of": "6 months to Nov 30, 2026",
+      "source_ids": [
+        "S05"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-16",
+      "figure": "CoreWeave operating cash flow and capex line",
+      "value": "$5,638M; $23,558M",
+      "basis": "Purchases of property and equipment, including capitalized internal-use software",
+      "as_of": "9 months to Sep 30, 2026",
+      "source_ids": [
+        "S06"
+      ],
+      "used_in": "Brief",
+      "required_label": "Period and capex definition differ by company",
+      "status": "verified"
+    },
+    {
+      "id": "m02-17",
+      "figure": "CoreWeave DDTL 5.5 size",
+      "value": "$2.6 billion",
+      "basis": "Delayed draw term loan",
+      "as_of": "Aug 7, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-18",
+      "figure": "CoreWeave DDTL 5.5 margin",
+      "value": "Term SOFR + 550 bp (5.50%)",
+      "basis": "0.00% floor",
+      "as_of": "Aug 7, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "Margin, not yield",
+      "status": "verified"
+    },
+    {
+      "id": "m02-19",
+      "figure": "CoreWeave DDTL 5.5 parent support",
+      "value": "Unconditional parent guarantee",
+      "basis": "All obligations",
+      "as_of": "Aug 7, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-20",
+      "figure": "CoreWeave DDTL 5.5 minimum DSCR",
+      "value": "1.35x",
+      "basis": "Covenant",
+      "as_of": "Aug 7, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-21",
+      "figure": "CoreWeave DDTL 4.5 size",
+      "value": "$4.347 billion",
+      "basis": "Borrower: CoreWeave Financing DDTL IV-V, LLC",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S08"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-22",
+      "figure": "CoreWeave DDTL 4.5 margin",
+      "value": "SOFR + 300 bp (3.00%)",
+      "basis": "Daily compounded SOFR; 0.00% floor",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "used_in": "V2.1, Brief, Web",
+      "required_label": "Margin, not yield",
+      "status": "verified"
+    },
+    {
+      "id": "m02-23",
+      "figure": "CoreWeave DDTL 4.5 implied yield",
+      "value": "7.4%",
+      "basis": "Based on 1-month SOFR at pricing; includes OID",
+      "as_of": "Dec 14, 2026",
+      "source_ids": [
+        "S09"
+      ],
+      "used_in": "V2.3, V3.4, Brief, P2, P4, Web",
+      "required_label": "Includes OID",
+      "status": "verified"
+    },
+    {
+      "id": "m02-24",
+      "figure": "CoreWeave DDTL 4.5 maturity",
+      "value": "Dec 11, 2032",
+      "basis": "Final maturity",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S08"
+      ],
+      "used_in": "V2.3, Brief",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-25",
+      "figure": "CoreWeave DDTL 4.5 ratings",
+      "value": "A- (Fitch) / Baa1 (Moody's) / A (low) (DBRS)",
+      "basis": "Per CoreWeave release; DBRS confirmed at source",
+      "as_of": "Dec 14, 2026",
+      "source_ids": [
+        "S09",
+        "S17"
+      ],
+      "used_in": "V2.3, Brief",
+      "required_label": "Facility ratings, not sponsor ratings",
+      "status": "verified"
+    },
+    {
+      "id": "m02-26",
+      "figure": "CoreWeave DDTL 4.5 parent support",
+      "value": "Limited guarantee of specified bad acts",
+      "basis": "Schedule 1: actual fraud; willful misconduct causing material physical damage or waste; misappropriation of collateral; voluntary or consented bankruptcy",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S08",
+        "S11"
+      ],
+      "used_in": "V2.1, V2.2, Brief, P5, Web",
+      "required_label": "Limited recourse",
+      "status": "verified"
+    },
+    {
+      "id": "m02-27",
+      "figure": "CoreWeave DDTL 4.5 minimum DSCR",
+      "value": "1.15x",
+      "basis": "Covenant, tested over three fiscal months",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S10"
+      ],
+      "used_in": "V2.1, Brief, P2, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-28",
+      "figure": "CoreWeave DDTL 4.5 entity covenants",
+      "value": "At least one independent manager; separateness covenants",
+      "basis": "Credit agreement sections 5.13-5.14",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S10"
+      ],
+      "used_in": "V2.2, V4.2",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-29",
+      "figure": "DBRS sizing of DDTL 4.5",
+      "value": "1.20x DSCR",
+      "basis": "Debt and equity sizing",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S17"
+      ],
+      "used_in": "Brief",
+      "required_label": "Rating-agency sizing case",
+      "status": "verified"
+    },
+    {
+      "id": "m02-30",
+      "figure": "DBRS on repayment and sponsor insolvency",
+      "value": "Fully amortizes; no refinancing or releasing risk; no cross-default to CoreWeave's insolvency",
+      "basis": "Contract counterparty is Meta",
+      "as_of": "Dec 11, 2026",
+      "source_ids": [
+        "S17"
+      ],
+      "used_in": "V2.2, V4.4, Brief, P4",
+      "required_label": "DBRS assessment",
+      "status": "verified"
+    },
+    {
+      "id": "m02-31",
+      "figure": "CoreWeave non-recourse debt, net",
+      "value": "$5,273M",
+      "basis": "Consolidated. Predates DDTL 4.5. Includes equipment and software-vendor financing",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S06"
+      ],
+      "used_in": "V2.4, Brief, Web",
+      "required_label": "On CoreWeave's consolidated balance sheet",
+      "status": "verified"
+    },
+    {
+      "id": "m02-32",
+      "figure": "CoreWeave consolidation of financing SPVs",
+      "value": "Consolidated",
+      "basis": "\"bankruptcy-remote, special-purpose consolidated subsidiaries\"",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S06"
+      ],
+      "used_in": "V2.4, Brief, P5, Web",
+      "required_label": "Consolidated",
+      "status": "verified"
+    },
+    {
+      "id": "m02-33",
+      "figure": "SpaceX master lease, equipment price",
+      "value": "Up to about $51.3B",
+      "basis": "If all equipment is acquired",
+      "as_of": "Dec 1, 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V2.5, Brief",
+      "required_label": "Up to; approximate",
+      "status": "verified"
+    },
+    {
+      "id": "m02-34",
+      "figure": "SpaceX master lease, initial rent",
+      "value": "15% of each tranche; about $7.7B in total",
+      "basis": "Paid before each tranche is acquired",
+      "as_of": "Dec 1, 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V2.5, Brief",
+      "required_label": "Approximate",
+      "status": "verified"
+    },
+    {
+      "id": "m02-35",
+      "figure": "SpaceX master lease, financed cost",
+      "value": "About $43.6B",
+      "basis": "Repaid through quarterly rent over schedules of about five years",
+      "as_of": "Dec 1, 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V2.5, Brief, Web",
+      "required_label": "Approximate",
+      "status": "verified"
+    },
+    {
+      "id": "m02-36",
+      "figure": "SpaceX master lease, weighted-average rate",
+      "value": "About 8.28%",
+      "basis": "Interest component of rent",
+      "as_of": "Dec 1, 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V2.5, Brief, Web",
+      "required_label": "Approximate",
+      "status": "verified"
+    },
+    {
+      "id": "m02-37",
+      "figure": "SpaceX master lease, purchase option",
+      "value": "Nominal consideration once all amounts are paid",
+      "basis": "End of each lease",
+      "as_of": "Dec 1, 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V2.5, Brief",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-38",
+      "figure": "Saturn Funding Trust senior secured notes",
+      "value": "About $27.2B, preliminary A-",
+      "basis": "Class A-2 and A-3",
+      "as_of": "Nov 16, 2026",
+      "source_ids": [
+        "S16"
+      ],
+      "used_in": "V2.6, Brief",
+      "required_label": "Preliminary KBRA rating",
+      "status": "verified"
+    },
+    {
+      "id": "m02-39",
+      "figure": "Saturn Funding Trust subordinated secured notes",
+      "value": "$2.4B, preliminary A-",
+      "basis": "Class B",
+      "as_of": "Nov 16, 2026",
+      "source_ids": [
+        "S16"
+      ],
+      "used_in": "V2.6, Brief",
+      "required_label": "Preliminary KBRA rating",
+      "status": "verified"
+    },
+    {
+      "id": "m02-40",
+      "figure": "Saturn lease terms",
+      "value": "Triple-net, hell-or-high-water, about five years",
+      "basis": "Obligations \"absolute and unconditional\"",
+      "as_of": "Nov 16, 2026",
+      "source_ids": [
+        "S16"
+      ],
+      "used_in": "V2.6, Brief",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-41",
+      "figure": "Broadcom RVG, October 2026 SPE",
+      "value": "72.5% of lease outstanding less rack value; $43B cap",
+      "basis": "Pays only if the lessee defaults and rack value is below the remaining obligation",
+      "as_of": "Nov 1, 2026",
+      "source_ids": [
+        "S19"
+      ],
+      "used_in": "V3.2, Brief, Web",
+      "required_label": "Maximum exposure, not a recognized liability",
+      "status": "verified"
+    },
+    {
+      "id": "m02-42",
+      "figure": "Broadcom RVG, June 2026 leasing entity",
+      "value": "85% of lease outstanding less rack value; $29B cap",
+      "basis": "Same two conditions",
+      "as_of": "Nov 1, 2026",
+      "source_ids": [
+        "S19"
+      ],
+      "used_in": "V3.2, Brief, Web",
+      "required_label": "Maximum exposure, not a recognized liability",
+      "status": "verified"
+    },
+    {
+      "id": "m02-43",
+      "figure": "Meta maximum residual value guarantees",
+      "value": "$41,493M; $0 liability recorded",
+      "basis": "Louisiana and Texas ventures. Applies if Meta ends or does not renew a lease and other conditions are met",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S02"
+      ],
+      "used_in": "V3.3, Brief, Web",
+      "required_label": "Maximum exposure, not a recognized liability",
+      "status": "verified"
+    },
+    {
+      "id": "m02-44",
+      "figure": "Nvidia maximum gross guarantee exposure",
+      "value": "$118.0B; $0 paid to date",
+      "basis": "Classified as credit derivatives",
+      "as_of": "Oct 25, 2026",
+      "source_ids": [
+        "S18"
+      ],
+      "used_in": "V3.3, Brief, Web",
+      "required_label": "Maximum exposure, not a recognized liability",
+      "status": "verified"
+    },
+    {
+      "id": "m02-45",
+      "figure": "Alphabet credit derivative notional",
+      "value": "$48,012M",
+      "basis": "May include credit derivatives other than data-center backstops",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S03"
+      ],
+      "used_in": "V3.3, Brief, Web",
+      "required_label": "Notional; not all data-center backstops",
+      "status": "verified"
+    },
+    {
+      "id": "m02-46",
+      "figure": "Alphabet credit derivative liability",
+      "value": "$606M",
+      "basis": "Fair value",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S03"
+      ],
+      "used_in": "V3.3, Brief, Web",
+      "required_label": "Fair value",
+      "status": "verified"
+    },
+    {
+      "id": "m02-47",
+      "figure": "Amazon server life",
+      "value": "5 years, from 6",
+      "basis": "Subset of servers and networking equipment; effective Jan 1, 2025",
+      "as_of": "FY2025",
+      "source_ids": [
+        "S29"
+      ],
+      "used_in": "V3.1",
+      "required_label": "Accounting estimate, not a resale value",
+      "status": "verified"
+    },
+    {
+      "id": "m02-48",
+      "figure": "Meta server life",
+      "value": "5.5 years",
+      "basis": "Most servers and network assets; effective Jan 1, 2025",
+      "as_of": "FY2025",
+      "source_ids": [
+        "S30"
+      ],
+      "used_in": "V3.1",
+      "required_label": "Accounting estimate, not a resale value",
+      "status": "verified"
+    },
+    {
+      "id": "m02-49",
+      "figure": "Alphabet server life",
+      "value": "6 years",
+      "basis": "Servers and network equipment, generally",
+      "as_of": "FY2025",
+      "source_ids": [
+        "S28"
+      ],
+      "used_in": "V3.1",
+      "required_label": "Accounting estimate, not a resale value",
+      "status": "verified"
+    },
+    {
+      "id": "m02-50",
+      "figure": "FOMC staff on correlation",
+      "value": "Off-balance-sheet leasing commitments and circular financing could amplify losses",
+      "basis": "Staff statement",
+      "as_of": "Oct 27-28, 2026",
+      "source_ids": [
+        "S22"
+      ],
+      "used_in": "V4.5, Brief",
+      "required_label": "October 2026 minutes",
+      "status": "verified"
+    },
+    {
+      "id": "m02-51",
+      "figure": "DDTL 4.5 order book",
+      "value": "> $10 billion",
+      "basis": "Press report citing people familiar",
+      "as_of": "Dec 3, 2026",
+      "source_ids": [
+        "R01"
+      ],
+      "used_in": "V2.3",
+      "required_label": "REPORTED BY Bloomberg",
+      "status": "verified"
+    },
+    {
+      "id": "m02-52",
+      "figure": "ASC 842 recognition rule",
+      "value": "Recognize at commencement",
+      "basis": "ASC 842-20-25-1",
+      "as_of": "Current",
+      "source_ids": [
+        "S25",
+        "A03"
+      ],
+      "used_in": "V1.2, Brief, P1, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-53",
+      "figure": "ASC 842 disclosure rule",
+      "value": "Disclose leases not yet commenced",
+      "basis": "ASC 842-20-50-3(b)",
+      "as_of": "Current",
+      "source_ids": [
+        "S25",
+        "A01"
+      ],
+      "used_in": "V1.3, Brief, P1, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-54",
+      "figure": "ASC 810 VIE test",
+      "value": "Power over key activities plus potentially significant losses or benefits",
+      "basis": "Variable interest entity model",
+      "as_of": "Current",
+      "source_ids": [
+        "A04"
+      ],
+      "used_in": "V2.4, Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-55",
+      "figure": "ASC 460 disclosure rule",
+      "value": "Maximum potential payments, undiscounted, not reduced for recoveries",
+      "basis": "Carrying amount disclosed separately",
+      "as_of": "Current",
+      "source_ids": [
+        "A02"
+      ],
+      "used_in": "Brief, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-56",
+      "figure": "Section 365(d)(5) performance date",
+      "value": "Obligations first arising from or after 60 days after the order for relief",
+      "basis": "Unexpired personal-property leases in chapter 11",
+      "as_of": "Current",
+      "source_ids": [
+        "S26"
+      ],
+      "used_in": "V4.3, P5, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-57",
+      "figure": "Section 365(g)",
+      "value": "Rejection constitutes a breach",
+      "basis": "Subject to (h)(2) and (i)(2)",
+      "as_of": "Current",
+      "source_ids": [
+        "S26"
+      ],
+      "used_in": "V4.3, Brief, P5, Web",
+      "required_label": "None",
+      "status": "verified"
+    },
+    {
+      "id": "m02-58",
+      "figure": "Section 541(a)",
+      "value": "Estate comprises the debtor's legal and equitable interests in property",
+      "basis": "At commencement of the case",
+      "as_of": "Current",
+      "source_ids": [
+        "S27"
+      ],
+      "used_in": "V4.1, Brief, P5, Web",
+      "required_label": "None",
+      "status": "verified"
+    }
+  ],
+  "derived": [
+    {
+      "id": "d02-01",
+      "figure": "Sum of five hyperscalers' leases not yet commenced",
+      "value": "$1,278.75B",
+      "basis": "364.6 + 355.73 + 164.922 + 130.5 + 263 = 1,278.752",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "used_in": "V1.4, Brief, P1, Web",
+      "required_label": "DERIVED. Dates and company sets differ from the Fed's > $1 trillion figure",
+      "status": "derived"
+    },
+    {
+      "id": "d02-02",
+      "figure": "Microsoft share of the derived sum",
+      "value": "28.51%",
+      "basis": "364.6 / 1,278.752",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "used_in": "P1",
+      "required_label": "DERIVED",
+      "status": "derived"
+    },
+    {
+      "id": "d02-03",
+      "figure": "CoreWeave margin difference, DDTL 5.5 less DDTL 4.5",
+      "value": "250 bp",
+      "basis": "550 bp - 300 bp",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S08",
+        "S12"
+      ],
+      "used_in": "V2.1, Brief",
+      "required_label": "DERIVED. Contracts, maturities and recourse differ",
+      "status": "derived"
+    },
+    {
+      "id": "d02-04",
+      "figure": "SpaceX initial rent cross-check",
+      "value": "$7.695B",
+      "basis": "15% x $51.3B",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "Brief",
+      "required_label": "DERIVED",
+      "status": "derived"
+    },
+    {
+      "id": "d02-05",
+      "figure": "SpaceX financed cost cross-check",
+      "value": "$43.605B",
+      "basis": "$51.3B - $7.695B",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "Brief",
+      "required_label": "DERIVED",
+      "status": "derived"
+    },
+    {
+      "id": "d02-06",
+      "figure": "Operating cash flow less capex line",
+      "value": "Microsoft $18,633M; Alphabet −$4,804M; Amazon −$61,829M; Meta $13,818M; Oracle −$29,814M; CoreWeave −$17,920M",
+      "basis": "Operating cash flow - capex line, by company",
+      "as_of": "Inputs as filed",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "used_in": "Brief",
+      "required_label": "DERIVED. Periods and definitions differ",
+      "status": "derived"
+    }
+  ],
+  "illustrative": [
+    {
+      "id": "i02-01",
+      "figure": "Base inputs: cost and debt",
+      "value": "GPU cost $5,000M ($5 billion); advance rate 80%; debt $4,000M ($4.0 billion)",
+      "basis": "D0 = a x C",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, V3.5, Brief, P2, P4",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-02",
+      "figure": "Base inputs: loan",
+      "value": "Six-year level amortization at 7.4%",
+      "basis": "Rate anchored to m02-23; term is a teaching assumption",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, Brief, P2, P4, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-03",
+      "figure": "Base inputs: sponsor comparison yield",
+      "value": "15.0% (15%)",
+      "basis": "Teaching assumption, not a market quote",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P2, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-04",
+      "figure": "Base inputs: depreciation",
+      "value": "Declining balance, 30% per year; alternate straight-line over 6 years",
+      "basis": "V(t) = C x (1 - d)^t",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.5, P2, P4, P5, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-05",
+      "figure": "Base inputs: contract cash",
+      "value": "$1,000M ($1 billion) per year for 6 years",
+      "basis": "Teaching assumption",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P1, P2, P4",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-06",
+      "figure": "Base inputs: guarantee",
+      "value": "Percentage 72.5% (alternate 85%); cap $600M (alternate $200M)",
+      "basis": "Broadcom-style formula",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V4.5, P3, P5",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-07",
+      "figure": "Base inputs: stressed sale",
+      "value": "25% distress discount; 5% operator drag",
+      "basis": "Proceeds = V(t) x (1 - h - drag)",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.6, P3, P4, P5",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-08",
+      "figure": "Spread gap",
+      "value": "760 bp",
+      "basis": "(15.0% - 7.4%) x 10,000",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P2",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-09",
+      "figure": "First-year interest saving",
+      "value": "$304.00M ($304M)",
+      "basis": "760 bp x $4,000M",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P2",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-10",
+      "figure": "Annual debt service",
+      "value": "$849.57M",
+      "basis": "D0 x r / (1 - (1 + r)^-n)",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P2, P4, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-11",
+      "figure": "Contract DSCR",
+      "value": "1.18x",
+      "basis": "1,000 / 849.57",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.4, P2, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-12",
+      "figure": "Year-3 debt, GPU value and LTV",
+      "value": "$2,213.36M; $1,715.00M; 1.29x",
+      "basis": "B(3); V(3); B / V",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.5, V3.6, Brief, P3, P5, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-13",
+      "figure": "Test vector V1: Base performing, year 3",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; RVG $0.00M; recovery $2,213.36M; loss $0.00M; recovery rate 100.0%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-14",
+      "figure": "Test vector V2: GPU stress at year 3, declining 30%/yr, 25% distress sale haircut; RVG double trigger NOT met",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,286.25M; RVG $0.00M; recovery $1,286.25M; loss $927.11M; recovery rate 58.1%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-15",
+      "figure": "Test vector V3: Offtaker default at year 3, RVG pays",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,286.25M; RVG $318.43M; recovery $1,604.68M; loss $608.67M; recovery rate 72.5%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-16",
+      "figure": "Test vector V4: Operator Chapter 11 at year 3, extra 5% operator drag, RVG pays on shortfall",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,200.50M; RVG $404.18M; recovery $1,604.68M; loss $608.67M; recovery rate 72.5%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-17",
+      "figure": "Test vector V5: Offtaker default at year 5 (late, debt mostly amortized)",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $791.04M; V(t) $840.35M; LTV 0.94x; DSCR 1.18x; first-year saving $304.00M; proceeds $630.26M; RVG $0.00M; recovery $630.26M; loss $160.77M; recovery rate 79.7%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-18",
+      "figure": "Test vector V6: Offtaker default at year 3, RVG cap cut to 200",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,286.25M; RVG $200.00M; recovery $1,486.25M; loss $727.11M; recovery rate 67.1%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-19",
+      "figure": "Test vector V7: Offtake term 4 < loan term 6, performing: refinancing/residual gap",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; RVG $0.00M; recovery $2,213.36M; loss $0.00M; recovery rate 100.0%; offtake gap 2 years, balance at offtake end $1,527.57M",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-20",
+      "figure": "Test vector V8: Straight-line 6-year depreciation, offtaker default at year 3",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $2,500.00M; LTV 0.89x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,875.00M; RVG $0.00M; recovery $1,875.00M; loss $338.36M; recovery rate 84.7%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-21",
+      "figure": "Test vector V9: Higher advance rate 90%, offtaker default at year 2",
+      "value": "D0 $4,500.00M; P $955.77M; B(t) $3,208.37M; V(t) $2,450.00M; LTV 1.31x; DSCR 1.05x; first-year saving $342.00M; proceeds $1,837.50M; RVG $488.57M; recovery $2,326.07M; loss $882.30M; recovery rate 72.5%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-22",
+      "figure": "Test vector V10: Offtaker default at year 3, RVG percentage 85% (Broadcom June-2026 style formula, illustrative use)",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $2,213.36M; V(t) $1,715.00M; LTV 1.29x; DSCR 1.18x; first-year saving $304.00M; proceeds $1,286.25M; RVG $595.10M; recovery $1,881.35M; loss $332.00M; recovery rate 85.0%",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-23",
+      "figure": "Test vector V11: Offtaker default at maturity year 6: balance zero",
+      "value": "D0 $4,000.00M; P $849.57M; B(t) $0.00M; V(t) $588.24M; LTV 0.00x; DSCR 1.18x; first-year saving $304.00M; proceeds $441.18M; RVG $0.00M; recovery $0.00M; loss $0.00M; recovery rate n/a",
+      "basis": "model/test-vectors.json",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-24",
+      "figure": "Loss borne by lenders under the formula",
+      "value": "27.5% of debt; recovery fixed at 72.5% while the cap does not bind",
+      "basis": "1 - 72.5%",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.6, P3, P4, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-25",
+      "figure": "Guarantee trigger value, default against no default",
+      "value": "$318.43M",
+      "basis": "927.11 - 608.67, equal to the V3 guarantee payment before rounding",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "V3.6, V3.7, V4.5, Brief, P3, P5, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-26",
+      "figure": "Problem 1: lease payments",
+      "value": "15 payments of $1,000M; 6% discount rate; undiscounted $15,000M",
+      "basis": "Stem inputs",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P1",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-27",
+      "figure": "Problem 1: present value at commencement",
+      "value": "$9,712.25M; 64.75% of undiscounted",
+      "basis": "1,000 x (1 - 1.06^-15) / 0.06",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P1",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-28",
+      "figure": "Problem 1: imputed interest",
+      "value": "$5,287.75M",
+      "basis": "15,000 - 9,712.25",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P1",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-29",
+      "figure": "Problem 1: present value of the year-15 payment",
+      "value": "$417.27M",
+      "basis": "1,000 / 1.06^15",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P1",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-30",
+      "figure": "Problem 2: annuity factor",
+      "value": "4.7082",
+      "basis": "(1 - 1.074^-6) / 0.074",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P2",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-31",
+      "figure": "Problem 2: minimum contract cash and headroom",
+      "value": "$977.01M; $22.99M; 2.30%",
+      "basis": "1.15 x 849.57; 1,000 - 977.01",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P2",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-32",
+      "figure": "Problem 2: fall in contract cash before a missed payment",
+      "value": "$150.43M",
+      "basis": "1,000 - 849.57",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P2",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-33",
+      "figure": "Problem 3: modeled GPU value at which the guarantee pays zero",
+      "value": "$2,139.58M",
+      "basis": "1,604.68 / 0.75",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P3",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-34",
+      "figure": "Problem 4: contract ends after year 4",
+      "value": "Balance $1,527.57M; GPU value $1,200.50M; LTV 1.27x",
+      "basis": "B(4); 5,000 x 0.70^4",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P4, Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-35",
+      "figure": "Problem 4: sale after contract end",
+      "value": "Proceeds $900.38M; loss $627.19M; recovery 58.94%",
+      "basis": "1,200.50 x 0.75; 1,527.57 - 900.38",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P4",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-36",
+      "figure": "Problem 4: replacement contract",
+      "value": "84.96% of original contract cash at 1.00x",
+      "basis": "849.57 / 1,000",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P4",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-37",
+      "figure": "Problem 5: operator drag borne by the guarantor",
+      "value": "$85.75M",
+      "basis": "404.18 - 318.43",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P5",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-38",
+      "figure": "Problem 5: timeline",
+      "value": "Rent due days 30, 60 and 90; rejection on day 100; eight months of cash sweeps",
+      "basis": "Stem inputs",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "P5",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    },
+    {
+      "id": "i02-39",
+      "figure": "Calculator input limits",
+      "value": "GPU cost 100-50,000; advance 10%-100%; loan and offtake terms 1-10 years; loan rate 0%-20%; sponsor yield 0%-30%; contract cash 0-20,000; decline 0%-90%; useful life 1-15 years; distress discount 0%-90%; operator drag 0%-10%; guarantee 0%-100%; cap 0-50,000; steps of 0.1% (rates), 0.5% (guarantee), 1% (other percentages), 100 (GPU cost) and 10 (cash, cap)",
+      "basis": "Interface limits, not market ranges. USD millions where unmarked",
+      "as_of": "Teaching model",
+      "source_ids": [],
+      "used_in": "Web",
+      "required_label": "ILLUSTRATIVE",
+      "status": "illustrative"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "document": "Microsoft Form 10-Q",
+      "links": [
+        {
+          "label": "Microsoft Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        }
+      ],
+      "date": "Oct 28, 2026",
+      "anchors": "Leases not yet commenced; operating cash flow; additions to property and equipment",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S02",
+      "document": "Meta Form 10-Q",
+      "links": [
+        {
+          "label": "Meta Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+        }
+      ],
+      "date": "Oct 22, 2026",
+      "anchors": "Leases not yet commenced; venture residual value guarantees; maximum exposure table; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S03",
+      "document": "Alphabet Form 10-Q",
+      "links": [
+        {
+          "label": "Alphabet Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+        }
+      ],
+      "date": "Oct 29, 2026",
+      "anchors": "Leases not yet commenced; data-center backstops as credit derivatives; notional and fair value; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S04",
+      "document": "Amazon Form 10-Q",
+      "links": [
+        {
+          "label": "Amazon Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ],
+      "date": "Oct 30, 2026",
+      "anchors": "Commitments table, leases not yet commenced; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S05",
+      "document": "Oracle Form 10-Q",
+      "links": [
+        {
+          "label": "Oracle Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      ],
+      "date": "Dec 15, 2026",
+      "anchors": "Additional lease commitments not on the balance sheet; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S06",
+      "document": "CoreWeave Form 10-Q",
+      "links": [
+        {
+          "label": "CoreWeave Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+        }
+      ],
+      "date": "Nov 12, 2026",
+      "anchors": "Consolidated bankruptcy-remote subsidiaries; recourse and non-recourse debt; leases not yet commenced; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S07",
+      "document": "CoreWeave Form 10-K",
+      "links": [
+        {
+          "label": "CoreWeave Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        }
+      ],
+      "date": "Mar 2, 2026",
+      "anchors": "Take-or-pay customer contracts; technology equipment life. Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S08",
+      "document": "CoreWeave Form 8-K, DDTL 4.5",
+      "links": [
+        {
+          "label": "CoreWeave Form 8-K, DDTL 4.5",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Size, margin, maturity, limited guarantee",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S09",
+      "document": "CoreWeave press release, Ex. 99.1",
+      "links": [
+        {
+          "label": "CoreWeave press release, Ex. 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Ratings, implied yield, non-recourse description",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S10",
+      "document": "DDTL 4.5 credit agreement, Ex. 10.1",
+      "links": [
+        {
+          "label": "DDTL 4.5 credit agreement, Ex. 10.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Sections 5.13-5.14 separateness; independent manager; minimum DSCR",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S11",
+      "document": "DDTL 4.5 limited guarantee, Ex. 10.2",
+      "links": [
+        {
+          "label": "DDTL 4.5 limited guarantee, Ex. 10.2",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex102lg.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Schedule 1, guaranteed bad acts",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S12",
+      "document": "CoreWeave Form 8-K, DDTL 5.5",
+      "links": [
+        {
+          "label": "CoreWeave Form 8-K, DDTL 5.5",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm"
+        }
+      ],
+      "date": "Aug 10, 2026",
+      "anchors": "Size, margin, unconditional parent guarantee, minimum DSCR",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S13",
+      "document": "SpaceX Form 8-K, lease commitment",
+      "links": [
+        {
+          "label": "SpaceX Form 8-K, lease commitment",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+        }
+      ],
+      "date": "Oct 26, 2026",
+      "anchors": "Commitment letter. Background only; superseded by S14 terms",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S14",
+      "document": "SpaceX Form 8-K, master equipment lease",
+      "links": [
+        {
+          "label": "SpaceX Form 8-K, master equipment lease",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+        }
+      ],
+      "date": "Dec 4, 2026",
+      "anchors": "Equipment price, initial rent, financed cost, rate, nominal purchase option",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S15",
+      "document": "Apollo press release, SpaceX GPU financing",
+      "links": [
+        {
+          "label": "Apollo press release, SpaceX GPU financing",
+          "url": "https://www.apollo.com/insights-news/pressreleases/2026/10/spacex-secures--40-billion-in-the-largest-gpu-financing-ever"
+        }
+      ],
+      "date": "Oct 26, 2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S16",
+      "document": "KBRA preliminary ratings, Saturn Funding Trust",
+      "links": [
+        {
+          "label": "KBRA preliminary ratings, Saturn Funding Trust",
+          "url": "https://www.kbra.com/publications/McYcSQYT/kbra-assigns-preliminary-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-notes"
+        }
+      ],
+      "date": "Nov 16, 2026",
+      "anchors": "Preliminary A- ratings, note amounts, lease terms, rating driver",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S17",
+      "document": "Morningstar DBRS, CoreWeave DDTL IV-V, LLC",
+      "links": [
+        {
+          "label": "Morningstar DBRS, CoreWeave DDTL IV-V, LLC",
+          "url": "https://dbrs.morningstar.com/research/495679/morningstar-dbrs-finalizes-provisional-credit-ratings-on-coreweave-ddtl-iv-v-llc-at-a-low-with-stable-trends"
+        }
+      ],
+      "date": "Dec 11, 2026",
+      "anchors": "A (low); Meta contract; full amortization; no cross-default; operator replacement; residual exposure to CoreWeave",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S18",
+      "document": "Nvidia Form 10-Q",
+      "links": [
+        {
+          "label": "Nvidia Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "date": "Dec 9, 2026",
+      "anchors": "Guarantees classified as credit derivatives; maximum gross exposure; no payments",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S19",
+      "document": "Broadcom Form 10-K",
+      "links": [
+        {
+          "label": "Broadcom Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        }
+      ],
+      "date": "Dec 16, 2026",
+      "anchors": "Note 14, residual value guarantees: conditions, percentages, caps",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S20",
+      "document": "Federal Reserve, Financial Stability Report (PDF)",
+      "links": [
+        {
+          "label": "Federal Reserve, Financial Stability Report (PDF)",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+        }
+      ],
+      "date": "Nov 13, 2026",
+      "anchors": "Box 2.2, including footnote 5",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S21",
+      "document": "Financial Stability Report, borrowing section (HTML)",
+      "links": [
+        {
+          "label": "Financial Stability Report, borrowing section (HTML)",
+          "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-borrowing-by-businesses-and-households.htm"
+        }
+      ],
+      "date": "Nov 13, 2026",
+      "anchors": "Box 2.2 text",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S22",
+      "document": "FOMC minutes",
+      "links": [
+        {
+          "label": "FOMC minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf"
+        }
+      ],
+      "date": "Oct 27-28, 2026 meeting",
+      "anchors": "Staff comment on off-balance-sheet leasing commitments and circular financing",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S23",
+      "document": "Bowman speech, Council on Foreign Relations",
+      "links": [
+        {
+          "label": "Bowman speech, Council on Foreign Relations",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
+        }
+      ],
+      "date": "Nov 10, 2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S24",
+      "document": "Barr speech, Milan",
+      "links": [
+        {
+          "label": "Barr speech, Milan",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+        }
+      ],
+      "date": "Nov 16, 2026",
+      "anchors": "Potential maximum nominal value of other obligations",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S25",
+      "document": "FASB ASU 2016-02 (ASC 842 text)",
+      "links": [
+        {
+          "label": "FASB ASU 2016-02 (ASC 842 text)",
+          "url": "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf"
+        }
+      ],
+      "date": "Feb 2016",
+      "anchors": "842-20-25-1; 842-20-50-3(b)",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S26",
+      "document": "11 U.S.C. § 365",
+      "links": [
+        {
+          "label": "11 U.S.C. § 365",
+          "url": "https://www.law.cornell.edu/uscode/text/11/365"
+        }
+      ],
+      "date": "Current",
+      "anchors": "(a) assume or reject; (b) cure; (d)(5) equipment leases; (e) ipso facto; (g) rejection as breach",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S27",
+      "document": "11 U.S.C. § 541",
+      "links": [
+        {
+          "label": "11 U.S.C. § 541",
+          "url": "https://www.law.cornell.edu/uscode/text/11/541"
+        }
+      ],
+      "date": "Current",
+      "anchors": "(a) property of the estate",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S28",
+      "document": "Alphabet Form 10-K",
+      "links": [
+        {
+          "label": "Alphabet Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server and network equipment life",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S29",
+      "document": "Amazon Form 10-K",
+      "links": [
+        {
+          "label": "Amazon Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server life shortened from six to five years",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S30",
+      "document": "Meta Form 10-K",
+      "links": [
+        {
+          "label": "Meta Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server and network asset life",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S31",
+      "document": "Oracle Form 10-K",
+      "links": [
+        {
+          "label": "Oracle Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+        }
+      ],
+      "date": "FY2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S32",
+      "document": "Microsoft Form 10-K",
+      "links": [
+        {
+          "label": "Microsoft Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+        }
+      ],
+      "date": "FY2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "A01",
+      "document": "KPMG Handbook, Leases",
+      "links": [
+        {
+          "label": "KPMG Handbook, Leases",
+          "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/handbook-leases.pdf"
+        }
+      ],
+      "date": "2026",
+      "anchors": "Disclosure of leases not yet commenced",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A02",
+      "document": "KPMG Handbook, Contingencies, commitments and guarantees",
+      "links": [
+        {
+          "label": "KPMG Handbook, Contingencies, commitments and guarantees",
+          "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/contingencies-commitments-and-guarantees.pdf"
+        }
+      ],
+      "date": "2026",
+      "anchors": "ASC 460 maximum potential payments and carrying amount; 460-10-25-4; 460-10-30-2",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A03",
+      "document": "PwC Viewpoint, Leases guide 3.2",
+      "links": [
+        {
+          "label": "PwC Viewpoint, Leases guide 3.2",
+          "url": "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/leases/leases__4_US/chapter_3_lease_clas_US/32_overview_of_lease_US.html"
+        }
+      ],
+      "date": "2026",
+      "anchors": "Commencement-date definition",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A04",
+      "document": "Deloitte, A Roadmap to Consolidation",
+      "links": [
+        {
+          "label": "Deloitte, A Roadmap to Consolidation",
+          "url": "https://www.deloitte.com/us/en/services/audit/articles/a-roadmap-to-consolidation-identifying-a-controlling-financial-interest"
+        }
+      ],
+      "date": "Current",
+      "anchors": "ASC 810 variable interest entity model",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A05",
+      "document": "Lucosky Brookman, Structured Finance Opinions",
+      "links": [
+        {
+          "label": "Lucosky Brookman, Structured Finance Opinions",
+          "url": "https://www.lucbro.com/news/understanding-structured-finance-opinions-true-sale-and-non-consolidation/"
+        }
+      ],
+      "date": "Undated",
+      "anchors": "True-sale and non-consolidation opinions; substantive consolidation factors",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "R01",
+      "document": "Bloomberg via Yahoo Finance",
+      "links": [
+        {
+          "label": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-cuts-4-3-billion-192309013.html"
+        }
+      ],
+      "date": "Dec 3, 2026",
+      "anchors": "Order book only. REPORTED BY Bloomberg",
+      "grade": "R",
+      "checked": "Yes"
+    }
+  ],
+  "video_snapshot": {
+    "label": "4Q 2026 Market & Filing Snapshot",
+    "as_of": "2026-12-25",
+    "rule": "Figures shown in the four chapter videos are frozen at this snapshot. Later updates appear on the page, not in the videos.",
+    "chapters": [
+      {
+        "id": "ch01",
+        "title": "The $3 Trillion Footnote — Why AI Capex Leaves the Balance Sheet",
+        "src": "/assets/curriculum/module-02/video/module-02-ch01.mp4",
+        "script_words": 607,
+        "read_aloud_words": 701,
+        "runtime": "3:55",
+        "cues": [
+          "V1.1",
+          "V1.2",
+          "V1.3",
+          "V1.4",
+          "V1.5",
+          "V1.6"
+        ]
+      },
+      {
+        "id": "ch02",
+        "title": "Synthetic Investment Grade — Inside the Bankruptcy-Remote GPU SPV",
+        "src": "/assets/curriculum/module-02/video/module-02-ch02.mp4",
+        "script_words": 614,
+        "read_aloud_words": 687,
+        "runtime": "4:10",
+        "cues": [
+          "V2.1",
+          "V2.2",
+          "V2.3",
+          "V2.4",
+          "V2.5",
+          "V2.6"
+        ]
+      },
+      {
+        "id": "ch03",
+        "title": "Residual Value Guarantees & Backstops — Who Eats the GPU Depreciation?",
+        "src": "/assets/curriculum/module-02/video/module-02-ch03.mp4",
+        "script_words": 597,
+        "read_aloud_words": 728,
+        "runtime": "4:01",
+        "cues": [
+          "V3.1",
+          "V3.2",
+          "V3.3",
+          "V3.4",
+          "V3.5",
+          "V3.6",
+          "V3.7"
+        ]
+      },
+      {
+        "id": "ch04",
+        "title": "Where the Ring-Fence Breaks — Bankruptcy, Rejection & Correlation Risk",
+        "src": "/assets/curriculum/module-02/video/module-02-ch04.mp4",
+        "script_words": 613,
+        "read_aloud_words": 659,
+        "runtime": "3:49",
+        "cues": [
+          "V4.1",
+          "V4.2",
+          "V4.3",
+          "V4.4",
+          "V4.5",
+          "V4.6"
+        ]
+      }
+    ]
+  }
+}

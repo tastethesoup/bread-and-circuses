@@ -1,0 +1,166 @@
+<section class="chapter" id="ch03">
+  <h2>Chapter 3: Residual Value Guarantees and Backstops: Who Eats the GPU Depreciation?</h2>
+  <figure class="video-slot chapter-video" id="ch-03">
+    <p class="video-caption">Chapter 3 of 4 · 4:01 · Cues V3.1-V3.7</p>
+    <p class="video-snapshot">4Q 2026 Market &amp; Filing Snapshot</p>
+    <video controls preload="metadata" poster="/assets/curriculum/module-02/video/module-02-ch03-poster.png">
+      <source src="/assets/curriculum/module-02/video/module-02-ch03.mp4" type="video/mp4">
+      <track kind="captions" src="/assets/curriculum/module-02/video/module-02-ch03.vtt" srclang="en" label="English" default>
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 3 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-02-ch03.mp4 at /assets/curriculum/module-02/video/ to replace this poster frame.</p>
+    </div>
+  </figure>
+
+  <div class="prose">
+    <p>A GPU is a depreciating industrial asset. Amazon cut the accounting life of some servers from six years to five. Meta uses 5.5 years for most servers and network assets. Alphabet uses six. A lender against chips has to be repaid within a few years. Either a contract retires the debt before the hardware loses its value, or a third party guarantees the gap (S28, S29, S30).</p>
+    <p>Broadcom's annual report, as of November 1, 2026, shows a double trigger: the lessee defaults, and the racks are worth less than the remaining lease obligation. Falling chip prices alone do not trigger payment (S19).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 3A: Disclosed useful lives (V3.1)</h3>
+    <p>Accounting estimates, not resale values.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Company</th><th>Disclosed life</th><th>Change</th></tr></thead>
+        <tbody>
+          <tr><td>Amazon (subset of servers)</td><td class="fig">5 years</td><td>From 6, effective Jan 1, 2025</td></tr>
+          <tr><td>Meta (most servers and network assets)</td><td class="fig">5.5 years</td><td>Increased, effective Jan 1, 2025</td></tr>
+          <tr><td>Alphabet</td><td class="fig">6 years</td><td>None shown</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="curr-source">Source: Amazon, Meta and Alphabet Forms 10-K, FY2025 (S29, S30, S28).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 3B: Both conditions must hold (V3.2)</h3>
+    <div class="curr-toggle" role="group" aria-label="Broadcom trigger">
+      <button type="button" data-m02-toggle="rvg" data-m02-value="one" aria-pressed="true">One gate closes</button>
+      <button type="button" data-m02-toggle="rvg" data-m02-value="both" aria-pressed="false">Both gates close</button>
+    </div>
+    <div class="diagram-panel" data-m02-panel="rvg" data-m02-value="one">
+      <p>Lessee defaults AND rack value below remaining lease. One condition fails: no payment. Falling rack prices alone: no payment.</p>
+    </div>
+    <div class="diagram-panel" data-m02-panel="rvg" data-m02-value="both" hidden>
+      <p>Payment = percentage × lease outstanding − rack value, up to the cap.</p>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Arrangement</th><th>Percentage</th><th>Cap <span class="stamp stamp--tag">MAXIMUM EXPOSURE</span></th></tr></thead>
+        <tbody>
+          <tr><td>October 2026, SPE lenders</td><td class="fig">72.5%</td><td class="fig">$43 billion</td></tr>
+          <tr><td>June 2026, existing leasing entity</td><td class="fig">85%</td><td class="fig">$29 billion</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="curr-source">Source: Broadcom Form 10-K, fiscal year ended Nov 1, 2026 (S19).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 3C: Maximum exposure is not the recorded liability (V3.3)</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Guarantor</th><th>What can trigger payment</th><th>Maximum</th><th>Recorded or paid</th></tr></thead>
+        <tbody>
+          <tr><td>Meta</td><td>Ends or does not renew the lease, and other conditions are met</td><td class="fig">$41,493M maximum RVG</td><td>No liability recorded</td></tr>
+          <tr><td>Nvidia</td><td>Partner defaults on its obligations</td><td class="fig">$118.0B maximum gross exposure</td><td>No payments to date</td></tr>
+          <tr><td>Alphabet</td><td>Specified data-center payment obligations it has backstopped. Notional may include credit derivatives other than data-center backstops</td><td class="fig">$48,012M credit-derivative notional</td><td class="fig">$606M liability at fair value</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Maximum exposure, not a recognized liability. Nvidia and Alphabet classify their guarantees as credit derivatives, so fair-value measurement applies.</p>
+    <p class="curr-source">Source: Meta and Alphabet Forms 10-Q, Sep 30, 2026 (S02, S03); Nvidia Form 10-Q, Oct 25, 2026 (S18).</p>
+  </div>
+
+  <section class="calc" id="spv-calculator">
+    <div class="calc-head">
+      <h3 class="diagram-heading">SPV / Synthetic-IG and RVG Loss-Waterfall Calculator</h3>
+      <span class="stamp stamp--tag">ILLUSTRATIVE</span>
+    </div>
+    <p>Every input is a teaching assumption. Only the default loan rate is anchored to a filing: CoreWeave's 7.4% implied yield on DDTL 4.5 (S09). Amounts are in USD millions.</p>
+    <div class="calc-interactive calc-grid">
+      <div>
+        <fieldset class="spv-scenarios">
+          <legend>Scenario</legend>
+          <label><input type="radio" name="spv-scenario" value="performing" checked> Contract performs</label>
+          <label><input type="radio" name="spv-scenario" value="gpu_stress"> Prices fall, no default</label>
+          <label><input type="radio" name="spv-scenario" value="offtaker_default"> Offtaker defaults</label>
+          <label><input type="radio" name="spv-scenario" value="operator_ch11"> Operator files Chapter 11</label>
+        </fieldset>
+        <div class="presets">
+          <label for="spv-preset">Load a verified case</label>
+          <select id="spv-preset"><option value="">Custom</option></select>
+          <button type="button" class="calc-reset" id="spv-reset">Reset</button>
+        </div>
+        <div class="calc-field"><label for="spv-gpu_cost">GPU and installation cost ($M)</label><input id="spv-gpu_cost" type="number" min="100" max="50000" step="100" value="5000"><input id="spv-gpu_cost-range" type="range" min="100" max="50000" step="100" value="5000"><span class="calc-default" id="spv-hint-gpu_cost">100 to 50000</span></div>
+        <div class="calc-field"><label for="spv-advance_rate">Advance rate (%)</label><input id="spv-advance_rate" type="number" min="10" max="100" step="1" value="80"><input id="spv-advance_rate-range" type="range" min="10" max="100" step="1" value="80"><span class="calc-default" id="spv-hint-advance_rate">10 to 100</span></div>
+        <div class="calc-field"><label for="spv-loan_term">Loan term (years)</label><input id="spv-loan_term" type="number" min="1" max="10" step="1" value="6"><input id="spv-loan_term-range" type="range" min="1" max="10" step="1" value="6"><span class="calc-default" id="spv-hint-loan_term">1 to 10</span></div>
+        <div class="calc-field"><label for="spv-spv_rate">SPV loan rate (%)</label><input id="spv-spv_rate" type="number" min="0" max="20" step="0.1" value="7.4"><input id="spv-spv_rate-range" type="range" min="0" max="20" step="0.1" value="7.4"><span class="calc-default" id="spv-hint-spv_rate">0 to 20</span></div>
+        <div class="calc-field"><label for="spv-sponsor_rate">Sponsor unsecured yield, assumed (%)</label><input id="spv-sponsor_rate" type="number" min="0" max="30" step="0.1" value="15"><input id="spv-sponsor_rate-range" type="range" min="0" max="30" step="0.1" value="15"><span class="calc-default" id="spv-hint-sponsor_rate">0 to 30</span></div>
+        <div class="calc-field"><label for="spv-offtake_term">Offtake term (years)</label><input id="spv-offtake_term" type="number" min="1" max="10" step="1" value="6"><input id="spv-offtake_term-range" type="range" min="1" max="10" step="1" value="6"><span class="calc-default" id="spv-hint-offtake_term">1 to 10</span></div>
+        <div class="calc-field"><label for="spv-offtake_cf">Contract cash per year ($M)</label><input id="spv-offtake_cf" type="number" min="0" max="20000" step="10" value="1000"><input id="spv-offtake_cf-range" type="range" min="0" max="20000" step="10" value="1000"><span class="calc-default" id="spv-hint-offtake_cf">0 to 20000</span></div>
+        <div class="calc-field"><label for="spv-event_year">Event year</label><input id="spv-event_year" type="number" min="1" max="6" step="1" value="3"><input id="spv-event_year-range" type="range" min="1" max="6" step="1" value="3"><span class="calc-default" id="spv-hint-event_year">1 to 6</span></div>
+        <div class="calc-field"><label for="spv-dep_method">Depreciation method</label><select id="spv-dep_method"><option value="declining">Declining balance</option><option value="straight">Straight-line</option></select></div>
+        <div class="calc-field"><label for="spv-decline_rate">Annual decline (%)</label><input id="spv-decline_rate" type="number" min="0" max="90" step="1" value="30"><input id="spv-decline_rate-range" type="range" min="0" max="90" step="1" value="30"><span class="calc-default" id="spv-hint-decline_rate">0 to 90</span></div>
+        <div class="calc-field"><label for="spv-useful_life">Straight-line life (years)</label><input id="spv-useful_life" type="number" min="1" max="15" step="1" value="6"><input id="spv-useful_life-range" type="range" min="1" max="15" step="1" value="6"><span class="calc-default" id="spv-hint-useful_life">1 to 15</span></div>
+        <div class="calc-field"><label for="spv-distress_discount">Distress sale discount (%)</label><input id="spv-distress_discount" type="number" min="0" max="90" step="1" value="25"><input id="spv-distress_discount-range" type="range" min="0" max="90" step="1" value="25"><span class="calc-default" id="spv-hint-distress_discount">0 to 90</span></div>
+        <div class="calc-field"><label for="spv-operator_drag">Extra operator discount (%)</label><input id="spv-operator_drag" type="number" min="0" max="10" step="1" value="5"><input id="spv-operator_drag-range" type="range" min="0" max="10" step="1" value="5"><span class="calc-default" id="spv-hint-operator_drag">0 to 10</span></div>
+        <div class="calc-field"><label for="spv-rvg_pct">Guarantee percentage (%)</label><input id="spv-rvg_pct" type="number" min="0" max="100" step="0.5" value="72.5"><input id="spv-rvg_pct-range" type="range" min="0" max="100" step="0.5" value="72.5"><span class="calc-default" id="spv-hint-rvg_pct">0 to 100</span></div>
+        <div class="calc-field"><label for="spv-rvg_cap">Guarantee cap ($M)</label><input id="spv-rvg_cap" type="number" min="0" max="50000" step="10" value="600"><input id="spv-rvg_cap-range" type="range" min="0" max="50000" step="10" value="600"><span class="calc-default" id="spv-hint-rvg_cap">0 to 50000</span></div>
+      </div>
+      <div class="calc-results-sticky">
+        <div id="spv-messages" aria-live="polite"></div>
+        <div class="calc-results" id="spv-tiles"></div>
+        <figure>
+          <div id="spv-waterfall"></div>
+          <figcaption id="spv-waterfall-cap"></figcaption>
+        </figure>
+        <figure>
+          <div id="spv-paths"></div>
+          <figcaption>Debt balance (solid) and modeled GPU value (dashed) by year. The marker is the event year.</figcaption>
+        </figure>
+        <p id="spv-live" class="visually-hidden" aria-live="polite"></p>
+      </div>
+    </div>
+    <details>
+      <summary>How this works</summary>
+      <p class="fig">D0 = a × C. P = D0 × r / (1 − (1 + r)^−n). Guarantee = min(cap, max(0, p × B − proceeds)). Loss = B − min(B, proceeds + guarantee).</p>
+      <p>Recovery rate is shown to one decimal of a percent. The V3 rate is 72.5%. Vectors store 0.72 because of two-decimal rounding.</p>
+    </details>
+  </section>
+
+  <section class="chapter" id="clauses">
+    <h2>Clause reference</h2>
+    <p>Summaries for study. Read the source text before relying on any of them.</p>
+    <details class="source-card" open>
+      <summary>ASC 842: when a lease reaches the balance sheet</summary>
+      <p><strong>842-20-25-1.</strong> At the commencement date, a lessee recognizes a right-of-use asset and a lease liability. Use: signing alone creates no lease liability. <a href="https://storage.fasb.org/ASU%202016-02_Section%20A.pdf">FASB ASU 2016-02</a> (S25).</p>
+      <p><strong>Commencement date.</strong> The date the lessor makes the underlying asset available for use by the lessee. Use: track delivery dates, not signing dates. <a href="https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/leases/leases__4_US/chapter_3_lease_clas_US/32_overview_of_lease_US.html">PwC Leases guide 3.2</a> (A03).</p>
+      <p><strong>842-20-50-3(b).</strong> Disclose leases that have not yet commenced but create significant rights and obligations. Use: this is the sentence to find in the lease note. <a href="https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/handbook-leases.pdf">KPMG Handbook, Leases</a> (A01).</p>
+    </details>
+    <details class="source-card">
+      <summary>ASC 810: who consolidates the SPV</summary>
+      <p><strong>Power.</strong> The power to direct the activities that most significantly affect the entity's economic performance.</p>
+      <p><strong>Economics.</strong> The obligation to absorb losses, or the right to receive benefits, that could potentially be significant to the entity. Both conditions are needed to consolidate a variable interest entity. <a href="https://www.deloitte.com/us/en/services/audit/articles/a-roadmap-to-consolidation-identifying-a-controlling-financial-interest">Deloitte, A Roadmap to Consolidation</a> (A04).</p>
+      <p><strong>Applied.</strong> CoreWeave consolidates its financing SPVs (S06). Meta and Broadcom do not consolidate the entities they guarantee, because each says it is not the primary beneficiary (S02, S19).</p>
+    </details>
+    <details class="source-card">
+      <summary>ASC 460: what a guarantor discloses</summary>
+      <p><strong>Maximum exposure.</strong> Disclose the maximum potential future payments, undiscounted, without reducing them for possible recoveries.</p>
+      <p><strong>Carrying amount.</strong> Disclose the liability currently recorded, if any. Compare it with the maximum.</p>
+      <p><strong>460-10-25-4, 460-10-30-2.</strong> The noncontingent component is initially measured at fair value. <a href="https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/contingencies-commitments-and-guarantees.pdf">KPMG Handbook, Contingencies, commitments and guarantees</a> (A02).</p>
+      <p><strong>Scope check.</strong> Nvidia and Alphabet classify their guarantees as credit derivatives, so fair-value measurement applies (S18, S03).</p>
+    </details>
+    <details class="source-card">
+      <summary>11 U.S.C. §§ 365 and 541: assume, reject, and property of the estate</summary>
+      <p><strong>§ 541(a).</strong> Filing creates an estate that includes the debtor's legal and equitable interests in property. Ask whether the debtor or the SPV owns the GPUs. <a href="https://www.law.cornell.edu/uscode/text/11/541">11 U.S.C. § 541</a> (S27).</p>
+      <p><strong>§ 365(a).</strong> With court approval, the trustee may assume or reject an executory contract or unexpired lease.</p>
+      <p><strong>§ 365(b).</strong> To assume a contract in default, the trustee must address the default.</p>
+      <p><strong>§ 365(d)(5).</strong> For equipment leases in chapter 11, obligations first arising from or after 60 days after the order for relief must be performed until assumption or rejection, unless the court orders otherwise.</p>
+      <p><strong>§ 365(e).</strong> Clauses that terminate a contract solely because of insolvency or a filing are limited.</p>
+      <p><strong>§ 365(g).</strong> Rejection is a breach. The counterparty holds a claim in place of the payment stream. <a href="https://www.law.cornell.edu/uscode/text/11/365">11 U.S.C. § 365</a> (S26).</p>
+    </details>
+  </section>
+</section>

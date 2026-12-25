@@ -1,0 +1,155 @@
+<section class="chapter" id="ch01">
+  <h2>Chapter 1: The $3 Trillion Footnote: Why AI Capex Leaves the Balance Sheet</h2>
+  <figure class="video-slot chapter-video" id="ch-01">
+    <p class="video-caption">Chapter 1 of 4 · 3:55 · Cues V1.1-V1.6</p>
+    <p class="video-snapshot">4Q 2026 Market &amp; Filing Snapshot</p>
+    <video controls preload="metadata" poster="/assets/curriculum/module-02/video/module-02-ch01-poster.png">
+      <source src="/assets/curriculum/module-02/video/module-02-ch01.mp4" type="video/mp4">
+      <track kind="captions" src="/assets/curriculum/module-02/video/module-02-ch01.vtt" srclang="en" label="English" default>
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 1 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-02-ch01.mp4 at /assets/curriculum/module-02/video/ to replace this poster frame.</p>
+    </div>
+  </figure>
+
+  <div class="prose">
+    <p>On November 13, 2026, the Federal Reserve's Financial Stability Report sized the obligations behind the data-center buildout that debt totals leave out. Leases signed but not yet commenced exceed $1 trillion. Take-or-pay contracts and residual value guarantees exceed $2 trillion. Both figures are undiscounted. Together they are the three-trillion-dollar footnote. Three days later, Governor Barr said the potential maximum nominal value of these obligations exceeds $3 trillion. Actual debt is counted separately: more than $680 billion of advanced-computing issuance by October 2026 (S20, S21, S24).</p>
+    <p>Under ASC 842-20-25-1, a lessee recognizes a right-of-use asset and a lease liability at the commencement date, when the lessor makes the asset available. ASC 842-20-50-3(b) still requires disclosure of leases that have not yet commenced. When the asset is delivered, the commitment moves from the note to the balance sheet at present value (S25, A01, A03).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1A: What debt totals leave out (V1.1)</h3>
+    <div class="diagram-panel">
+      <svg viewBox="0 0 1200 520" role="img" aria-labelledby="v11-title v11-desc">
+        <title id="v11-title">Debt issuance and other obligations on separate axes</title>
+        <desc id="v11-desc">Left panel: advanced computing-related debt issuance above $680 billion. Right panel: leases not yet commenced above $1 trillion, and take-or-pay contracts plus residual value guarantees above $2 trillion. The panels do not share an axis.</desc>
+        <text x="80" y="48" fill="#1E3A5F" font-family="Newsreader, Georgia, serif" font-size="22">Debt issuance, by October 2026</text>
+        <rect x="80" y="80" width="420" height="70" fill="#1E3A5F"></rect>
+        <text x="96" y="124" fill="#FAF9F6" font-family="IBM Plex Mono, monospace" font-size="18">&gt; $680 billion</text>
+        <line x1="600" y1="40" x2="600" y2="460" stroke="#D6D3CD" stroke-width="2"></line>
+        <text x="640" y="48" fill="#1E3A5F" font-family="Newsreader, Georgia, serif" font-size="22">Other obligations, undiscounted</text>
+        <rect x="640" y="80" width="480" height="70" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="656" y="124" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="18">Leases not yet commenced &gt; $1 trillion</text>
+        <rect x="640" y="170" width="480" height="70" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="656" y="214" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="18">Take-or-pay and RVGs &gt; $2 trillion</text>
+        <text x="640" y="280" fill="#475569" font-family="Inter, sans-serif" font-size="16">Potential maximum nominal value exceeds $3 trillion (Barr, Nov 16, 2026)</text>
+      </svg>
+      <p class="curr-source">Source: Federal Reserve, Financial Stability Report, Nov 13, 2026, Box 2.2 (S20, S21); Barr speech, Nov 16, 2026 (S24).</p>
+    </div>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1B: When a lease reaches the balance sheet (V1.2)</h3>
+    <div class="curr-toggle" role="group" aria-label="Lease timeline station">
+      <button type="button" data-m02-toggle="lease" data-m02-value="signed" aria-pressed="true">1. Lease signed</button>
+      <button type="button" data-m02-toggle="lease" data-m02-value="build" aria-pressed="false">2. Under construction</button>
+      <button type="button" data-m02-toggle="lease" data-m02-value="start" aria-pressed="false">3. Commencement</button>
+    </div>
+    <div class="diagram-panel" data-m02-panel="lease" data-m02-value="signed">
+      <p>Lease liability: none recognized. Signing alone creates no lease liability (ASC 842-20-25-1).</p>
+    </div>
+    <div class="diagram-panel" data-m02-panel="lease" data-m02-value="build" hidden>
+      <p>Lease liability: none recognized. The asset is not yet available for use.</p>
+    </div>
+    <div class="diagram-panel" data-m02-panel="lease" data-m02-value="start" hidden>
+      <p>Right-of-use asset and lease liability are recognized. Commencement is the date the lessor makes the underlying asset available for use (S25, A03).</p>
+    </div>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1C: The disclosure sentence (V1.3)</h3>
+    <div class="two-up-m02">
+      <div class="diagram-panel">
+        <p><strong>Lease note</strong></p>
+        <p>Leases not yet commenced: total payments, start dates, terms.</p>
+        <p class="fig">ASC 842-20-50-3(b)</p>
+      </div>
+      <div class="diagram-panel">
+        <p><strong>Balance sheet</strong></p>
+        <p>Lease liability, at present value, after commencement.</p>
+        <p>Same contract. Delivery changes where it is reported.</p>
+      </div>
+    </div>
+    <p class="curr-source">Source: FASB ASU 2016-02, 842-20-50-3(b) (S25); KPMG Handbook, Leases (A01).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1D: Leases signed, not yet commenced (V1.4)</h3>
+    <div class="table-scroll">
+      <table class="responsive-table">
+        <caption>Undiscounted leases not yet commenced</caption>
+        <thead><tr><th>Company</th><th>Disclosed</th><th>As of</th><th>Starts</th><th>Terms</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Company">Microsoft</td><td class="fig" data-label="Disclosed">$364.6B</td><td data-label="As of">Sep 30, 2026</td><td data-label="Starts">FY2027-FY2034</td><td data-label="Terms">1-20 years</td></tr>
+          <tr><td data-label="Company">Meta</td><td class="fig" data-label="Disclosed">$355.73B</td><td data-label="As of">Sep 30, 2026</td><td data-label="Starts">Rest of 2026-2036</td><td data-label="Terms">More than 1-30 years</td></tr>
+          <tr><td data-label="Company">Oracle</td><td class="fig" data-label="Disclosed">$263B</td><td data-label="As of">Nov 30, 2026</td><td data-label="Starts">Q3 FY2027-FY2029</td><td data-label="Terms">15-19 years</td></tr>
+          <tr><td data-label="Company">Amazon</td><td class="fig" data-label="Disclosed">$164.922B</td><td data-label="As of">Sep 30, 2026</td><td data-label="Starts">n/d in table</td><td data-label="Terms">n/d in table</td></tr>
+          <tr><td data-label="Company">Alphabet</td><td class="fig" data-label="Disclosed">$130.5B</td><td data-label="As of">Sep 30, 2026</td><td data-label="Starts">2026-2031</td><td data-label="Terms">1-26 years</td></tr>
+          <tr><td data-label="Company">Sum of five <span class="stamp stamp--tag">DERIVED</span></td><td class="fig" data-label="Disclosed">$1,278.75B</td><td data-label="As of">Mixed dates</td><td data-label="Starts" colspan="2">Desk arithmetic, not the Fed's figure. Dates and company sets differ from the Fed's &gt; $1 trillion.</td></tr>
+          <tr><td data-label="Company">CoreWeave (outside the sum)</td><td class="fig" data-label="Disclosed">$47.4B</td><td data-label="As of">Sep 30, 2026</td><td data-label="Starts">2026-2029</td><td data-label="Terms">7-17 years</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="curr-source">Source: company Forms 10-Q (S01-S06).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1E: Not directly comparable with balance-sheet debt (V1.5)</h3>
+    <p class="stamp stamp--tag">Concept drawing, no scale</p>
+    <div class="diagram-panel">
+      <svg viewBox="0 0 1200 280" role="img" aria-labelledby="v15-title v15-desc">
+        <title id="v15-title">Undiscounted payments against present value</title>
+        <desc id="v15-desc">Fifteen equal undiscounted payment blocks sit above a present-value row that shrinks with time.</desc>
+        <text x="40" y="36" fill="#111827" font-family="Inter, sans-serif" font-size="16">Undiscounted</text>
+        <g fill="#1E3A5F">
+          <rect x="40" y="50" width="60" height="50"></rect><rect x="110" y="50" width="60" height="50"></rect><rect x="180" y="50" width="60" height="50"></rect><rect x="250" y="50" width="60" height="50"></rect><rect x="320" y="50" width="60" height="50"></rect>
+          <rect x="390" y="50" width="60" height="50"></rect><rect x="460" y="50" width="60" height="50"></rect><rect x="530" y="50" width="60" height="50"></rect><rect x="600" y="50" width="60" height="50"></rect><rect x="670" y="50" width="60" height="50"></rect>
+          <rect x="740" y="50" width="60" height="50"></rect><rect x="810" y="50" width="60" height="50"></rect><rect x="880" y="50" width="60" height="50"></rect><rect x="950" y="50" width="60" height="50"></rect><rect x="1020" y="50" width="60" height="50"></rect>
+        </g>
+        <text x="40" y="140" fill="#111827" font-family="Inter, sans-serif" font-size="16">Present value</text>
+        <g fill="#1F6E6C">
+          <rect x="40" y="154" width="60" height="48"></rect><rect x="110" y="158" width="60" height="44"></rect><rect x="180" y="162" width="60" height="40"></rect><rect x="250" y="166" width="60" height="36"></rect><rect x="320" y="170" width="60" height="32"></rect>
+          <rect x="390" y="174" width="60" height="28"></rect><rect x="460" y="178" width="60" height="24"></rect><rect x="530" y="182" width="60" height="20"></rect><rect x="600" y="186" width="60" height="16"></rect><rect x="670" y="188" width="60" height="14"></rect>
+          <rect x="740" y="190" width="60" height="12"></rect><rect x="810" y="192" width="60" height="10"></rect><rect x="880" y="194" width="60" height="8"></rect><rect x="950" y="196" width="60" height="6"></rect><rect x="1020" y="198" width="60" height="4"></rect>
+        </g>
+      </svg>
+    </div>
+    <div class="two-up-m02">
+      <p>Lease: scheduled payment once the asset is delivered.</p>
+      <p>Take-or-pay: fixed payment for capacity, used or not.</p>
+      <p>Residual value guarantee: pays only if its trigger is met.</p>
+    </div>
+    <p>Sum = maximum nominal exposure, not expected cost.</p>
+    <p class="curr-source">Source: Federal Reserve, Financial Stability Report, Nov 13, 2026, Box 2.2, footnote 5 (S20).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1F: The tenant's credit supports the developer's debt (V1.6)</h3>
+    <div class="diagram-panel">
+      <svg viewBox="0 0 1200 360" role="img" aria-labelledby="v16-title v16-desc">
+        <title id="v16-title">Hyperscaler lease supporting SPV debt</title>
+        <desc id="v16-desc">A hyperscaler tenant signs a lease with a developer or SPV. Lenders fund the borrower and underwrite the tenant's promise to pay.</desc>
+        <rect x="40" y="80" width="300" height="100" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="190" y="138" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">Hyperscaler (tenant)</text>
+        <rect x="450" y="80" width="300" height="100" fill="#DBE6E3" stroke="#1F6E6C" stroke-width="3"></rect>
+        <text x="600" y="138" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">Developer or SPV (borrower)</text>
+        <rect x="860" y="80" width="300" height="100" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="1010" y="138" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">Lenders</text>
+        <line x1="340" y1="130" x2="450" y2="130" stroke="#111827" stroke-width="3"></line>
+        <text x="395" y="70" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14">Signed lease</text>
+        <line x1="860" y1="150" x2="750" y2="150" stroke="#1E3A5F" stroke-width="3.5"></line>
+        <text x="805" y="200" text-anchor="middle" fill="#1E3A5F" font-family="Inter, sans-serif" font-size="14">Loan</text>
+        <line x1="190" y1="180" x2="1010" y2="250" stroke="#1E3A5F" stroke-width="3" stroke-dasharray="10 6"></line>
+        <text x="600" y="280" text-anchor="middle" fill="#1E3A5F" font-family="Inter, sans-serif" font-size="16">Promise to pay, underwritten by lenders</text>
+      </svg>
+    </div>
+    <ol>
+      <li>Find the total</li>
+      <li>Note start dates and terms</li>
+      <li>Discount the payments</li>
+      <li>Ask who borrowed against them</li>
+    </ol>
+    <p class="curr-source">Source: Federal Reserve, Financial Stability Report, Nov 13, 2026, Box 2.2 (S20, S21).</p>
+  </div>
+</section>

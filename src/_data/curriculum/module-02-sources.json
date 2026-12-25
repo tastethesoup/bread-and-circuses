@@ -1,0 +1,544 @@
+{
+  "module_id": "module-02",
+  "snapshot_label": "4Q 2026 Market & Filing Snapshot",
+  "as_of": "2026-12-25",
+  "refresh_cadence": "Refresh with module-02-metrics.json. Re-check every URL when a source is replaced.",
+  "metrics": [],
+  "derived": [],
+  "illustrative": [],
+  "sources": [
+    {
+      "id": "S01",
+      "document": "Microsoft Form 10-Q",
+      "links": [
+        {
+          "label": "Microsoft Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        }
+      ],
+      "date": "Oct 28, 2026",
+      "anchors": "Leases not yet commenced; operating cash flow; additions to property and equipment",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S02",
+      "document": "Meta Form 10-Q",
+      "links": [
+        {
+          "label": "Meta Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+        }
+      ],
+      "date": "Oct 22, 2026",
+      "anchors": "Leases not yet commenced; venture residual value guarantees; maximum exposure table; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S03",
+      "document": "Alphabet Form 10-Q",
+      "links": [
+        {
+          "label": "Alphabet Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+        }
+      ],
+      "date": "Oct 29, 2026",
+      "anchors": "Leases not yet commenced; data-center backstops as credit derivatives; notional and fair value; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S04",
+      "document": "Amazon Form 10-Q",
+      "links": [
+        {
+          "label": "Amazon Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ],
+      "date": "Oct 30, 2026",
+      "anchors": "Commitments table, leases not yet commenced; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S05",
+      "document": "Oracle Form 10-Q",
+      "links": [
+        {
+          "label": "Oracle Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      ],
+      "date": "Dec 15, 2026",
+      "anchors": "Additional lease commitments not on the balance sheet; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S06",
+      "document": "CoreWeave Form 10-Q",
+      "links": [
+        {
+          "label": "CoreWeave Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+        }
+      ],
+      "date": "Nov 12, 2026",
+      "anchors": "Consolidated bankruptcy-remote subsidiaries; recourse and non-recourse debt; leases not yet commenced; cash flow",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S07",
+      "document": "CoreWeave Form 10-K",
+      "links": [
+        {
+          "label": "CoreWeave Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        }
+      ],
+      "date": "Mar 2, 2026",
+      "anchors": "Take-or-pay customer contracts; technology equipment life. Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S08",
+      "document": "CoreWeave Form 8-K, DDTL 4.5",
+      "links": [
+        {
+          "label": "CoreWeave Form 8-K, DDTL 4.5",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Size, margin, maturity, limited guarantee",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S09",
+      "document": "CoreWeave press release, Ex. 99.1",
+      "links": [
+        {
+          "label": "CoreWeave press release, Ex. 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Ratings, implied yield, non-recourse description",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S10",
+      "document": "DDTL 4.5 credit agreement, Ex. 10.1",
+      "links": [
+        {
+          "label": "DDTL 4.5 credit agreement, Ex. 10.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Sections 5.13-5.14 separateness; independent manager; minimum DSCR",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S11",
+      "document": "DDTL 4.5 limited guarantee, Ex. 10.2",
+      "links": [
+        {
+          "label": "DDTL 4.5 limited guarantee, Ex. 10.2",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex102lg.htm"
+        }
+      ],
+      "date": "Dec 14, 2026",
+      "anchors": "Schedule 1, guaranteed bad acts",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S12",
+      "document": "CoreWeave Form 8-K, DDTL 5.5",
+      "links": [
+        {
+          "label": "CoreWeave Form 8-K, DDTL 5.5",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm"
+        }
+      ],
+      "date": "Aug 10, 2026",
+      "anchors": "Size, margin, unconditional parent guarantee, minimum DSCR",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S13",
+      "document": "SpaceX Form 8-K, lease commitment",
+      "links": [
+        {
+          "label": "SpaceX Form 8-K, lease commitment",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+        }
+      ],
+      "date": "Oct 26, 2026",
+      "anchors": "Commitment letter. Background only; superseded by S14 terms",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S14",
+      "document": "SpaceX Form 8-K, master equipment lease",
+      "links": [
+        {
+          "label": "SpaceX Form 8-K, master equipment lease",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+        }
+      ],
+      "date": "Dec 4, 2026",
+      "anchors": "Equipment price, initial rent, financed cost, rate, nominal purchase option",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S15",
+      "document": "Apollo press release, SpaceX GPU financing",
+      "links": [
+        {
+          "label": "Apollo press release, SpaceX GPU financing",
+          "url": "https://www.apollo.com/insights-news/pressreleases/2026/10/spacex-secures--40-billion-in-the-largest-gpu-financing-ever"
+        }
+      ],
+      "date": "Oct 26, 2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S16",
+      "document": "KBRA preliminary ratings, Saturn Funding Trust",
+      "links": [
+        {
+          "label": "KBRA preliminary ratings, Saturn Funding Trust",
+          "url": "https://www.kbra.com/publications/McYcSQYT/kbra-assigns-preliminary-a-ratings-with-stable-outlook-to-saturn-funding-trust-s-senior-and-subordinated-secured-notes"
+        }
+      ],
+      "date": "Nov 16, 2026",
+      "anchors": "Preliminary A- ratings, note amounts, lease terms, rating driver",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S17",
+      "document": "Morningstar DBRS, CoreWeave DDTL IV-V, LLC",
+      "links": [
+        {
+          "label": "Morningstar DBRS, CoreWeave DDTL IV-V, LLC",
+          "url": "https://dbrs.morningstar.com/research/495679/morningstar-dbrs-finalizes-provisional-credit-ratings-on-coreweave-ddtl-iv-v-llc-at-a-low-with-stable-trends"
+        }
+      ],
+      "date": "Dec 11, 2026",
+      "anchors": "A (low); Meta contract; full amortization; no cross-default; operator replacement; residual exposure to CoreWeave",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S18",
+      "document": "Nvidia Form 10-Q",
+      "links": [
+        {
+          "label": "Nvidia Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "date": "Dec 9, 2026",
+      "anchors": "Guarantees classified as credit derivatives; maximum gross exposure; no payments",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S19",
+      "document": "Broadcom Form 10-K",
+      "links": [
+        {
+          "label": "Broadcom Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        }
+      ],
+      "date": "Dec 16, 2026",
+      "anchors": "Note 14, residual value guarantees: conditions, percentages, caps",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S20",
+      "document": "Federal Reserve, Financial Stability Report (PDF)",
+      "links": [
+        {
+          "label": "Federal Reserve, Financial Stability Report (PDF)",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+        }
+      ],
+      "date": "Nov 13, 2026",
+      "anchors": "Box 2.2, including footnote 5",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S21",
+      "document": "Financial Stability Report, borrowing section (HTML)",
+      "links": [
+        {
+          "label": "Financial Stability Report, borrowing section (HTML)",
+          "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-borrowing-by-businesses-and-households.htm"
+        }
+      ],
+      "date": "Nov 13, 2026",
+      "anchors": "Box 2.2 text",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S22",
+      "document": "FOMC minutes",
+      "links": [
+        {
+          "label": "FOMC minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf"
+        }
+      ],
+      "date": "Oct 27-28, 2026 meeting",
+      "anchors": "Staff comment on off-balance-sheet leasing commitments and circular financing",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S23",
+      "document": "Bowman speech, Council on Foreign Relations",
+      "links": [
+        {
+          "label": "Bowman speech, Council on Foreign Relations",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
+        }
+      ],
+      "date": "Nov 10, 2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S24",
+      "document": "Barr speech, Milan",
+      "links": [
+        {
+          "label": "Barr speech, Milan",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+        }
+      ],
+      "date": "Nov 16, 2026",
+      "anchors": "Potential maximum nominal value of other obligations",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S25",
+      "document": "FASB ASU 2016-02 (ASC 842 text)",
+      "links": [
+        {
+          "label": "FASB ASU 2016-02 (ASC 842 text)",
+          "url": "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf"
+        }
+      ],
+      "date": "Feb 2016",
+      "anchors": "842-20-25-1; 842-20-50-3(b)",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S26",
+      "document": "11 U.S.C. § 365",
+      "links": [
+        {
+          "label": "11 U.S.C. § 365",
+          "url": "https://www.law.cornell.edu/uscode/text/11/365"
+        }
+      ],
+      "date": "Current",
+      "anchors": "(a) assume or reject; (b) cure; (d)(5) equipment leases; (e) ipso facto; (g) rejection as breach",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S27",
+      "document": "11 U.S.C. § 541",
+      "links": [
+        {
+          "label": "11 U.S.C. § 541",
+          "url": "https://www.law.cornell.edu/uscode/text/11/541"
+        }
+      ],
+      "date": "Current",
+      "anchors": "(a) property of the estate",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S28",
+      "document": "Alphabet Form 10-K",
+      "links": [
+        {
+          "label": "Alphabet Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server and network equipment life",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S29",
+      "document": "Amazon Form 10-K",
+      "links": [
+        {
+          "label": "Amazon Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server life shortened from six to five years",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S30",
+      "document": "Meta Form 10-K",
+      "links": [
+        {
+          "label": "Meta Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+        }
+      ],
+      "date": "FY2025",
+      "anchors": "Server and network asset life",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S31",
+      "document": "Oracle Form 10-K",
+      "links": [
+        {
+          "label": "Oracle Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+        }
+      ],
+      "date": "FY2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S32",
+      "document": "Microsoft Form 10-K",
+      "links": [
+        {
+          "label": "Microsoft Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+        }
+      ],
+      "date": "FY2026",
+      "anchors": "Background only",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "A01",
+      "document": "KPMG Handbook, Leases",
+      "links": [
+        {
+          "label": "KPMG Handbook, Leases",
+          "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/handbook-leases.pdf"
+        }
+      ],
+      "date": "2026",
+      "anchors": "Disclosure of leases not yet commenced",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A02",
+      "document": "KPMG Handbook, Contingencies, commitments and guarantees",
+      "links": [
+        {
+          "label": "KPMG Handbook, Contingencies, commitments and guarantees",
+          "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/contingencies-commitments-and-guarantees.pdf"
+        }
+      ],
+      "date": "2026",
+      "anchors": "ASC 460 maximum potential payments and carrying amount; 460-10-25-4; 460-10-30-2",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A03",
+      "document": "PwC Viewpoint, Leases guide 3.2",
+      "links": [
+        {
+          "label": "PwC Viewpoint, Leases guide 3.2",
+          "url": "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/leases/leases__4_US/chapter_3_lease_clas_US/32_overview_of_lease_US.html"
+        }
+      ],
+      "date": "2026",
+      "anchors": "Commencement-date definition",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A04",
+      "document": "Deloitte, A Roadmap to Consolidation",
+      "links": [
+        {
+          "label": "Deloitte, A Roadmap to Consolidation",
+          "url": "https://www.deloitte.com/us/en/services/audit/articles/a-roadmap-to-consolidation-identifying-a-controlling-financial-interest"
+        }
+      ],
+      "date": "Current",
+      "anchors": "ASC 810 variable interest entity model",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "A05",
+      "document": "Lucosky Brookman, Structured Finance Opinions",
+      "links": [
+        {
+          "label": "Lucosky Brookman, Structured Finance Opinions",
+          "url": "https://www.lucbro.com/news/understanding-structured-finance-opinions-true-sale-and-non-consolidation/"
+        }
+      ],
+      "date": "Undated",
+      "anchors": "True-sale and non-consolidation opinions; substantive consolidation factors",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "R01",
+      "document": "Bloomberg via Yahoo Finance",
+      "links": [
+        {
+          "label": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-cuts-4-3-billion-192309013.html"
+        }
+      ],
+      "date": "Dec 3, 2026",
+      "anchors": "Order book only. REPORTED BY Bloomberg",
+      "grade": "R",
+      "checked": "Yes"
+    }
+  ],
+  "video_snapshot": {}
+}
