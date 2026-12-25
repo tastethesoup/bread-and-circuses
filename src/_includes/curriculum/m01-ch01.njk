@@ -1,0 +1,120 @@
+<section class="chapter" id="ch01">
+  <h2>Chapter 1: Permanent Capital and the Gross/Net/ACRA Balance Sheet</h2>
+  <div class="video-slot" data-chapter="1">
+    <video controls preload="metadata" poster="/assets/curriculum/module-01/video/module-01-ch01-poster.png">
+      <source src="/assets/curriculum/module-01/video/module-01-ch01.mp4" type="video/mp4">
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 1 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-01-ch01.mp4 at /assets/curriculum/module-01/video/ to replace this poster frame.</p>
+    </div>
+    <p class="video-caption">Chapter 1 of 4 · 573 words (~3:49) · Cues V1.1a-V1.1f</p>
+    <p class="video-snapshot">3Q 2026 Case-Study Snapshot</p>
+  </div>
+
+  <div class="prose">
+    <p>Athene funds long-dated credit with contracts that investors cannot redeem on demand. Deferred annuities and funding agreements sit on the liability side. Apollo originates and manages much of the asset side. The combination is described as permanent capital, with Apollo's own caution that perpetual capital "should not be viewed as being permanent without exception" (S5).</p>
+    <p>Two views of the same insurer answer different questions. Net invested assets of <span class="fig">$322.5B</span> <span class="basis-tag basis-tag--net">NET</span> exclude ACRA noncontrolling interests. Gross invested assets of <span class="fig">$423.7B</span> <span class="basis-tag basis-tag--gross">GROSS</span> add those outside investors back. Athene backstops policies ceded to ACRA (S13, S18).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1A: Gross vs. Net/ACRA Balance Sheet Explorer (V1.1)</h3>
+    <div class="curr-toggle" role="group" aria-label="Balance sheet basis">
+      <button type="button" data-bs-basis="net" aria-pressed="true">NET (Default)</button>
+      <button type="button" data-bs-basis="gross" aria-pressed="false">GROSS (+ACRA NCI)</button>
+    </div>
+    <div class="companion-grid">
+      <div class="diagram-panel" id="v11">
+        <svg viewBox="0 0 720 560" role="img" aria-labelledby="v11-title v11-desc">
+          <title id="v11-title">Simplified Athene balance sheet, net and gross</title>
+          <desc id="v11-desc">Two-column balance sheet. Net invested assets of $322.5 billion on the left, led by corporate credit at 29.2 percent and mortgage loans at 25.6 percent. Net reserve liabilities of $298.1 billion on the right, led by deferred annuities at 62.1 percent and funding agreements at 26.9 percent. A dashed block adds $101.2 billion of outside investors' assets to reach $423.7 billion gross.</desc>
+          <text x="24" y="28" fill="#111827" font-family="Newsreader, Georgia, serif" font-size="18">Assets</text>
+          <text x="400" y="28" fill="#111827" font-family="Newsreader, Georgia, serif" font-size="18">Liabilities</text>
+          <text x="24" y="48" fill="#1E3A5F" font-family="IBM Plex Mono, monospace" font-size="13">$322.5B NET</text>
+          <text x="400" y="48" fill="#1E3A5F" font-family="IBM Plex Mono, monospace" font-size="13">$298.1B NET</text>
+
+          <g class="bs-block" tabindex="0" data-tip="Corporate credit $94.1B, 29.2%, NET, S2">
+            <rect x="24" y="360" width="300" height="120" fill="#1E3A5F"></rect>
+            <text x="34" y="428" fill="#FAF9F6" font-family="Inter, sans-serif" font-size="13">Corporate 29.2%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Mortgage loans $82.7B, 25.6% (CML 12.0% + RML 13.6%), NET, S2">
+            <rect x="24" y="254" width="300" height="106" fill="#4A6383"></rect>
+            <text x="34" y="312" fill="#FAF9F6" font-family="Inter, sans-serif" font-size="13">Mortgage loans 25.6%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="ABS $55.8B, 17.3%, NET, S2">
+            <rect x="24" y="183" width="300" height="71" fill="#7589A1"></rect>
+            <text x="34" y="224" fill="#111827" font-family="Inter, sans-serif" font-size="13">ABS 17.3%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="CLO $18.6B, 5.8%, NET, S2">
+            <rect x="24" y="159" width="300" height="24" fill="#9FADBE"></rect>
+            <text x="34" y="176" fill="#111827" font-family="Inter, sans-serif" font-size="12">CLO 5.8%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="RMBS + CMBS $15.7B, 4.8%, NET, S2">
+            <rect x="24" y="139" width="300" height="20" fill="#C3CCD6"></rect>
+            <text x="34" y="154" fill="#111827" font-family="Inter, sans-serif" font-size="12">RMBS+CMBS 4.8%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Alternatives $16.3B, 5.1%, NET, S2. Sand fill with slate hatch.">
+            <rect x="24" y="118" width="300" height="21" fill="#EFECE6" stroke="#475569"></rect>
+            <text x="34" y="133" fill="#111827" font-family="Inter, sans-serif" font-size="12">Alternatives 5.1%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="US government, cash, short-term $27.9B, 8.7%, NET, S2">
+            <rect x="24" y="82" width="300" height="36" fill="#D6D3CD"></rect>
+            <text x="34" y="105" fill="#111827" font-family="Inter, sans-serif" font-size="12">US gov/cash/ST 8.7%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Other $11.4B, 3.5%, NET, S2">
+            <rect x="24" y="67" width="300" height="15" fill="#EFECE6" stroke="#D6D3CD"></rect>
+            <text x="330" y="79" fill="#475569" font-family="Inter, sans-serif" font-size="11">Other 3.5%</text>
+          </g>
+
+          <g class="bs-block" tabindex="0" data-tip="Deferred annuities $185.1B, 62.1%, NET, S2">
+            <rect x="400" y="268" width="296" height="212" fill="#1F6E6C" fill-opacity="0.7"></rect>
+            <text x="410" y="380" fill="#111827" font-family="Inter, sans-serif" font-size="13">Deferred annuities 62.1%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Funding agreements $80.2B, 26.9%, NET, all programs, S2">
+            <rect x="400" y="177" width="296" height="91" fill="#1F6E6C"></rect>
+            <text x="410" y="228" fill="#FAF9F6" font-family="Inter, sans-serif" font-size="13">Funding agreements 26.9%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Pension group annuities $22.3B, 7.5%, NET, S2">
+            <rect x="400" y="151" width="296" height="26" fill="#D9E6E5" stroke="#1F6E6C"></rect>
+            <text x="410" y="169" fill="#111827" font-family="Inter, sans-serif" font-size="12">Pension group 7.5%</text>
+          </g>
+          <g class="bs-block" tabindex="0" data-tip="Payout, life and other $10.5B, 3.5%, NET, S2">
+            <rect x="400" y="139" width="296" height="12" fill="#EFECE6" stroke="#D6D3CD"></rect>
+            <text x="410" y="132" fill="#475569" font-family="Inter, sans-serif" font-size="11">Payout/life/other 3.5%</text>
+          </g>
+
+          <g class="bs-block" tabindex="0" data-tip="Excess over reserves $24.4B, DERIVED, not equity, S2">
+            <rect x="400" y="67" width="296" height="68" fill="none" stroke="#475569" stroke-dasharray="6 5"></rect>
+            <text x="410" y="96" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="12">$24.4B excess over reserves</text>
+            <text x="410" y="114" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="12">DERIVED. Not equity.</text>
+          </g>
+
+          <g class="gross-only">
+            <rect x="24" y="488" width="300" height="52" fill="none" stroke="#475569" stroke-dasharray="10 8" stroke-width="2"></rect>
+            <text x="34" y="510" fill="#111827" font-family="Inter, sans-serif" font-size="12">ACRA NCI assets +$101.2B</text>
+            <text x="34" y="528" fill="#1E3A5F" font-family="IBM Plex Mono, monospace" font-size="12">Gross $423.7B</text>
+            <rect x="400" y="488" width="296" height="52" fill="none" stroke="#475569" stroke-dasharray="10 8" stroke-width="2"></rect>
+            <text x="410" y="510" fill="#111827" font-family="Inter, sans-serif" font-size="12">ACRA NCI reserves +$95.2B</text>
+            <text x="410" y="528" fill="#1E3A5F" font-family="IBM Plex Mono, monospace" font-size="12">Gross $393.3B DERIVED</text>
+          </g>
+        </svg>
+        <p class="curr-source">Athene 3Q 2026 Financial Supplement; Athene Form 10-Q, filed November 5, 2026; Athene Form 10-K for 2025.</p>
+      </div>
+      <div>
+        <p id="v11-tooltip" class="tooltip-live">Hover or focus a block for dollars, share, basis tag, and source.</p>
+        <p class="gross-only">Subtraction: <span class="fig">$423.7B − $101.2B = $322.5B</span>. ACRA ownership inset: ALRe 37% economics, 100% of votes; ADIP 63% economics. Dated notes: $142.1B retroceded, Dec 31, 2025; ADIP II ~$6.0B commitments, Dec 31, 2025.</p>
+        <p class="contract-strip"><span class="fig">36% non-surrenderable | 55% surrender penalty | ~9% remainder (DERIVED)</span> · <span class="fig">7.1-yr WAL (NET)</span> · Apollo perpetual capital <span class="fig">60% of $1,074B AUM</span>.</p>
+        <p>97.0% of NAIC-designated assets are investment grade. The $24.4B gap is excess of assets over reserves. It is not equity.</p>
+      </div>
+    </div>
+  </div>
+
+  <details class="source-card">
+    <summary>Card 1.1: Perpetual Capital and Merger Baseline</summary>
+    <p>Apollo AUM <span class="fig">$1,074B</span>, 60% perpetual capital, FRE <span class="fig">$802M</span>, SRE <span class="fig">$844M</span> (3Q 2026, <a href="https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/erex9913q2026.htm">S7</a>). Apollo-Athene merger date Jan 1, 2022 (<a href="https://www.sec.gov/Archives/edgar/data/1858681/000185868126000067/apo-20260930.htm">S6</a>). Apollo 10-K caution that perpetual capital "should not be viewed as being permanent without exception" (<a href="https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm">S5</a>).</p>
+  </details>
+  <details class="source-card">
+    <summary>Card 1.2: ACRA Sidecars and Year-End 2025 Historical Balances</summary>
+    <p><span class="fig">$142.1B</span> reserve liabilities retroceded to ACRA and <span class="fig">~$6.0B</span> ADIP II commitments as of Dec 31, 2025 (<a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000013/ahl-20251231.htm">S3</a>). Exact ACRA 1 ownership <span class="fig">63.45% / 36.55%</span> and ACRA 2 move from 60% to 63% (<a href="https://www.athene.com/binaries/content/assets/bermuda/about/financials/2025/athene-bermuda-sub-group---2025-financial-condition-report.pdf">S17</a>). Athene backstops all Bermuda policies ceded to ACRA (<a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22559/pdf/Athene+Corporate+Structure+Overview_2026_FINAL.pdf">S13</a>, <a href="https://d1io3yog0oux5.cloudfront.net/_02308dc2474887b5c482141802f77e11/athene/db/2408/22163/agency_report/Fitch+Athene+Holding+Ltd.+Aug+2026.pdf">S18</a>).</p>
+  </details>
+</section>

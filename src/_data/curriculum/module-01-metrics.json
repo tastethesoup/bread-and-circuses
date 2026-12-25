@@ -1,0 +1,674 @@
+{
+  "module_id": "module-01",
+  "snapshot_label": "3Q 2026 Case-Study Snapshot",
+  "as_of": "2026-09-30",
+  "refresh_cadence": "Quarterly, after each Athene 10-Q or 10-K and financial supplement. Update this file and module-01-sources.json; do not re-render the four chapter videos unless the structural mechanism changes.",
+  "metrics": [
+    {
+      "id": "m01-01",
+      "group": "Gross",
+      "figure": "Gross invested assets",
+      "value": "$423,695M",
+      "basis": "Gross",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-02",
+      "group": "Gross",
+      "figure": "FABN program",
+      "value": "$32.6B",
+      "basis": "Gross",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-03",
+      "group": "Gross",
+      "figure": "FHLB / FABR / direct / long-term repo",
+      "value": "$29.9B / $26.8B / $6.1B / $3.2B",
+      "basis": "Gross",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-04",
+      "group": "Gross",
+      "figure": "Narrow private credit",
+      "value": "$81B; 96% IG; average BBB+",
+      "basis": "Gross",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-05",
+      "group": "Gross",
+      "figure": "Funding agreements share of reserve liabilities",
+      "value": "25%",
+      "basis": "Gross",
+      "as_of": "1Q 2026",
+      "source_ids": [
+        "S18"
+      ],
+      "source_note": "S18",
+      "status": "verified"
+    },
+    {
+      "id": "m01-06",
+      "group": "Gross",
+      "figure": "Private letter rated assets",
+      "value": "13%",
+      "basis": "Gross",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S14"
+      ],
+      "source_note": "S14",
+      "status": "verified"
+    },
+    {
+      "id": "m01-07",
+      "group": "Bridge from gross to net",
+      "figure": "ACRA NCI invested assets",
+      "value": "$101,204M",
+      "basis": "NCI share",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-08",
+      "group": "Bridge from gross to net",
+      "figure": "ACRA NCI reserve liabilities",
+      "value": "$95,156M",
+      "basis": "NCI share",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-09",
+      "group": "Net",
+      "figure": "Net invested assets",
+      "value": "$322,491M",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-10",
+      "group": "Net",
+      "figure": "Net reserve liabilities",
+      "value": "$298,118M",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-11",
+      "group": "Net",
+      "figure": "Funding agreements, all programs",
+      "value": "$80,245M (26.9%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-12",
+      "group": "Net",
+      "figure": "Broad / narrow private credit",
+      "value": "~61% / ~19%",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-13",
+      "group": "Net",
+      "figure": "Look-through related-party investments",
+      "value": "$48.8B (15.1%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-14",
+      "group": "Net",
+      "figure": "Spread bridge",
+      "value": "5.38% / 0.05% / 4.05% / 1.38% / 0.13% / 0.19% / 1.06%",
+      "basis": "Average net invested assets of $318,291M",
+      "as_of": "3Q 2026, annualized",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-15",
+      "group": "Net",
+      "figure": "Weighted-average life of net reserve liabilities",
+      "value": "7.1 years",
+      "basis": "Net, all products",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-16",
+      "group": "GAAP",
+      "figure": "Funding agreements in interest sensitive contract liabilities",
+      "value": "$94,811M",
+      "basis": "GAAP",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-17",
+      "group": "GAAP",
+      "figure": "Related-party investments",
+      "value": "$77,966M (16.3% of total assets)",
+      "basis": "GAAP",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-18",
+      "group": "GAAP",
+      "figure": "AFS securities below amortized cost",
+      "value": "7.8%",
+      "basis": "GAAP",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-19",
+      "group": "GAAP",
+      "figure": "Funding-agreement crediting rate",
+      "value": "4.7%",
+      "basis": "GAAP contract liabilities",
+      "as_of": "Nine months 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-20",
+      "group": "Statutory",
+      "figure": "Consolidated statutory capital and surplus",
+      "value": "$28.5B",
+      "basis": "Statutory",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-21",
+      "group": "Non-GAAP equity and leverage",
+      "figure": "Adjusted common stockholder's equity",
+      "value": "$21,826M",
+      "basis": "Non-GAAP",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-22",
+      "group": "Non-GAAP equity and leverage",
+      "figure": "Adjusted leverage ratio",
+      "value": "27.5%",
+      "basis": "Non-GAAP",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-23",
+      "group": "Market quotes",
+      "figure": "Athene five-year FABN",
+      "value": "T+117",
+      "basis": "Secondary, to Treasuries",
+      "as_of": "Nov 9, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-24",
+      "group": "Market quotes",
+      "figure": "Apollo-originated IG credit",
+      "value": "~170 bp",
+      "basis": "Over comparably rated public corporates",
+      "as_of": "Twelve months to 3Q 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-25",
+      "group": "Market quotes",
+      "figure": "BBB public corporates",
+      "value": "T+105",
+      "basis": "Indicative, to Treasuries",
+      "as_of": "Apr 13, 2026",
+      "source_ids": [
+        "S15"
+      ],
+      "source_note": "S15",
+      "status": "verified"
+    },
+    {
+      "id": "m01-26",
+      "group": "Market quotes",
+      "figure": "Apollo-originated IG credit, twelve-month deployment",
+      "value": "$95B",
+      "basis": "Gross deployment activity, including the ACRA noncontrolling interests",
+      "as_of": "Twelve months to 3Q 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-27",
+      "group": "Market quotes",
+      "figure": "Look-through related-party: Apollo- or affiliate-managed structured securities",
+      "value": "$29.1B (9.0%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-28",
+      "group": "Market quotes",
+      "figure": "Look-through related-party: affiliated companies or Apollo funds",
+      "value": "$19.7B (6.1%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-29",
+      "group": "Market quotes",
+      "figure": "FHLB pledged collateral",
+      "value": "$34B",
+      "basis": "Advance equivalent of eligible pledged collateral, as determined by the FHLB",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-30",
+      "group": "Market quotes",
+      "figure": "FHLB outstanding borrowings",
+      "value": "$30B",
+      "basis": "Outstanding principal on FHLB borrowings",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-31",
+      "group": "Market quotes",
+      "figure": "Maturity-driven, contractual-based outflows",
+      "value": "7.3% annualized",
+      "basis": "Outflows divided by average net invested assets",
+      "as_of": "3Q 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-32",
+      "group": "Market quotes",
+      "figure": "Investment grade, NAIC-designated net invested assets",
+      "value": "97.0%",
+      "basis": "Net, NAIC designation",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-33",
+      "group": "Market quotes",
+      "figure": "Levered lending",
+      "value": "~0.4%",
+      "basis": "Gross invested assets",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-34",
+      "group": "Market quotes",
+      "figure": "Generally non-surrenderable net reserve liabilities",
+      "value": "36%",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-35",
+      "group": "Market quotes",
+      "figure": "Net reserve liabilities subject to penalty upon surrender",
+      "value": "55%",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S1"
+      ],
+      "source_note": "S1",
+      "status": "verified"
+    },
+    {
+      "id": "m01-36",
+      "group": "Market quotes",
+      "figure": "Life RBC C-1 pre-tax bond factor, NAIC 3.B",
+      "value": "4.54%",
+      "basis": "Pre-tax bond factor",
+      "as_of": "November 2021",
+      "source_ids": [
+        "S23"
+      ],
+      "source_note": "S23 (secondary)",
+      "status": "verified"
+    },
+    {
+      "id": "m01-37",
+      "group": "Market quotes",
+      "figure": "Life RBC C-1 pre-tax bond factor, NAIC 3.C",
+      "value": "6.02%",
+      "basis": "Pre-tax bond factor",
+      "as_of": "November 2021",
+      "source_ids": [
+        "S23"
+      ],
+      "source_note": "S23 (secondary)",
+      "status": "verified"
+    },
+    {
+      "id": "m01-38",
+      "group": "Market quotes",
+      "figure": "Peer five-year FABN secondary spreads",
+      "value": "LNC T+80; PFG T+93; CRBG T+95; EQH T+99",
+      "basis": "Secondary, to Treasuries",
+      "as_of": "Nov 9, 2026",
+      "source_ids": [
+        "S12"
+      ],
+      "source_note": "S12",
+      "status": "verified"
+    },
+    {
+      "id": "m01-39",
+      "group": "Market quotes",
+      "figure": "Net invested assets by class",
+      "value": "Corporate $94.1B (29.2%); mortgage loans $82.7B (25.6%; CML $38,823M at 12.0% + RML $43,896M at 13.6%); ABS $55.8B (17.3%); CLO $18.6B (5.8%); RMBS + CMBS $15.7B (4.8%); alternatives $16.3B (5.1%); US government, cash and short-term $27.9B (8.7%); other $11.4B (3.5%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-40",
+      "group": "Market quotes",
+      "figure": "Net reserve liabilities by product",
+      "value": "Deferred annuities $185.1B (62.1%); funding agreements $80.2B (26.9%); pension group annuities $22.3B (7.5%); payout, life and other $10.5B (3.5%)",
+      "basis": "Net",
+      "as_of": "Sep 30, 2026",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    },
+    {
+      "id": "m01-41",
+      "group": "Market quotes",
+      "figure": "Year-end 2025 balance sheet (Problem 2)",
+      "value": "Gross invested assets $386,973M; ACRA noncontrolling interests $(94,559)M; net invested assets $292,414M; net reserve liabilities $271,233M; adjusted common stockholder's equity $22,843M",
+      "basis": "Gross (gross invested assets); NCI share (ACRA noncontrolling interests); Net (net invested assets and net reserve liabilities); Non-GAAP (adjusted common stockholder's equity)",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S2"
+      ],
+      "source_note": "S2",
+      "status": "verified"
+    }
+  ],
+  "derived": [
+    {
+      "figure": "$98.6B gross funding agreements",
+      "calculation": "Sum of five programs",
+      "limit": "Do not compare with $80.2B without stating the change of basis",
+      "status": "derived"
+    },
+    {
+      "figure": "$393.3B gross reserve liabilities",
+      "calculation": "298,118 + 95,156",
+      "limit": "Agrees with the $393B in S12",
+      "status": "derived"
+    },
+    {
+      "figure": "14.8x",
+      "calculation": "322,491 / 21,826",
+      "limit": "Period-end, net assets over adjusted equity",
+      "status": "derived"
+    },
+    {
+      "figure": "11.3x",
+      "calculation": "322.5 / 28.5",
+      "limit": "Assets at September 2026, capital at December 2025",
+      "status": "derived"
+    },
+    {
+      "figure": "15.5%",
+      "calculation": "(844 × 4) / 21,826",
+      "limit": "Pre-tax run-rate, not an ROE reported by Athene",
+      "status": "derived"
+    },
+    {
+      "figure": "11.8%",
+      "calculation": "3,361 / 28,500",
+      "limit": "Full-year 2025 SRE over year-end capital",
+      "status": "derived"
+    },
+    {
+      "figure": "25.6 and ~16 points of the 61%-to-19% bridge",
+      "calculation": "CML 12.0 + RML 13.6; 42 less 25.6",
+      "limit": "Assumes all mortgage loans meet the broad definition and none meet the narrow one",
+      "status": "derived"
+    },
+    {
+      "figure": "Notch gaps of 3 / 2 / 3",
+      "calculation": "AAIA rating less Athene Holding senior notes",
+      "limit": "Moody's / S&P / Fitch",
+      "status": "derived"
+    }
+  ],
+  "illustrative": [
+    {
+      "parameter": "FABN size",
+      "value": "$500M",
+      "used_in": "Script Part 5; Problem 1; widget",
+      "why_illustrative": "Chosen for scale. Not an actual series",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Margin at portfolio average",
+      "value": "$5.3M a year",
+      "used_in": "Script; widget",
+      "why_illustrative": "Applies company-wide 1.06%. FABN asset yields are not disclosed",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Margin from market quotes",
+      "value": "158 bp gross; $6.3M net",
+      "used_in": "Script; Problem 1",
+      "why_illustrative": "Combines April, November and twelve-month data with mixed ratings",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Margin at 4.7% funding cost",
+      "value": "0.41%; $2.1M",
+      "used_in": "Script; Problem 1",
+      "why_illustrative": "Combines a nine-month GAAP rate with 3Q net-basis rates",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Contribution of the whole book",
+      "value": "~$851M a year",
+      "used_in": "Script; Problem 1",
+      "why_illustrative": "Company-wide 1.06% on $80,245M. Not a disclosed SRE contribution",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Maturity ladders",
+      "value": "20 a year; 10/15/50/15/10",
+      "used_in": "V1.5; Problem 5",
+      "why_illustrative": "No year-by-year schedule was found",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Refinancing shock",
+      "value": "+100 bp",
+      "used_in": "Script; Problem 5; widget",
+      "why_illustrative": "Chosen for scale. Not a forecast",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Insolvency estate",
+      "value": "92 units of assets",
+      "used_in": "Problem 3",
+      "why_illustrative": "Hypothetical insurer. Not AAIA",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Downgrade pool, issuer cluster, refinancing book",
+      "value": "$10B, $4B, $10B",
+      "used_in": "Problem 5",
+      "why_illustrative": "Hypothetical sizes",
+      "status": "illustrative"
+    },
+    {
+      "parameter": "Annual credit loss",
+      "value": "0.25%",
+      "used_in": "Problem 1; widget case D",
+      "why_illustrative": "Chosen for scale. Not a disclosed expected loss",
+      "status": "illustrative"
+    }
+  ],
+  "sources": [],
+  "video_snapshot": {
+    "label": "3Q 2026 Case-Study Snapshot",
+    "clips": [
+      "/assets/curriculum/module-01/video/module-01-ch01.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch02.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch03.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch04.mp4"
+    ],
+    "policy": "The four rendered clips are a dated snapshot. Quarterly web refreshes read metrics from this file and do not require video re-renders unless the structural mechanism changes."
+  }
+}

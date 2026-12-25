@@ -1,0 +1,54 @@
+<section id="desk-brief" class="printable-sheet printable-brief desk-brief">
+  <h2>Desk Cheat Sheet</h2>
+  <p><button type="button" class="print-btn" id="print-brief">Print / Save PDF</button></p>
+  <p><strong>A unitranche is one loan to the borrower and two positions to the lenders.</strong> The credit agreement sets what the borrower owes. The Agreement Among Lenders (AAL) sets which lender is paid, when, and who controls enforcement.</p>
+
+  <h3>Structure at a glance</h3>
+  <table>
+    <thead><tr><th></th><th>Traditional 1L / 2L</th><th>Unitranche with AAL</th><th>Broadly syndicated loan (BSL)</th></tr></thead>
+    <tbody>
+      <tr><td>Borrower documents</td><td>Two credit agreements plus an intercreditor agreement</td><td>One credit agreement</td><td>One credit agreement (plus an intercreditor if there is a 2L)</td></tr>
+      <tr><td>Source of priority</td><td>Two ranked liens</td><td>Contract among lenders on one lien</td><td>Pari passu within the loan</td></tr>
+      <tr><td>Borrower's view of ranking</td><td>Party to the intercreditor</td><td>Typically not a party to the AAL. <strong>Verify</strong></td><td>Visible in the credit agreement</td></tr>
+      <tr><td>Pricing</td><td>Separate rate per loan</td><td>One blended rate, split by the AAL</td><td>One rate, often with market flex</td></tr>
+      <tr><td>Financial covenants</td><td>Set in each agreement</td><td>Deal-specific</td><td>More than 90% covenant-lite (S22)</td></tr>
+      <tr><td>Amendments</td><td>Vote in each loan</td><td>Credit agreement vote plus AAL vote or veto</td><td>Required lenders, with sacred rights</td></tr>
+      <tr><td>Enforcement</td><td>First lien leads, within intercreditor limits</td><td>The class the AAL names, after any standstill</td><td>Agent for required lenders</td></tr>
+      <tr><td>Exit</td><td>Depends on the holder</td><td>Usually held to maturity</td><td>Secondary trading</td></tr>
+      <tr><td>Bankruptcy precedent</td><td>Developed, e.g. Ion Media (2009)</td><td>Limited. RadioShack (2015) is not binding</td><td>Uses first-lien and intercreditor precedent</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Formulas</h3>
+  <table>
+    <thead><tr><th>Quantity</th><th>Formula</th><th>Module example (illustrative)</th></tr></thead>
+    <tbody>
+      <tr><td>Last-out margin</td><td class="fig">(T × b − F × f) / L</td><td class="fig">(200 × 550 − 80 × 325) / 120 = 700 bp</td></tr>
+      <tr><td>Annual skim</td><td class="fig">F × (b − f) = L × (l − b)</td><td class="fig">80 × 2.25% = 120 × 1.50% = $1.8M</td></tr>
+      <tr><td>First-out recovery</td><td class="fig">min(F, V) / F</td><td class="fig">At V = $120M: 100%</td></tr>
+      <tr><td>Last-out recovery</td><td class="fig">max(min(V, T) − F, 0) / L</td><td class="fig">At V = $120M: 33.3%</td></tr>
+      <tr><td>Years of skim to equal the AAL transfer</td><td class="fig">(1 − r) / (b − f), if s ≤ r ≤ 1</td><td class="fig">0.40 / 0.0225 = 17.8</td></tr>
+    </tbody>
+  </table>
+  <p>T = facility, F = first-out, L = last-out, b / f / l = blended / first-out / last-out margins, V = distributable value, r = V / T, s = F / T. Excludes SOFR, accrued interest, fees, and costs.</p>
+
+  <h3>Workout fracture points</h3>
+  <ol>
+    <li><strong>Switch.</strong> Establish the event, the notice, and the type of cash. In U.S. Well Services, principal payments were redirected only after an activation notice, but collateral proceeds went first-out first at all times (S5 §§ 5 to 8). The Acreage AAL had no switch (S6 § 5(b)).</li>
+    <li><strong>"Paid in full".</strong> First-out may include default interest, costs, and cash collateral for asserted or threatened indemnity claims (S5, S6 § 1).</li>
+    <li><strong>Control.</strong> First-out can be fully covered by an offer that leaves last-out with little. Read remedies, standstill, and buyout terms together.</li>
+    <li><strong>Single claim.</strong> If any part of a unitranche is underwater, Gibson Dunn's view is that no post-petition interest accrues on the claim. First-out then relies on the AAL (S8).</li>
+    <li><strong>Enforceability.</strong> Section 510(a) enforces subordination agreements to the extent nonbankruptcy law does. No source reviewed here reports a precedential ruling that an AAL qualifies (S8 to S10).</li>
+  </ol>
+
+  <h3>Three default measures: always quote the definition</h3>
+  <table>
+    <thead><tr><th>Measure</th><th>Rate</th><th>Cash interest switched to PIK under stress</th></tr></thead>
+    <tbody>
+      <tr><td>Fitch, 12 months to Nov 2026 (S20)</td><td class="fig">5.8%</td><td>Counted</td></tr>
+      <tr><td>Proskauer, Q3 2026, principal-weighted (S14)</td><td class="fig">2.41%</td><td>Not stated in the public release</td></tr>
+      <tr><td>KBRA DLD, non-accrual rate, Dec 2026 (S19)</td><td class="fig">2.3%</td><td>Excluded</td></tr>
+    </tbody>
+  </table>
+  <p>Credit &amp; Fed Desk · Module 4 Desk Cheat Sheet · Data as of Dec 24, 2026 · Educational material. Not legal or investment advice.</p>
+</section>

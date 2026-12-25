@@ -1,0 +1,146 @@
+<section class="chapter" id="ch03">
+  <h2>Chapter 3: The 61% vs. 19% Private Credit Split, Related-Party Origination and the Spread Bridge</h2>
+  <div class="video-slot" data-chapter="3">
+    <video controls preload="metadata" poster="/assets/curriculum/module-01/video/module-01-ch03-poster.png">
+      <source src="/assets/curriculum/module-01/video/module-01-ch03.mp4" type="video/mp4">
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 3 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-01-ch03.mp4 at /assets/curriculum/module-01/video/ to replace this poster frame.</p>
+    </div>
+    <p class="video-caption">Chapter 3 of 4 · 628 words (~4:11) · Cues V1.4a-V1.4d, V1.2e-V1.2g</p>
+    <p class="video-snapshot">3Q 2026 Case-Study Snapshot</p>
+  </div>
+
+  <div class="prose">
+    <p>The ~61% and ~19% figures describe one portfolio under two definitions. Athene does not disclose which part of each asset class falls under either definition. The inner arc shows a share of the total. It does not map to the segments outside it.</p>
+  </div>
+
+  <div class="companion" id="v14">
+    <h3 class="diagram-heading">Companion 3A: Broad (~61%) vs. Narrow (~19%) Reconciliation (V1.4)</h3>
+    <div class="curr-toggle" role="group" aria-label="Private credit definition">
+      <button type="button" data-pc-mode="broad" aria-pressed="true">Broad (~61%)</button>
+      <button type="button" data-pc-mode="narrow" aria-pressed="false">Narrow (~19% / $61B Net)</button>
+      <button type="button" data-pc-mode="bridge" aria-pressed="false">Show 42-pt Derived Bridge</button>
+    </div>
+    <div class="diagram-panel">
+      <svg viewBox="0 0 420 280" role="img" aria-labelledby="v14-title v14-desc">
+        <title id="v14-title">Net invested assets composition ring</title>
+        <desc id="v14-desc">Ring chart of net invested assets by class. An inner arc shows private credit at about 61 percent under Athene's broad definition and about 19 percent under the insurance-industry definition.</desc>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#1E3A5F" stroke-width="28" stroke-dasharray="183 445" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#4A6383" stroke-width="28" stroke-dasharray="161 467" stroke-dashoffset="-183" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#7589A1" stroke-width="28" stroke-dasharray="109 519" stroke-dashoffset="-344" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#D6D3CD" stroke-width="28" stroke-dasharray="55 573" stroke-dashoffset="-453" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#9FADBE" stroke-width="28" stroke-dasharray="36 592" stroke-dashoffset="-508" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#EFECE6" stroke-width="28" stroke-dasharray="32 596" stroke-dashoffset="-544" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#C3CCD6" stroke-width="28" stroke-dasharray="30 598" stroke-dashoffset="-576" transform="rotate(-90 140 140)"></circle>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#475569" stroke-width="28" stroke-dasharray="22 606" stroke-dashoffset="-606" transform="rotate(-90 140 140)"></circle>
+        <circle id="pc-arc" cx="140" cy="140" r="78" fill="none" stroke="#1E3A5F" stroke-width="10" stroke-dasharray="299 490" transform="rotate(-90 140 140)"></circle>
+        <text x="140" y="136" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="16">$322.5B</text>
+        <text x="140" y="156" text-anchor="middle" fill="#1E3A5F" font-family="IBM Plex Mono, monospace" font-size="12">NET</text>
+        <text x="260" y="40" fill="#111827" font-family="Inter, sans-serif" font-size="12">Corporate 29.2%</text>
+        <text x="260" y="60" fill="#111827" font-family="Inter, sans-serif" font-size="12">Mortgage loans 25.6%</text>
+        <text x="260" y="80" fill="#111827" font-family="Inter, sans-serif" font-size="12">ABS 17.3%</text>
+        <text x="260" y="100" fill="#111827" font-family="Inter, sans-serif" font-size="12">US gov/cash/ST 8.7%</text>
+        <text x="260" y="120" fill="#111827" font-family="Inter, sans-serif" font-size="12">CLO 5.8%</text>
+        <text x="260" y="140" fill="#111827" font-family="Inter, sans-serif" font-size="12">Alternatives 5.1%</text>
+        <text x="260" y="160" fill="#111827" font-family="Inter, sans-serif" font-size="12">RMBS+CMBS 4.8%</text>
+        <text x="260" y="180" fill="#111827" font-family="Inter, sans-serif" font-size="12">Other 3.5%</text>
+      </svg>
+      <p>The inner arc shows a share of the total. It does not map to the segments outside it.</p>
+      <p id="pc-counts"></p>
+      <p id="pc-excludes"></p>
+      <div id="pc-narrow-break" hidden>
+        <p>Gross narrow sub-breakdown, <span class="fig">$81B GROSS</span>: Private corporates/gov <span class="fig">8%</span>, Private ABS <span class="fig">11%</span>, Private CLO/CMBS/RMBS <span class="fig">0.2%</span>, <span class="fig">96% IG</span>, average <span class="fig">BBB+</span>; leveraged lending <span class="fig">~0.4% GROSS</span>.</p>
+      </div>
+      <div id="pc-bridge" hidden>
+        <p><span class="stamp stamp--derived">DERIVED</span> 19% narrow + 25.6% CML/RML + ~16% residual incl. Rule 144A = ~61%.</p>
+      </div>
+      <p class="curr-source">Athene Form 10-Q, filed November 5, 2026; Athene Fixed Income Investor Presentation, November 12, 2026.</p>
+    </div>
+    <h4>Related-party panel, separate axes</h4>
+    <p><span class="basis-tag basis-tag--gaap">GAAP</span> <span class="fig">$77,966M (16.3% of total assets)</span></p>
+    <p><span class="basis-tag basis-tag--net">NET</span> look-through <span class="fig">$48.8B (15.1% of net invested assets: $29.1B / 9.0% managed structured + $19.7B / 6.1% affiliated/funds)</span></p>
+  </div>
+
+  <section class="calc" id="spread-calc">
+    <div class="calc-head">
+      <h3 class="diagram-heading">Insurance Spread &amp; FABN Leverage Bridge</h3>
+      <div class="curr-toggle" role="group" aria-label="Calculator basis">
+        <button type="button" data-calc-basis="net" aria-pressed="true">NET</button>
+        <button type="button" data-calc-basis="gross" aria-pressed="false">GROSS</button>
+      </div>
+      <button type="button" class="calc-reset" id="calc-reset">Reset to 3Q 2026</button>
+    </div>
+    <p class="gross-note" id="gross-note" hidden>Athene reports these rates after removing outside investors' share, so its SRE does not change. Gross shows the assets and obligations Athene administers and backstops.</p>
+    <p>Period-end invested assets <span class="fig" id="calc-assets">$322.5B NET</span>. Period-end reserve liabilities <span class="fig" id="calc-reserves">$298.1B NET</span>. SRE uses average net invested assets of <span class="fig">$318,291M</span>.</p>
+    <div class="calc-interactive calc-grid">
+      <div>
+        <div class="calc-field"><label for="calc-nier">Net investment earned rate</label><input id="calc-nier" type="number" min="3" max="8" step="0.01" value="5.38"><input id="calc-nier-range" type="range" min="3" max="8" step="0.01" value="5.38"><span class="calc-default" data-default-for="nier" hidden>Reported default 5.38%</span><span id="clamp-nier" class="caveat"></span></div>
+        <div class="calc-field"><label for="calc-fee">Strategic capital management fees</label><input id="calc-fee" type="number" min="0" max="0.2" step="0.01" value="0.05"><input id="calc-fee-range" type="range" min="0" max="0.2" step="0.01" value="0.05"><span class="calc-default" data-default-for="fee" hidden>Reported default 0.05%</span></div>
+        <div class="calc-field"><label for="calc-cof">Cost of funds</label><input id="calc-cof" type="number" min="2" max="7" step="0.01" value="4.05"><input id="calc-cof-range" type="range" min="2" max="7" step="0.01" value="4.05"><span class="calc-default" data-default-for="cof" hidden>Reported default 4.05%</span></div>
+        <div class="calc-field"><label for="calc-opex">Other operating expenses</label><input id="calc-opex" type="number" min="0" max="0.5" step="0.01" value="0.13"><input id="calc-opex-range" type="range" min="0" max="0.5" step="0.01" value="0.13"><span class="calc-default" data-default-for="opex" hidden>Reported default 0.13%</span></div>
+        <div class="calc-field"><label for="calc-fin">Interest and other financing costs</label><input id="calc-fin" type="number" min="0" max="0.5" step="0.01" value="0.19"><input id="calc-fin-range" type="range" min="0" max="0.5" step="0.01" value="0.19"><span class="calc-default" data-default-for="fin" hidden>Reported default 0.19%</span></div>
+        <div class="calc-field"><label for="calc-creditLoss">Annual credit loss *</label><input id="calc-creditLoss" type="number" min="0" max="2" step="0.01" value="0"><input id="calc-creditLoss-range" type="range" min="0" max="2" step="0.01" value="0"><span class="calc-default" data-default-for="creditLoss" hidden>Illustrative default 0.00%</span></div>
+        <div class="calc-field"><label for="calc-leverage">Assets-to-capital multiple</label><input id="calc-leverage" type="number" min="8" max="20" step="0.1" value="14.8"><input id="calc-leverage-range" type="range" min="8" max="20" step="0.1" value="14.8"><span class="calc-default" data-default-for="leverage" hidden>Derived default 14.8x</span></div>
+        <div class="presets">
+          <button type="button" data-leverage-preset="10">10.0x Fitch</button>
+          <button type="button" data-leverage-preset="11.3">11.3x Stat</button>
+          <button type="button" data-leverage-preset="14.8">14.8x Adj. Equity</button>
+        </div>
+        <div class="calc-field"><label for="calc-ticket">FABN ticket *</label><input id="calc-ticket" type="number" min="100" max="2000" step="50" value="500"><input id="calc-ticket-range" type="range" min="100" max="2000" step="50" value="500"><span class="calc-default" data-default-for="ticket" hidden>Illustrative default $500M</span></div>
+        <div class="calc-field"><label for="calc-refiShare">Share of net assets refinanced *</label><input id="calc-refiShare" type="number" min="0" max="100" step="1" value="0"><input id="calc-refiShare-range" type="range" min="0" max="100" step="1" value="0"><span class="calc-default" data-default-for="refiShare" hidden>Illustrative default 0%</span></div>
+        <div class="calc-field"><label for="calc-refiShockBp">Funding-cost shock on that share *</label><input id="calc-refiShockBp" type="number" min="0" max="300" step="5" value="0"><input id="calc-refiShockBp-range" type="range" min="0" max="300" step="5" value="0"><span class="calc-default" data-default-for="refiShockBp" hidden>Illustrative default 0 bp</span></div>
+        <p class="caveat">* Illustrative input</p>
+      </div>
+      <div class="calc-results-sticky">
+        <p class="waterfall" id="out-waterfall">5.38 + 0.05 − 4.05 = 1.38 − 0.13 − 0.19 = 1.06</p>
+        <p>Net investment spread <span class="fig" id="out-nis">1.38%</span></p>
+        <div class="calc-results">
+          <div class="calc-kpi"><p>NET SPREAD</p><p class="key-fig" id="out-net">1.06% · 106 bp</p><p id="neg-badge" class="neg" hidden>Negative spread</p></div>
+          <div class="calc-kpi"><p id="out-sre-label">Annual SRE</p><p class="key-fig" id="out-sre">$3,374M</p><p class="caveat">Reported 3Q 2026 SRE of $844M annualizes to $3,376M. The gap is rounding in the published rates.</p></div>
+          <div class="calc-kpi"><p>RETURN</p><p class="key-fig" id="out-roe">15.7%</p><p class="caveat">Pre-tax SRE over the chosen capital base. Annualized 3Q SRE over period-end equity is 15.5%, because average assets were lower than period-end assets.</p></div>
+        </div>
+        <p>Ticket margin <span class="fig" id="out-ticket">$5.30M a year</span>. Applies the whole-company margin. Athene does not disclose FABN-specific yields.</p>
+        <p>Break-even cost of funds <span class="fig" id="out-be">5.11%</span>. Cost of funds at which net spread reaches zero.</p>
+        <p>Sensitivity: 10 bp = $318M a year and 1.5 points of return at 14.8x.</p>
+        <p id="calc-live" class="visually-hidden" aria-live="polite"></p>
+      </div>
+    </div>
+    <noscript>
+      <table>
+        <caption>Case A, 3Q 2026 defaults</caption>
+        <tbody>
+          <tr><th>NIS</th><td class="fig">1.38%</td></tr>
+          <tr><th>Net spread</th><td class="fig">1.06%</td></tr>
+          <tr><th>Annual SRE</th><td class="fig">$3,374M</td></tr>
+          <tr><th>Return</th><td class="fig">15.7%</td></tr>
+          <tr><th>Ticket</th><td class="fig">$5.30M</td></tr>
+          <tr><th>Break-even COF</th><td class="fig">5.11%</td></tr>
+        </tbody>
+      </table>
+    </noscript>
+  </section>
+
+  <details class="source-card">
+    <summary>Card 3.1: Narrow Private Credit and Private Letter Ratings</summary>
+    <p><span class="fig">$81B</span> gross / <span class="fig">$61B</span> net, 96% IG, average BBB+, leveraged lending ~0.4% gross (<a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22576/pdf/Q3_2026_Fixed_Income_Investor_Presentation_FINAL.pdf">S12</a>). Private letter ratings on 13% of gross invested assets at Dec 31, 2025 (<a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22536/pdf/Athene+Asset+Compendium+-+May+2026.pdf">S14</a>). NAIC SVO 30-day PLR update grace period (<a href="https://content.naic.org/sites/default/files/inline-files/2025-008.01%20PP_Manual_PLR_Update_30-day_Grace.pdf">S28</a>).</p>
+  </details>
+  <details class="source-card">
+    <summary>Card 3.2: Related-Party Reconciliation Table (GAAP vs. Look-Through Net)</summary>
+    <table>
+      <thead><tr><th>Measure</th><th>Amount</th><th>Denominator</th><th>Share</th></tr></thead>
+      <tbody>
+        <tr><td>GAAP related-party investments</td><td class="fig">$77,966M</td><td>Total assets</td><td class="fig">16.3%</td></tr>
+        <tr><td>Look-through related-party investments</td><td class="fig">$48.8B</td><td>Net invested assets</td><td class="fig">15.1%</td></tr>
+        <tr><td>of which Apollo- or affiliate-managed structured securities</td><td class="fig">$29.1B</td><td>Net invested assets</td><td class="fig">9.0%</td></tr>
+        <tr><td>of which affiliated companies or Apollo funds</td><td class="fig">$19.7B</td><td>Net invested assets</td><td class="fig">6.1%</td></tr>
+      </tbody>
+    </table>
+    <p>16 Apollo origination platforms (<a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000085/ahl-20260930.htm">S1</a>, <a href="https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm">S5</a>).</p>
+  </details>
+  <details class="source-card">
+    <summary>Card 3.3: Spread Bridge Denominators and Market-Quote Dates</summary>
+    <p>Average net invested assets <span class="fig">$318,291M</span>, adjusted common equity <span class="fig">$21,826M</span> (<a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000087/athq32026financialsuppleme.htm">S2</a>). FY 2025 SRE <span class="fig">$3,361M</span> (<a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000010/athq42025financialsuppleme.htm">S4</a>, <a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000007/ath_agmearningsrelease4q.htm">S8</a>). Statutory capital <span class="fig">$28.5B</span> at Dec 31, 2025 (<a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000085/ahl-20260930.htm">S1</a>). BBB public corporates <span class="fig">T+105</span> on April 13, 2026 (<a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22537/pdf/Affiliated++Related+Party+Assets+-+May+2026.pdf">S15</a>). Athene 5-yr FABN <span class="fig">T+117</span> secondary on Nov 9, 2026 (<a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22576/pdf/Q3_2026_Fixed_Income_Investor_Presentation_FINAL.pdf">S12</a>).</p>
+  </details>
+</section>

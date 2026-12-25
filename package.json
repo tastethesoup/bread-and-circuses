@@ -9,7 +9,7 @@
     "build-ghpages": "rm -rf _site && npx @11ty/eleventy --pathprefix=/bread-and-circuses/",
     "start": "npx @11ty/eleventy --serve",
     "start-ghpages": "npx @11ty/eleventy --pathprefix=/bread-and-circuses/ --serve",
-    "test": "npm run build && node scripts/check-log.mjs"
+    "test": "npm run build && node scripts/check-log.mjs && node scripts/check-curriculum.mjs"
   },
   "engines": {
     "node": ">=18"

@@ -1,0 +1,366 @@
+{
+  "module_id": "module-04",
+  "snapshot_label": "2026 Market & FY2025 BDC Snapshot",
+  "as_of": "2026-12-24",
+  "refresh_cadence": "Refresh with module-04-metrics.json. Re-check URLs, including S23, when a source is replaced.",
+  "metrics": [],
+  "derived": [],
+  "illustrative": [],
+  "sources": [
+    {
+      "id": "S1",
+      "document": "Ares Capital Corporation (ARCC)",
+      "links": [
+        {
+          "label": "Ares Capital Corporation (ARCC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1287750/000128775026000006/arcc-20251231.htm"
+        }
+      ],
+      "date": "Feb 4, 2026",
+      "anchors": "$11,239M of unitranche loans at fair value, middle-market EBITDA definition, PIK income, Level 3",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S2",
+      "document": "Blue Owl Capital Corporation (OBDC)",
+      "links": [
+        {
+          "label": "Blue Owl Capital Corporation (OBDC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1655888/000165588826000010/obdc-20251231.htm"
+        }
+      ],
+      "date": "Feb 18, 2026",
+      "anchors": "Unitranche as 50% of first-lien debt, plain-language description of AALs and last-out voting rights, PIK income, Level 3",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S3",
+      "document": "Blackstone Private Credit Fund (BCRED)",
+      "links": [
+        {
+          "label": "Blackstone Private Credit Fund (BCRED)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000014/bcred-20251231.htm"
+        }
+      ],
+      "date": "Mar 13, 2026",
+      "anchors": "Weighted average portfolio company EBITDA of $264M, footnoted last-out loans, PIK income, Level 3",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S4",
+      "document": "Apollo Debt Solutions BDC (ADS)",
+      "links": [
+        {
+          "label": "Apollo Debt Solutions BDC (ADS)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526102386/ck0001837532-20251231.htm"
+        }
+      ],
+      "date": "Mar 11, 2026",
+      "anchors": "Risk factor comparing last-out pieces to second-lien loans, PIK share, Level 3",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S5",
+      "document": "U.S. Well Services, Agreement Among Lenders, Exhibit 10.3 to Form 8-K",
+      "links": [
+        {
+          "label": "U.S. Well Services, Agreement Among Lenders",
+          "url": "https://www.sec.gov/Archives/edgar/data/1670349/000119312522066344/d317077dex103.htm"
+        }
+      ],
+      "date": "AAL dated Feb 28, 2022; filed Mar 4, 2022",
+      "anchors": "Borrower-signed AAL, event-plus-notice activation, payment ladder, first-out remedies control, and first-out buyout right",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S6",
+      "document": "Canopy Growth / Acreage (High Street Capital Partners, LLC), Agreement Among Lenders, Exhibit 10.5 to Form 8-K",
+      "links": [
+        {
+          "label": "Canopy Growth / Acreage (High Street Capital Partners, LLC), Agreement Among Lenders",
+          "url": "https://www.sec.gov/Archives/edgar/data/1737927/000110465924068499/tm2416367d1_ex10-5.htm"
+        }
+      ],
+      "date": "AAL dated June 3, 2024; filed June 5, 2024",
+      "anchors": "Sequential waterfall from closing, joint-then-first-out remedies, standstill, last-out buyout, and first-out put",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S7",
+      "document": "KLDiscovery credit agreement, Exhibit 10.1 to Form 8-K",
+      "links": [
+        {
+          "label": "KLDiscovery credit agreement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1752474/000156459021004694/kld-ex101_6.htm"
+        }
+      ],
+      "date": "Dated and filed Feb 8, 2021",
+      "anchors": "Direct-lending deal evidence: 7.00x First Lien Net Leverage covenant (§ 7.08), 1.00% floor, make-whole and 3.00% call protection, and a reference to an AAL",
+      "grade": "P",
+      "checked": "Yes (covenant level, floor, make-whole, and AAL reference)"
+    },
+    {
+      "id": "S8",
+      "document": "Gibson Dunn, Yair Galil and J. Eric Wise, \"Unitranche 'Agreements Among Lenders'\", Bloomberg Law",
+      "links": [
+        {
+          "label": "Gibson Dunn, Yair Galil and J. Eric Wise, \"Unitranche 'Agreements Among Lenders'\"",
+          "url": "https://www.gibsondunn.com/wp-content/uploads/2018/11/Wise-Galil-Unitranche-Agreements-Among-Lenders-Bloomberg-Law-11-20-2018.pdf"
+        }
+      ],
+      "date": "Nov 20, 2018",
+      "anchors": "Two-mode waterfall, no market flex, no override clause, remedies incentives, and single-claim interest analysis",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S9",
+      "document": "Paul Hastings, Jennifer S. Yount et al., on *In re RadioShack Corp.*, Case No. 15-10197 (Bankr. D. Del.), 27 BBLR 917",
+      "links": [
+        {
+          "label": "Paul Hastings, Jennifer S. Yount et al., on *In re RadioShack Corp.*",
+          "url": "https://assets.ctfassets.net/t0ydv1wnf2mi/DYhDkl94gWQZTwzqYzCha/c4f7e249ab1c8bf32f176730f6d957e8/radioshackarticle-062515.pdf"
+        }
+      ],
+      "date": "June 25, 2015 (case filed Feb 5, 2015)",
+      "anchors": "ABL facility: contingent indemnity dispute, $120M reserve request, and settlement at $5M plus $7M",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S10",
+      "document": "Davis Polk, Damian S. Schaible, \"Unitranche Financings in Bankruptcy and the RadioShack Case\", SBLI",
+      "links": [
+        {
+          "label": "Davis Polk, Damian S. Schaible, \"Unitranche Financings in Bankruptcy and the RadioShack Case\"",
+          "url": "https://sbli-inc.org/archive/2016/documents/Unitranche_AALs_and_other_Creditor_Creations.pdf"
+        }
+      ],
+      "date": "2016",
+      "anchors": "Trigger events, dual-class voting, ratable principal, the RadioShack term loan ruling, and open bankruptcy issues",
+      "grade": "A",
+      "checked": "Yes",
+      "also_listed_as": [
+        {
+          "document": "Davis Polk on *RadioShack* (listed in section 3)",
+          "date": "2016",
+          "anchors": "Term loan facility: which last-out objections the AAL barred, and consent to jurisdiction",
+          "grade": "A",
+          "checked": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "document": "Davis Polk client update on *In re Ion Media Networks, Inc.*, 419 B.R. 585 (Bankr. S.D.N.Y. 2009)",
+      "links": [
+        {
+          "label": "Davis Polk client update on *In re Ion Media Networks, Inc.*",
+          "url": "https://www.davispolk.com/print/pdf/node/98122"
+        }
+      ],
+      "date": "Decision Nov 24, 2009; update Dec 1, 2009",
+      "anchors": "Second-lien waivers in a conventional intercreditor agreement were upheld. This is not an AAL case",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S12",
+      "document": "11 U.S.C. § 510(a)",
+      "links": [
+        {
+          "label": "11 U.S.C. § 510(a)",
+          "url": "https://www.law.cornell.edu/uscode/text/11/510"
+        }
+      ],
+      "date": "Current code",
+      "anchors": "Subordination agreements are enforceable to the same extent as under applicable nonbankruptcy law",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S13",
+      "document": "Proskauer, \"Private Credit Deep Dives – Call Protection (United States)\"",
+      "links": [
+        {
+          "label": "Proskauer, \"Private Credit Deep Dives – Call Protection (United States)\"",
+          "url": "https://www.proskauer.com/insights/get-pdf/26893"
+        }
+      ],
+      "date": "Nov 13, 2023",
+      "anchors": "Call protection: 102/101 as the common schedule. This is 2022 deal data, so label it that way",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S14",
+      "document": "Proskauer Private Credit Default Index, Q3 2026",
+      "links": [
+        {
+          "label": "Proskauer Private Credit Default Index, Q3 2026",
+          "url": "https://www.proskauer.com/report/proskauers-private-credit-default-index-reveals-rate-of-241-for-q3-2026"
+        }
+      ],
+      "date": "Oct 27, 2026",
+      "anchors": "2.41% default rate; principal-weighted; 746 senior-secured and unitranche loans; $205.7B original principal",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S15",
+      "document": "Cliffwater CDLI, Q3 2026 release",
+      "links": [
+        {
+          "label": "Cliffwater CDLI, Q3 2026 release",
+          "url": "https://www.prnewswire.com/news-releases/private-credit-performance-proves-resilient-in-cliffwater-direct-lending-index-data-302954789.html"
+        }
+      ],
+      "date": "Dec 2, 2026",
+      "anchors": "Background only: private and public loan price comparison. No figure is used in this module",
+      "grade": "P",
+      "checked": "Dossier"
+    },
+    {
+      "id": "S16",
+      "document": "Fitch, \"U.S. CLO Indenture Features Explained\"",
+      "links": [
+        {
+          "label": "Fitch, \"U.S. CLO Indenture Features Explained\"",
+          "url": "https://your.fitch.group/rs/732-CKH-767/images/U.S.-CLO-Indenture-Features-Explained_Fitch_10238311.pdf"
+        }
+      ],
+      "date": "June 29, 2023",
+      "anchors": "CLO concentration limits are \"indenture specific\"; treatment of CCC and deferring assets",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S17",
+      "document": "Dechert, \"Liability Management Exercises: The Rise of Inclusionary LMEs\"",
+      "links": [
+        {
+          "label": "Dechert, \"Liability Management Exercises: The Rise of Inclusionary LMEs\"",
+          "url": "https://www.dechert.com/knowledge/onpoint/2026/12/liability-management-exercises--the-rise-of-inclusionary-lmes.html"
+        }
+      ],
+      "date": "Dec 8, 2026",
+      "anchors": "Maturity extension as a sacred right, and the uptier and drop-down mechanics",
+      "grade": "A",
+      "checked": "Yes"
+    },
+    {
+      "id": "S18",
+      "document": "Octus on the Fifth Circuit's Serta decision",
+      "links": [
+        {
+          "label": "Octus on the Fifth Circuit's Serta decision",
+          "url": "https://octus.com/resources/articles/fifth-circuit-reverses-jones-serta-open-market-purchase-and-indemnity-decisions/"
+        }
+      ],
+      "date": "Dec 31, 2024",
+      "anchors": "The 2020 uptier \"was not a permissible open market purchase\"",
+      "grade": "R",
+      "checked": "Yes"
+    },
+    {
+      "id": "S19",
+      "document": "KBRA DLD Default Indices, via The Lead",
+      "links": [
+        {
+          "label": "KBRA DLD Default Indices, via The Lead",
+          "url": "https://theleadpc.com/kbra-dld-default-indices/"
+        }
+      ],
+      "date": "Dec 17, 2026",
+      "anchors": "2.3% direct lending non-accrual rate, by volume; excludes shifts to PIK and covenant violations",
+      "grade": "P",
+      "checked": "Yes"
+    },
+    {
+      "id": "S20",
+      "document": "Alternative Credit Investor on Fitch's US Private Credit Default Rate",
+      "links": [
+        {
+          "label": "Alternative Credit Investor on Fitch's US Private Credit Default Rate",
+          "url": "https://alternativecreditinvestor.com/2026/12/17/us-private-credit-default-rate-dips-below-six-per-cent/"
+        }
+      ],
+      "date": "Dec 17, 2026",
+      "anchors": "5.8% for the 12 months to November 2026; 85 defaulters and 106 events; counts deferrals, PIK in place of cash, and stressed extensions",
+      "grade": "R",
+      "checked": "Yes"
+    },
+    {
+      "id": "S21",
+      "document": "Kadenwood Capital on PitchBook LCD spreads",
+      "links": [
+        {
+          "label": "Kadenwood Capital on PitchBook LCD spreads",
+          "url": "https://kadenwoodcapital.com/perspectives/the-private-loan-premium-widened"
+        }
+      ],
+      "date": "Sept 2026",
+      "anchors": "502 bp average new-issue private credit spread, and a 162 bp premium over syndicated loans, in the 3 months to Aug 31, 2026",
+      "grade": "R",
+      "checked": "Yes"
+    },
+    {
+      "id": "S22",
+      "document": "Morningstar, Larry Swedroe, \"The Hidden Risk in 'Senior Secured' Loans\"",
+      "links": [
+        {
+          "label": "Morningstar, Larry Swedroe, \"The Hidden Risk in 'Senior Secured' Loans\"",
+          "url": "https://www.morningstar.com/financial-advisors/hidden-risk-senior-secured-loans"
+        }
+      ],
+      "date": "Nov 13, 2026",
+      "anchors": "More than 90% of the syndicated loan market is covenant-lite, citing Shiloh Bates of Flat Rock Global",
+      "grade": "R",
+      "checked": "Yes"
+    },
+    {
+      "id": "S23",
+      "document": "9fin, via AlphaMaven, \"'Twas cov-lite before Christmas\"",
+      "links": [
+        {
+          "label": "9fin, via AlphaMaven, \"'Twas cov-lite before Christmas\"",
+          "url": "https://alpha-maven.com/story/private-credit/taking-the-credit-twas-cov-lite-before-christmas-9fin"
+        }
+      ],
+      "date": "Dec 4, 2026",
+      "anchors": "Everaxis: €190M covenant-lite unitranche, about €30M EBITDA",
+      "grade": "R",
+      "checked": "Dossier"
+    },
+    {
+      "id": "S24",
+      "document": "Legal 500 year-end review, via AlphaMaven",
+      "links": [
+        {
+          "label": "Legal 500 year-end review, via AlphaMaven",
+          "url": "https://alpha-maven.com/story/private-credit/2026-year-end-review-private-credit-continues-to-keep-restructurings-out-of-court-legal-500"
+        }
+      ],
+      "date": "Dec 23, 2026",
+      "anchors": "Background only: lender-control restructurings. No figure is used in this module",
+      "grade": "R",
+      "checked": "Not re-opened"
+    }
+  ],
+  "video_snapshot": {
+    "label": "2026 Market & FY2025 BDC Snapshot",
+    "clips": [
+      "/assets/curriculum/module-04/video/module-04-ch01.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch02.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch03.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch04.mp4"
+    ],
+    "policy": "The four rendered clips are a dated snapshot. Later 10-K or market-data refreshes update the web layer from module-04-metrics.json and do not require video re-renders unless the structural mechanism changes."
+  }
+}

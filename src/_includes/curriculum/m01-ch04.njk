@@ -1,0 +1,111 @@
+<section class="chapter" id="ch04">
+  <h2>Chapter 4: Maturity Ladders and the Five Stress Fractures</h2>
+  <div class="video-slot" data-chapter="4">
+    <video controls preload="metadata" poster="/assets/curriculum/module-01/video/module-01-ch04-poster.png">
+      <source src="/assets/curriculum/module-01/video/module-01-ch04.mp4" type="video/mp4">
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 4 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-01-ch04.mp4 at /assets/curriculum/module-01/video/ to replace this poster frame.</p>
+    </div>
+    <p class="video-caption">Chapter 4 of 4 · 595 words (~3:58) · Cues V1.5a-V1.5h</p>
+    <p class="video-snapshot">3Q 2026 Case-Study Snapshot</p>
+  </div>
+
+  <div class="prose">
+    <p>Two books with the same average life can carry very different refinancing risk. Every ladder value is illustrative. No public year-by-year funding-agreement ladder was found. The one disclosed anchor is the 7.1-year weighted-average life of all net reserve liabilities.</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4A: Illustrative Maturity Ladder Reshaper (V1.5)</h3>
+    <div class="diagram-panel">
+      <span class="stamp">ILLUSTRATIVE</span>
+      <div class="ladder-presets">
+        <button type="button" data-ladder-preset="even">Even Ladder (20/20/20/20/20 · WAL 3.0y · Peak 20)</button>
+        <button type="button" data-ladder-preset="bunched">Bunched Wall (10/15/50/15/10 · WAL 3.0y · Peak 50)</button>
+      </div>
+      <svg viewBox="0 0 520 260" role="img" aria-labelledby="v15-title v15-desc">
+        <title id="v15-title">Illustrative maturity ladder</title>
+        <desc id="v15-desc">Two illustrative maturity ladders. Each totals 100 units with a weighted-average life of three years. The first matures 20 units every year. The second matures 50 units in year three.</desc>
+        <line x1="40" y1="220" x2="500" y2="220" stroke="#D6D3CD"></line>
+        <rect id="ladder-bar-1" x="70" y="160" width="50" height="60" fill="#1F6E6C"></rect>
+        <rect id="ladder-bar-2" x="150" y="160" width="50" height="60" fill="#1F6E6C"></rect>
+        <rect id="ladder-bar-3" x="230" y="160" width="50" height="60" fill="#1F6E6C"></rect>
+        <rect id="ladder-bar-4" x="310" y="160" width="50" height="60" fill="#1F6E6C"></rect>
+        <rect id="ladder-bar-5" x="390" y="160" width="50" height="60" fill="#1F6E6C"></rect>
+        <text id="ladder-label-1" x="95" y="150" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="12">20</text>
+        <text id="ladder-label-2" x="175" y="150" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="12">20</text>
+        <text id="ladder-label-3" x="255" y="150" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="12">20</text>
+        <text id="ladder-label-4" x="335" y="150" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="12">20</text>
+        <text id="ladder-label-5" x="415" y="150" text-anchor="middle" fill="#111827" font-family="IBM Plex Mono, monospace" font-size="12">20</text>
+        <text x="95" y="240" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Yr 1</text>
+        <text x="175" y="240" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Yr 2</text>
+        <text x="255" y="240" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Yr 3</text>
+        <text x="335" y="240" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Yr 4</text>
+        <text x="415" y="240" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Yr 5</text>
+      </svg>
+      <p class="ladder-readout">WAL <span id="ladder-wal">3.0 yr</span> · Peak year <span id="ladder-peak">20</span> · Reference marker at 7.1 yr (All net reserve liabilities, annuities included). No dollar values on bars. 100 units total.</p>
+      <div class="calc-field"><label for="ladder-y1">Year 1 units</label><input id="ladder-y1" type="range" min="0" max="100" value="20"></div>
+      <div class="calc-field"><label for="ladder-y2">Year 2 units</label><input id="ladder-y2" type="range" min="0" max="100" value="20"></div>
+      <div class="calc-field"><label for="ladder-y3">Year 3 units</label><input id="ladder-y3" type="range" min="0" max="100" value="20"></div>
+      <div class="calc-field"><label for="ladder-y4">Year 4 units</label><input id="ladder-y4" type="range" min="0" max="100" value="20"></div>
+      <div class="calc-field"><label for="ladder-y5">Year 5 units</label><input id="ladder-y5" type="range" min="0" max="100" value="20"></div>
+      <p class="curr-source">Illustrative ladders. Athene Form 10-Q, 3Q 2026; Athene Fixed Income Presentation, November 2026; Fitch, August 21, 2026; Milliman, November 2021; Federal Reserve Financial Stability Report, May 2026.</p>
+    </div>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4B: Five Stress Fractures</h3>
+    <div class="stress-map">
+      <details class="stress-item" open>
+        <summary>1. Refinancing Wall</summary>
+        <p><span class="fig">7.3%</span> annualized maturity-driven outflows (3Q 2026, S12). AFS securities <span class="fig">7.8%</span> below amortized cost (Sep 30, 2026, S1).</p>
+      </details>
+      <details class="stress-item">
+        <summary>2. Funding Concentration</summary>
+        <p><span class="fig">25%</span> of gross reserves (Fitch 1Q 2026, "views with caution"). No threshold line drawn. No numeric cap found (S18).</p>
+      </details>
+      <details class="stress-item">
+        <summary>3. Credit Migration</summary>
+        <p>Pre-tax life RBC C-1 bond factors <span class="fig">2.C 2.17% → 3.A 3.15% → 3.B 4.54% → 3.C 6.02% → 4.A 7.39%</span> (S23, secondary). Athene stress test <span class="fig">−$4.4B</span> baseline / <span class="fig">−$7.3B</span> deep recession excess-capital impact (Mar 31, 2026 portfolio, S16).</p>
+      </details>
+      <details class="stress-item">
+        <summary>4. Recharacterization</summary>
+        <p>Operating vs. financial leverage. NAIC staff draft proposal (Nov 7, 2025, maturity buckets). Adoption not verified (S20).</p>
+      </details>
+      <details class="stress-item">
+        <summary>5. Sector Funding Cost</summary>
+        <p>Fed <span class="fig">$531B</span> life-insurer nontraditional liabilities (4Q 2025, +15% real YoY, S25). 5-name peer secondary spread strip (Nov 9, 2026, S12): <span class="fig">LNC T+80 · PFG T+93 · CRBG T+95 · EQH T+99 · Athene T+117</span>. Illustrative +100 bp shock: 106 bp → 6 bp.</p>
+      </details>
+    </div>
+    <h4>Quarterly Analyst Checklist</h4>
+    <ol>
+      <li>New funding cost against new asset yield</li>
+      <li>Maturity ladder</li>
+      <li>Insurer rating</li>
+      <li>Apollo-dependent share</li>
+    </ol>
+  </div>
+
+  <details class="source-card">
+    <summary>Card 4.1: NAIC RBC C-1 Factors and Athene Recession Stress Test</summary>
+    <p><a href="https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2021-Articles/11-18-21-RBC_C1_factors.pdf">S23</a> secondary; <a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22571/pdf/2026+Asset+Risk+Stress+Considerations+Presentation_FINAL.pdf">S16</a>; <a href="https://d1io3yog0oux5.cloudfront.net/_02308dc2474887b5c482141802f77e11/athene/db/2408/22163/agency_report/Fitch+Athene+Holding+Ltd.+Aug+2026.pdf">S18</a>.</p>
+  </details>
+  <details class="source-card">
+    <summary>Card 4.2: Regulatory Watchlist and Open Verification Gaps</summary>
+    <p>NAIC FABN Blanks draft (<a href="https://content.naic.org/sites/default/files/inline-files/FABN%20Blanks%20proposal%20memo.pdf">S20</a>, adoption unverified). Background CLO/liquidity sources (<a href="https://content.naic.org/sites/default/files/inline-files/Proposal%202025-22-IRE%20Final.pdf">S21</a>, <a href="https://actuary.org/wp-content/uploads/2026/10/life-report-CLOModelDoc.pdf">S22</a>, <a href="https://www.dlapiper.com/en/insights/publications/2026/12/naic-2026-year-in-review-and-2027-preview">S24</a>, <a href="https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026">S26</a>).</p>
+    <ol>
+      <li>No new-issue FABN spread to Treasuries or SOFR was disclosed in the pricing supplements reviewed.</li>
+      <li>No year-by-year funding-agreement maturity ladder was found.</li>
+      <li>No numeric rating-agency cap on FABNs or funding agreements was found.</li>
+      <li>No weighted-average life for Athene's assets was found in the dossier.</li>
+      <li>Adoption of the November 2025 NAIC disclosure draft was not verified.</li>
+      <li>The adopted 2026 CLO capital factor table was not retrieved from the NAIC.</li>
+      <li>Statutory capital and ADIP II commitments are as of December 31, 2025.</li>
+    </ol>
+  </details>
+  <details class="source-card">
+    <summary>Card 4.3: Federal Reserve Nontraditional Liabilities and Peer FABN Strip</summary>
+    <p><a href="https://www.federalreserve.gov/publications/2026-may-financial-stability-report-funding-risks.htm">S25</a>, <a href="https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22576/pdf/Q3_2026_Fixed_Income_Investor_Presentation_FINAL.pdf">S12</a>.</p>
+  </details>
+</section>
