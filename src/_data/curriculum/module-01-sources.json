@@ -1,0 +1,361 @@
+{
+  "module_id": "module-01",
+  "snapshot_label": "3Q 2026 Case-Study Snapshot",
+  "as_of": "2026-09-30",
+  "refresh_cadence": "Quarterly, with module-01-metrics.json. Re-check URLs when a source is replaced.",
+  "metrics": [],
+  "derived": [],
+  "illustrative": [],
+  "sources": [
+    {
+      "id": "S1",
+      "document": "Athene Holding Ltd. Form 10-Q, quarter ended September 30, 2026",
+      "links": [
+        {
+          "label": "Athene Holding Ltd. Form 10-Q, quarter ended September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000085/ahl-20260930.htm"
+        }
+      ],
+      "date": "Filed November 5, 2026",
+      "anchors": "~61% and ~19% private-credit definitions; five funding-agreement program balances; related-party tables; 7.1-year weighted-average life; surrender terms; statutory capital"
+    },
+    {
+      "id": "S2",
+      "document": "Athene 3Q 2026 Financial Supplement",
+      "links": [
+        {
+          "label": "Athene 3Q 2026 Financial Supplement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000087/athq32026financialsuppleme.htm"
+        }
+      ],
+      "date": "Filed November 5, 2026",
+      "anchors": "Gross-to-net bridge; net reserve liabilities; asset composition; spread bridge; ratings; definitions of SRE and adjusted leverage"
+    },
+    {
+      "id": "S3",
+      "document": "Athene Holding Ltd. Form 10-K for 2025",
+      "links": [
+        {
+          "label": "Athene Holding Ltd. Form 10-K for 2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000013/ahl-20251231.htm"
+        }
+      ],
+      "date": "Filed February 25, 2026",
+      "anchors": "$142.1B retroceded to ACRA; ADIP II commitments of about $6.0B; Bermuda capital rules"
+    },
+    {
+      "id": "S4",
+      "document": "Athene 4Q 2025 Financial Supplement",
+      "links": [
+        {
+          "label": "Athene 4Q 2025 Financial Supplement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000010/athq42025financialsuppleme.htm"
+        }
+      ],
+      "date": "Filed February 19, 2026",
+      "anchors": "Full-year 2025 SRE of $3,361M"
+    },
+    {
+      "id": "S5",
+      "document": "Apollo Global Management Form 10-K for 2025",
+      "links": [
+        {
+          "label": "Apollo Global Management Form 10-K for 2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm"
+        }
+      ],
+      "date": "Filed February 25, 2026",
+      "anchors": "16 origination platforms; Apollo's own caution about perpetual capital"
+    },
+    {
+      "id": "S6",
+      "document": "Apollo Global Management Form 10-Q, quarter ended September 30, 2026",
+      "links": [
+        {
+          "label": "Apollo Global Management Form 10-Q, quarter ended September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000067/apo-20260930.htm"
+        }
+      ],
+      "date": "Filed November 5, 2026",
+      "anchors": "Merger date of January 1, 2022; SRE definition"
+    },
+    {
+      "id": "S7",
+      "document": "Apollo third quarter 2026 results: press release and earnings presentation",
+      "links": [
+        {
+          "label": "press release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/erex9913q2026.htm"
+        },
+        {
+          "label": "earnings presentation",
+          "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/agmearningsrelease3q2026.htm"
+        }
+      ],
+      "date": "November 3, 2026",
+      "anchors": "FRE of $802M; SRE of $844M; total AUM of $1,074B; perpetual capital at 60% of AUM"
+    },
+    {
+      "id": "S8",
+      "document": "Apollo fourth quarter and full year 2025 earnings presentation",
+      "links": [
+        {
+          "label": "Apollo fourth quarter and full year 2025 earnings presentation",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000007/ath_agmearningsrelease4q.htm"
+        }
+      ],
+      "date": "8-K filed February 9, 2026",
+      "anchors": "Cross-check of full-year 2025 SRE"
+    },
+    {
+      "id": "S9",
+      "document": "Athene Global Funding Offering Memorandum, $45,000,000,000 Global Debt Issuance Program",
+      "links": [
+        {
+          "label": "Athene Global Funding Offering Memorandum, $45,000,000,000 Global Debt Issuance Program",
+          "url": "https://ise-prodnr-eu-west-1-data-integration.s3-eu-west-1.amazonaws.com/202605/1d81ebfc-b6dc-4c13-825f-e956a4616ea4.pdf"
+        }
+      ],
+      "date": "May 18, 2026",
+      "anchors": "FABN structure; Class 2 ranking; treatment of collateral and tax gross-up; no direct right of action; Sidley Austin opinion"
+    },
+    {
+      "id": "S10",
+      "document": "Pricing Supplement No. 116, Series 2026-1",
+      "links": [
+        {
+          "label": "Pricing Supplement No. 116, Series 2026-1",
+          "url": "https://ise-prodnr-eu-west-1-data-integration.s3-eu-west-1.amazonaws.com/202601/aa0f305c-e9dd-4058-bf9a-99353991aa10.pdf"
+        }
+      ],
+      "date": "January 15, 2026",
+      "anchors": "$90M of 4.710% notes; Funding Agreement No. 93; note ratings based on AAIA; no noteholder put"
+    },
+    {
+      "id": "S11",
+      "document": "Pricing Supplement No. 117, Series 2026-2",
+      "links": [
+        {
+          "label": "Pricing Supplement No. 117, Series 2026-2",
+          "url": "https://ise-prodnr-eu-west-1-data-integration.s3-eu-west-1.amazonaws.com/202601/9682e6ff-e6ca-4984-9bf5-b19114b28e11.pdf"
+        }
+      ],
+      "date": "January 15, 2026",
+      "anchors": "A second series on the same terms, due December 11, 2030"
+    },
+    {
+      "id": "S12",
+      "document": "Athene Fixed Income Investor Presentation",
+      "links": [
+        {
+          "label": "Athene Fixed Income Investor Presentation",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22576/pdf/Q3_2026_Fixed_Income_Investor_Presentation_FINAL.pdf"
+        }
+      ],
+      "date": "November 12, 2026",
+      "anchors": "T+117 five-year FABN secondary spread and peer row; ~170 bp origination spread; narrow private credit at $81B gross and $61B net; FHLB collateral"
+    },
+    {
+      "id": "S13",
+      "document": "Athene Corporate Structure Overview",
+      "links": [
+        {
+          "label": "Athene Corporate Structure Overview",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22559/pdf/Athene+Corporate+Structure+Overview_2026_FINAL.pdf"
+        }
+      ],
+      "date": "August 11, 2026",
+      "anchors": "Athene's backstop of policies ceded to ACRA; Bermuda reinsurance"
+    },
+    {
+      "id": "S14",
+      "document": "Athene Asset Portfolio Compendium",
+      "links": [
+        {
+          "label": "Athene Asset Portfolio Compendium",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22536/pdf/Athene+Asset+Compendium+-+May+2026.pdf"
+        }
+      ],
+      "date": "May 2026",
+      "anchors": "Private letter ratings on 13% of gross invested assets at December 31, 2025"
+    },
+    {
+      "id": "S15",
+      "document": "Athene \"Affiliated\" & \"Related Party\" Assets",
+      "links": [
+        {
+          "label": "Athene \"Affiliated\" & \"Related Party\" Assets",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22537/pdf/Affiliated++Related+Party+Assets+-+May+2026.pdf"
+        }
+      ],
+      "date": "May 2026",
+      "anchors": "Indicative spreads at April 13, 2026, including BBB public corporates at T+105"
+    },
+    {
+      "id": "S16",
+      "document": "Athene Asset Portfolio Risk and Stress Considerations",
+      "links": [
+        {
+          "label": "Athene Asset Portfolio Risk and Stress Considerations",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2271/22571/pdf/2026+Asset+Risk+Stress+Considerations+Presentation_FINAL.pdf"
+        }
+      ],
+      "date": "September 21, 2026",
+      "anchors": "Excess-capital impact of $(4.4)B baseline and $(7.3)B deep recession, portfolio at March 31, 2026"
+    },
+    {
+      "id": "S17",
+      "document": "Athene Bermuda Sub-Group Financial Condition Report 2025",
+      "links": [
+        {
+          "label": "Athene Bermuda Sub-Group Financial Condition Report 2025",
+          "url": "https://www.athene.com/binaries/content/assets/bermuda/about/financials/2025/athene-bermuda-sub-group---2025-financial-condition-report.pdf"
+        }
+      ],
+      "date": "April 2026",
+      "anchors": "Precise ACRA 1 ownership (63.45% / 36.55%); ACRA 2 move from 60% to 63%"
+    },
+    {
+      "id": "S18",
+      "document": "Fitch Ratings, Athene Holding Ltd.",
+      "links": [
+        {
+          "label": "Fitch Ratings, Athene Holding Ltd.",
+          "url": "https://d1io3yog0oux5.cloudfront.net/_02308dc2474887b5c482141802f77e11/athene/db/2408/22163/agency_report/Fitch+Athene+Holding+Ltd.+Aug+2026.pdf"
+        }
+      ],
+      "date": "August 21, 2026",
+      "anchors": "Funding agreements at 25% of gross reserves, viewed \"with caution\"; 2.2x equity; about 10x operating leverage; 12% ROE in 2025; downgrade sensitivities"
+    },
+    {
+      "id": "S19",
+      "document": "NAIC Capital Markets Bureau, Funding Agreement-Backed Notes primer",
+      "links": [
+        {
+          "label": "NAIC Capital Markets Bureau, Funding Agreement-Backed Notes primer",
+          "url": "https://content.naic.org/sites/default/files/capital-markets-fabn-primer.pdf"
+        }
+      ],
+      "date": "February 2026",
+      "anchors": "Operating rather than financial leverage; match-funding; absence of puts; three-to-five-year maturities"
+    },
+    {
+      "id": "S20",
+      "document": "NAIC staff memorandum, Funding Agreement Blanks Proposal (draft)",
+      "links": [
+        {
+          "label": "NAIC staff memorandum, Funding Agreement Blanks Proposal (draft)",
+          "url": "https://content.naic.org/sites/default/files/inline-files/FABN%20Blanks%20proposal%20memo.pdf"
+        }
+      ],
+      "date": "November 7, 2025",
+      "anchors": "Proposed FABN disclosures, including maturity buckets"
+    },
+    {
+      "id": "S21",
+      "document": "NAIC RBC Proposal Form 2025-22-IRE",
+      "links": [
+        {
+          "label": "NAIC RBC Proposal Form 2025-22-IRE",
+          "url": "https://content.naic.org/sites/default/files/inline-files/Proposal%202025-22-IRE%20Final.pdf"
+        }
+      ],
+      "date": "November 11, 2025",
+      "anchors": "Background on CLO capital reporting. Not used in the script"
+    },
+    {
+      "id": "S22",
+      "document": "American Academy of Actuaries, RBC C-1 CLO Factors",
+      "links": [
+        {
+          "label": "American Academy of Actuaries, RBC C-1 CLO Factors",
+          "url": "https://actuary.org/wp-content/uploads/2026/10/life-report-CLOModelDoc.pdf"
+        }
+      ],
+      "date": "October 2026",
+      "anchors": "Background on CLO capital factors. Not used in the script"
+    },
+    {
+      "id": "S23",
+      "document": "Milliman, Life RBC C-1 factors: 2021 update",
+      "links": [
+        {
+          "label": "Milliman, Life RBC C-1 factors: 2021 update",
+          "url": "https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2021-Articles/11-18-21-RBC_C1_factors.pdf"
+        }
+      ],
+      "date": "November 2021",
+      "anchors": "Secondary. Bond factors: 2.17% at NAIC 2.C, 3.15% at 3.A, 7.39% at 4.A, pre-tax"
+    },
+    {
+      "id": "S24",
+      "document": "DLA Piper, NAIC 2026 year-in-review and 2027 preview",
+      "links": [
+        {
+          "label": "DLA Piper, NAIC 2026 year-in-review and 2027 preview",
+          "url": "https://www.dlapiper.com/en/insights/publications/2026/12/naic-2026-year-in-review-and-2027-preview"
+        }
+      ],
+      "date": "December 18, 2026",
+      "anchors": "Secondary. Background on CLO factor adoption. Not used in the script"
+    },
+    {
+      "id": "S25",
+      "document": "Federal Reserve Financial Stability Report, Funding Risks",
+      "links": [
+        {
+          "label": "Federal Reserve Financial Stability Report, Funding Risks",
+          "url": "https://www.federalreserve.gov/publications/2026-may-financial-stability-report-funding-risks.htm"
+        }
+      ],
+      "date": "May 2026",
+      "anchors": "Life insurers' nontraditional liabilities of $531B in 4Q 2025, up 15% in real terms"
+    },
+    {
+      "id": "S26",
+      "document": "IMF Global Financial Stability Report",
+      "links": [
+        {
+          "label": "IMF Global Financial Stability Report",
+          "url": "https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial-stability-report-october-2026"
+        }
+      ],
+      "date": "October 2026",
+      "anchors": "Sector context on insurers' liquidity mismatches. Not used in the script"
+    },
+    {
+      "id": "S27",
+      "document": "Athene prospectus supplement, $1,000,000,000 of 6.150% Senior Notes due 2036",
+      "links": [
+        {
+          "label": "Athene prospectus supplement, $1,000,000,000 of 6.150% Senior Notes due 2036",
+          "url": "https://www.sec.gov/Archives/edgar/data/1527469/000119312526338262/d96020d424b2.htm"
+        }
+      ],
+      "date": "August 6, 2026",
+      "anchors": "Example of holding-company debt, which counts as financial leverage"
+    },
+    {
+      "id": "S28",
+      "document": "NAIC SVO memorandum, 30-day grace period for private letter rating updates",
+      "links": [
+        {
+          "label": "NAIC SVO memorandum, 30-day grace period for private letter rating updates",
+          "url": "https://content.naic.org/sites/default/files/inline-files/2025-008.01%20PP_Manual_PLR_Update_30-day_Grace.pdf"
+        }
+      ],
+      "date": "July 7, 2025",
+      "anchors": "Background on private letter ratings. Not used in the script"
+    }
+  ],
+  "video_snapshot": {
+    "label": "3Q 2026 Case-Study Snapshot",
+    "clips": [
+      "/assets/curriculum/module-01/video/module-01-ch01.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch02.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch03.mp4",
+      "/assets/curriculum/module-01/video/module-01-ch04.mp4"
+    ],
+    "policy": "The four rendered clips are a dated snapshot. Quarterly web refreshes read metrics from module-01-metrics.json and do not require video re-renders unless the structural mechanism changes."
+  }
+}

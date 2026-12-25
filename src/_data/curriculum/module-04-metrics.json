@@ -1,0 +1,370 @@
+{
+  "module_id": "module-04",
+  "snapshot_label": "2026 Market & FY2025 BDC Snapshot",
+  "as_of": "2026-12-24",
+  "refresh_cadence": "Refresh when FY BDC 10-Ks, quarterly default indices, or spread reports update. Update module-04-metrics.json and module-04-sources.json; do not re-render the four chapter videos unless the structural mechanism changes.",
+  "metrics": [
+    {
+      "id": "m04-01",
+      "figure": "ARCC middle-market definition",
+      "value": "EBITDA of $10M to $250M",
+      "basis": "ARCC's definition, not an industry standard",
+      "as_of": "FY2025 10-K",
+      "source_ids": [
+        "S1"
+      ],
+      "used_in": "V1.4",
+      "required_label": "ARCC's definition, not an industry standard",
+      "status": "verified"
+    },
+    {
+      "id": "m04-02",
+      "figure": "BCRED weighted average portfolio company EBITDA",
+      "value": "$264M",
+      "basis": "Excludes quoted and asset-backed investments",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S3"
+      ],
+      "used_in": "V1.4",
+      "required_label": "Excludes quoted and asset-backed investments",
+      "status": "verified"
+    },
+    {
+      "id": "m04-03",
+      "figure": "ARCC unitranche loans at fair value",
+      "value": "$11,239M",
+      "basis": "ARCC's own classification",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S1"
+      ],
+      "used_in": "V2.3",
+      "required_label": "ARCC's own classification",
+      "status": "verified"
+    },
+    {
+      "id": "m04-04",
+      "figure": "OBDC unitranche share of first-lien debt",
+      "value": "50%",
+      "basis": "Denominator is first-lien debt, not total investments",
+      "as_of": "Dec 31, 2025",
+      "source_ids": [
+        "S2"
+      ],
+      "used_in": "V2.3",
+      "required_label": "Denominator is first-lien debt, not total investments",
+      "status": "verified"
+    },
+    {
+      "id": "m04-05",
+      "figure": "New-issue private credit spread",
+      "value": "502 bp",
+      "basis": "PitchBook LCD, as reported by Kadenwood Capital",
+      "as_of": "3 months to Aug 31, 2026",
+      "source_ids": [
+        "S21"
+      ],
+      "used_in": "V1.4",
+      "required_label": "PitchBook LCD, as reported by Kadenwood Capital",
+      "status": "verified"
+    },
+    {
+      "id": "m04-06",
+      "figure": "Private credit premium over syndicated loans",
+      "value": "162 bp",
+      "basis": "Same",
+      "as_of": "3 months to Aug 31, 2026",
+      "source_ids": [
+        "S21"
+      ],
+      "used_in": "V1.4",
+      "required_label": "Same",
+      "status": "verified"
+    },
+    {
+      "id": "m04-07",
+      "figure": "Syndicated loans that are covenant-lite",
+      "value": "More than 90%",
+      "basis": "Cited by Morningstar",
+      "as_of": "Published Nov 13, 2026",
+      "source_ids": [
+        "S22"
+      ],
+      "used_in": "V5.1, cheat sheet",
+      "required_label": "Cited by Morningstar",
+      "status": "verified"
+    },
+    {
+      "id": "m04-08",
+      "figure": "KLDiscovery First Lien Net Leverage cap",
+      "value": "7.00x, tested each fiscal quarter",
+      "basis": "One deal, not a market norm",
+      "as_of": "Feb 8, 2021",
+      "source_ids": [
+        "S7"
+      ],
+      "used_in": "V5.1",
+      "required_label": "One deal, not a market norm",
+      "status": "verified"
+    },
+    {
+      "id": "m04-09",
+      "figure": "Everaxis covenant-lite unitranche",
+      "value": "About €30M EBITDA",
+      "basis": "One European deal, as reported by 9fin",
+      "as_of": "Dec 4, 2026",
+      "source_ids": [
+        "S23"
+      ],
+      "used_in": "V5.1",
+      "required_label": "One European deal, as reported by 9fin",
+      "status": "pending_verification"
+    },
+    {
+      "id": "m04-10",
+      "figure": "OBDC PIK interest, share of investment income",
+      "value": "6.9%",
+      "basis": "Company-reported. Excludes PIK dividends",
+      "as_of": "FY2025",
+      "source_ids": [
+        "S2"
+      ],
+      "used_in": "V5.3",
+      "required_label": "Company-reported. Excludes PIK dividends",
+      "status": "verified"
+    },
+    {
+      "id": "m04-11",
+      "figure": "ADS PIK interest, share of investment income",
+      "value": "2.2%",
+      "basis": "Company-reported",
+      "as_of": "FY2025",
+      "source_ids": [
+        "S4"
+      ],
+      "used_in": "V5.3",
+      "required_label": "Company-reported",
+      "status": "verified"
+    },
+    {
+      "id": "m04-12",
+      "figure": "Fitch US private credit default rate",
+      "value": "5.8%",
+      "basis": "As reported by Alternative Credit Investor",
+      "as_of": "12 months to Nov 2026",
+      "source_ids": [
+        "S20"
+      ],
+      "used_in": "V5.4, cheat sheet",
+      "required_label": "As reported by Alternative Credit Investor",
+      "status": "verified"
+    },
+    {
+      "id": "m04-13",
+      "figure": "Proskauer default index",
+      "value": "2.41%",
+      "basis": "Principal-weighted. Full methodology is available only to clients",
+      "as_of": "Q3 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V5.4, cheat sheet",
+      "required_label": "Principal-weighted. Full methodology is available only to clients",
+      "status": "verified"
+    },
+    {
+      "id": "m04-14",
+      "figure": "Proskauer index sample",
+      "value": "746 senior-secured and unitranche loans",
+      "basis": "Loans in the index, not the whole market",
+      "as_of": "Q3 2026",
+      "source_ids": [
+        "S14"
+      ],
+      "used_in": "V5.4",
+      "required_label": "Loans in the index, not the whole market",
+      "status": "verified"
+    },
+    {
+      "id": "m04-15",
+      "figure": "KBRA DLD direct lending non-accrual rate",
+      "value": "2.3%",
+      "basis": "Non-accrual rate, by volume",
+      "as_of": "Published Dec 17, 2026",
+      "source_ids": [
+        "S19"
+      ],
+      "used_in": "V5.4, cheat sheet",
+      "required_label": "Non-accrual rate, by volume",
+      "status": "verified"
+    },
+    {
+      "id": "m04-16",
+      "figure": "RadioShack ABL capital structure",
+      "value": "$275M + $50M First Out; $120M Second Out; $140M Last Out",
+      "basis": "As reported",
+      "as_of": "Oct 2014",
+      "source_ids": [
+        "S9"
+      ],
+      "used_in": "V5.5",
+      "required_label": "",
+      "status": "verified"
+    },
+    {
+      "id": "m04-17",
+      "figure": "RadioShack reserves",
+      "value": "$5M expenses + $7M indemnification, vs. $120M sought",
+      "basis": "Settlement, not a ruling",
+      "as_of": "Mar 2015 hearings",
+      "source_ids": [
+        "S9"
+      ],
+      "used_in": "V5.5, Problem 4",
+      "required_label": "Settlement, not a ruling",
+      "status": "verified"
+    }
+  ],
+  "derived": [
+    {
+      "figure": "ARCC unitranche share of total investments",
+      "calculation": "11,239 / 29,484.8",
+      "result": "38.1%",
+      "used_in": "V2.3",
+      "status": "derived"
+    },
+    {
+      "figure": "ARCC PIK interest share",
+      "calculation": "(184 + 17 + 18) / 3,052",
+      "result": "7.2%",
+      "used_in": "V5.3",
+      "status": "derived"
+    },
+    {
+      "figure": "BCRED PIK interest share",
+      "calculation": "467.495 / 7,589.581",
+      "result": "6.2%",
+      "used_in": "V5.3",
+      "status": "derived"
+    },
+    {
+      "figure": "ARCC Level 3 share",
+      "calculation": "28,692 / 29,485",
+      "result": "97.3%",
+      "used_in": "V5.3",
+      "status": "derived"
+    },
+    {
+      "figure": "OBDC Level 3 share",
+      "calculation": "15,572.1 / 16,470.9",
+      "result": "94.5%",
+      "used_in": "V5.3",
+      "status": "derived"
+    },
+    {
+      "figure": "BCRED Level 3 share",
+      "calculation": "75,023.4 / 82,199.3",
+      "result": "91.3%",
+      "used_in": "V5.3",
+      "status": "derived"
+    },
+    {
+      "figure": "ADS Level 3 share",
+      "calculation": "18,656.9 / 24,515.6 (before cash equivalents)",
+      "result": "76.1%",
+      "used_in": "V5.3",
+      "status": "derived"
+    }
+  ],
+  "illustrative": [
+    {
+      "parameter": "Facility size and split",
+      "value": "$200M: $80M first-out, $120M last-out",
+      "status": "illustrative",
+      "note": "Illustrative input (module outline)",
+      "used_in": "V1.1, Part 4, V5.6, widget, Problems 3 to 5"
+    },
+    {
+      "parameter": "Margins",
+      "value": "First-out SOFR + 325 bp; last-out SOFR + 700 bp",
+      "status": "illustrative",
+      "note": "Illustrative input (module outline)",
+      "used_in": "Part 4, widget"
+    },
+    {
+      "parameter": "Blended margin",
+      "value": "(80 × 325 + 120 × 700) / 200 = 550 bp",
+      "status": "illustrative",
+      "note": "Derived from illustrative inputs",
+      "used_in": "V4.2"
+    },
+    {
+      "parameter": "Skim",
+      "value": "80 × 2.25% = 120 × 1.50% = $1.8M per year",
+      "status": "illustrative",
+      "note": "Derived from illustrative inputs",
+      "used_in": "V4.3"
+    },
+    {
+      "parameter": "Distributable value under stress",
+      "value": "$120M, or 60% of par",
+      "status": "illustrative",
+      "note": "Illustrative input. Not a recovery forecast",
+      "used_in": "V4.4"
+    },
+    {
+      "parameter": "Recoveries under stress",
+      "value": "First-out 100%; last-out 33.3%; ratable 60%",
+      "status": "illustrative",
+      "note": "Derived from illustrative inputs",
+      "used_in": "V4.4"
+    },
+    {
+      "parameter": "Transfer under the AAL",
+      "value": "80 − 48 = $32M; 32 / 1.8 = 17.8 years of skim, undiscounted",
+      "status": "illustrative",
+      "note": "Derived from illustrative inputs",
+      "used_in": "V4.4"
+    },
+    {
+      "parameter": "Low offer",
+      "value": "$90M, leaving last-out $10M",
+      "status": "illustrative",
+      "note": "Illustrative input",
+      "used_in": "V4.5"
+    },
+    {
+      "parameter": "Larger comparison",
+      "value": "$500M: unitranche at 550 bp vs. $400M at 350 bp plus $100M at 750 bp",
+      "status": "illustrative",
+      "note": "Illustrative input (dossier § 5)",
+      "used_in": "Problems 1 and 2"
+    },
+    {
+      "parameter": "Problem-specific cash flows, dates, reserves, and the 8.00% first-out rate",
+      "value": "Stated in each problem",
+      "status": "illustrative",
+      "note": "Illustrative input",
+      "used_in": "Problems 3 to 5"
+    },
+    {
+      "parameter": "Widget defaults and test vectors",
+      "value": "See visual spec, section 7",
+      "status": "illustrative",
+      "note": "Illustrative",
+      "used_in": "Widget"
+    }
+  ],
+  "sources": [],
+  "video_snapshot": {
+    "label": "2026 Market & FY2025 BDC Snapshot",
+    "clips": [
+      "/assets/curriculum/module-04/video/module-04-ch01.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch02.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch03.mp4",
+      "/assets/curriculum/module-04/video/module-04-ch04.mp4"
+    ],
+    "policy": "The four rendered clips are a dated snapshot. Later 10-K or market-data refreshes update the web layer from module-04-metrics.json and do not require video re-renders unless the structural mechanism changes."
+  }
+}

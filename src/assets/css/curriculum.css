@@ -73,7 +73,7 @@ select:focus-visible {
 .curr-footer,
 .curr-index,
 .curr-wrap {
-  max-width: 1120px;
+  max-width: 1200px;
   margin-inline: auto;
   padding-inline: 20px;
 }
@@ -753,7 +753,7 @@ noscript .calc-interactive {
   display: none;
 }
 
-@media (min-width: 720px) {
+@media (min-width: 768px) {
   body.curriculum-page {
     font-size: 17px;
   }
@@ -763,7 +763,7 @@ noscript .calc-interactive {
   }
 }
 
-@media (min-width: 1120px) {
+@media (min-width: 1200px) {
   .companion-grid {
     grid-template-columns: 7fr 5fr;
     align-items: start;
@@ -775,7 +775,7 @@ noscript .calc-interactive {
   }
 }
 
-@media (max-width: 719px) {
+@media (max-width: 767px) {
   h1 {
     font-size: 30px;
   }
