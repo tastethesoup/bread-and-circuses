@@ -1,0 +1,280 @@
+<section class="chapter" id="problems">
+  <h2>5 Analyst Mechanism Problems</h2>
+  <p>Work each problem before reading the solution. Use reported figures where given. Anything marked <strong>Illustrative</strong> is a teaching assumption.</p>
+  <p><button type="button" class="problem-toggle" id="toggle-solutions">Show / Hide All Solutions</button></p>
+
+  <article class="problem" id="problem-1">
+    <h3>Problem 1: From FABN Spread to SRE</h3>
+    <p>An insurer issues an <strong>Illustrative</strong> $500M FABN. Use these inputs.</p>
+    <table>
+      <thead><tr><th>Input</th><th>Value</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>NIER / fees / COF</td><td class="fig">5.38% / 0.05% / 4.05%</td><td>S2, 3Q 2026</td></tr>
+        <tr><td>Operating expenses / financing costs</td><td class="fig">0.13% / 0.19%</td><td>S2, 3Q 2026</td></tr>
+        <tr><td>FABN secondary spread</td><td class="fig">T+117</td><td>S12, November 9, 2026</td></tr>
+        <tr><td>Apollo IG origination spread</td><td class="fig">~170 bp over public corporates</td><td>S12</td></tr>
+        <tr><td>BBB public corporates</td><td class="fig">T+105</td><td>S15, April 13, 2026</td></tr>
+        <tr><td>Funding-agreement crediting rate</td><td class="fig">4.7%</td><td>S1, nine months 2026</td></tr>
+        <tr><td>Funding agreements, net</td><td class="fig">$80,245M</td><td>S2</td></tr>
+      </tbody>
+    </table>
+    <p><strong>(a)</strong> Calculate annual net investment spread and net spread in dollars, using Athene's portfolio averages.</p>
+    <p><strong>(b)</strong> A colleague subtracts 117 from 170 and reports a 53 bp margin. Correct the calculation and give the net margin.</p>
+    <p><strong>(c)</strong> Recalculate the net spread with a 4.7% funding cost. What asset yield would restore the 1.06% average?</p>
+    <p><strong>(d)</strong> Scale the result to the net funding-agreement book. Why is it wrong to use $98.6B instead?</p>
+    <p><strong>(e)</strong> Calculate the pre-tax return on capital at 14.8x and at 10x. Repeat with an <strong>Illustrative</strong> annual credit loss of 25 bp.</p>
+    <div class="self-check"><label for="p1-net">Self-check: net spread on $500M ($M)</label><input id="p1-net" type="text" inputmode="decimal"><button type="button" data-check="p1-net" data-expect="5.3" data-tol="0.05">Check</button><span class="check-result" id="p1-net-result"></span></div>
+    <details class="worked-solution">
+      <summary>Reveal Worked Solution</summary>
+      <p><strong>(a)</strong> Net investment spread is 5.38 + 0.05 − 4.05 = 1.38%, or <strong>$6.9M</strong>. Net spread is 1.38 − 0.13 − 0.19 = 1.06%, or <strong>$5.3M</strong>.</p>
+      <p><strong>(b)</strong> The two spreads use different benchmarks. T+117 is over Treasuries, and 170 bp is over public corporates. Put the asset on a Treasury basis first.</p>
+      <table>
+        <thead><tr><th>Step</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Asset: 105 + 170</td><td class="fig">T+275</td></tr>
+          <tr><td>Gross gap: 275 − 117</td><td class="fig">158 bp</td></tr>
+          <tr><td>Less expenses and financing: 158 − 32</td><td class="fig">126 bp</td></tr>
+          <tr><td>On $500M</td><td class="fig"><strong>$6.3M a year</strong></td></tr>
+        </tbody>
+      </table>
+      <p>The estimate is rough. T+105 is a BBB quote from April, 170 bp is a twelve-month average across comparable ratings, and T+117 is a secondary quote from November.</p>
+      <p><strong>(c)</strong> Net spread is 5.38 + 0.05 − 4.70 − 0.32 = <strong>0.41%</strong>, or $2.05M. To earn 1.06%, the asset must yield 4.70 + 0.32 + 1.06 − 0.05 = <strong>6.03%</strong>. That is 65 bp above the portfolio's 5.38%.</p>
+      <p>This is the economic case for higher-spread origination. The 4.7% rate covers nine months on the GAAP contract basis, while the other inputs are third-quarter net-basis rates, so the 65 bp is an estimate.</p>
+      <p><strong>(d)</strong> 80,245 × 1.06% = <strong>$851M a year</strong>. The 1.06% rate is earned on net assets and accrues to Athene. The $98.6B includes the share of ACRA owned by outside investors, so applying 1.06% to it gives $1,045M and credits Athene with income that belongs to others. The $851M is also a scale illustration: it assumes funding agreements earn the company-wide margin.</p>
+      <p><strong>(e)</strong></p>
+      <table>
+        <thead><tr><th>Capital multiple</th><th>Capital behind $500M</th><th>Return at 1.06%</th><th>Return after 25 bp of losses (0.81%)</th></tr></thead>
+        <tbody>
+          <tr><td>14.8x, adjusted common equity</td><td class="fig">$33.8M</td><td class="fig">15.7%</td><td class="fig">12.0%</td></tr>
+          <tr><td>10x, Fitch operating leverage</td><td class="fig">$50.0M</td><td class="fig">10.6%</td><td class="fig">8.1%</td></tr>
+        </tbody>
+      </table>
+      <p>A 25 bp credit loss removes 24% of the net spread, and therefore 24% of the return at any multiple. Reported SRE would not show it, because SRE excludes credit losses.</p>
+      <p><strong>Check your work.</strong> If you wrote "Athene earns 106 bp on FABNs", rewrite it. Athene does not disclose that margin.</p>
+    </details>
+  </article>
+
+  <article class="problem" id="problem-2">
+    <h3>Problem 2: Gross, Net and ACRA</h3>
+    <table>
+      <thead><tr><th>$ millions</th><th>Dec 31, 2025</th><th>Sep 30, 2026</th></tr></thead>
+      <tbody>
+        <tr><td>Gross invested assets</td><td class="fig">386,973</td><td class="fig">423,695</td></tr>
+        <tr><td>ACRA noncontrolling interests</td><td class="fig">(94,559)</td><td class="fig">(101,204)</td></tr>
+        <tr><td>Net invested assets</td><td class="fig">292,414</td><td class="fig">322,491</td></tr>
+        <tr><td>Net reserve liabilities</td><td class="fig">271,233</td><td class="fig">298,118</td></tr>
+        <tr><td>ACRA NCI reserve liabilities</td><td>not given</td><td class="fig">95,156</td></tr>
+        <tr><td>Adjusted common equity</td><td class="fig">22,843</td><td class="fig">21,826</td></tr>
+      </tbody>
+    </table>
+    <p>Source: S2. Funding-agreement programs, gross: FABN $32.6B, FHLB $29.9B, FABR $26.8B, direct $6.1B, long-term repo $3.2B (S1). Funding agreements, net: $80,245M (S2). GAAP funding agreements: $94,811M (S1).</p>
+    <p><strong>(a)</strong> Reconcile gross to net at both dates. How much of the nine-month growth in gross assets belongs to Athene?</p>
+    <p><strong>(b)</strong> Calculate gross reserve liabilities and the funding-agreement share on a gross basis. Compare it with Fitch's 25%.</p>
+    <p><strong>(c)</strong> Calculate asset leverage. A colleague reports 19.4x. What went wrong?</p>
+    <p><strong>(d)</strong> Net invested assets exceed net reserve liabilities by $24.4B. Is that Athene's equity?</p>
+    <p><strong>(e)</strong> A memo says "FABNs are 41% of Athene's funding agreements." Find the error and correct it.</p>
+    <div class="self-check"><label for="p2-lev">Self-check: asset leverage (x)</label><input id="p2-lev" type="text"><button type="button" data-check="p2-lev" data-expect="14.8" data-tol="0.05">Check</button><span class="check-result" id="p2-lev-result"></span></div>
+    <details class="worked-solution">
+      <summary>Reveal Worked Solution</summary>
+      <p><strong>(a)</strong> December: 386,973 − 94,559 = 292,414. September: 423,695 − 101,204 = 322,491.</p>
+      <table>
+        <thead><tr><th>Growth, nine months</th><th>$ millions</th><th>%</th></tr></thead>
+        <tbody>
+          <tr><td>Gross</td><td class="fig">36,722</td><td class="fig">9.5%</td></tr>
+          <tr><td>Net (Athene)</td><td class="fig">30,077</td><td class="fig">10.3%</td></tr>
+          <tr><td>ACRA NCI</td><td class="fig">6,645</td><td class="fig">7.0%</td></tr>
+        </tbody>
+      </table>
+      <p>Athene's share of the increase is 30,077 / 36,722 = <strong>82%</strong>. The outside share of gross assets fell from 24.4% to 23.9%.</p>
+      <p><strong>(b)</strong> Gross reserve liabilities are 298,118 + 95,156 = <strong>$393,274M</strong>. The five programs total $98.6B, so the share is 98.6 / 393.3 = <strong>25.1%</strong>. That is in line with Fitch's 25%, although Fitch's figure is for the first quarter. On a net basis the share is 26.9%, because the two sides of the ratio shrink by different proportions.</p>
+      <p><strong>(c)</strong> Correct leverage is 322,491 / 21,826 = <strong>14.8x</strong>. The colleague divided gross assets by Athene's own equity: 423,695 / 21,826 = 19.4x. The $101.2B of additional assets is supported by outside investors' capital in ACRA, and that capital is missing from the denominator.</p>
+      <p>The 19.4x figure does point to a real question. Athene backstops policies ceded to ACRA, so its obligations in a severe loss extend beyond its net share. Treat that as a contingent exposure and analyze it separately.</p>
+      <p><strong>(d)</strong> No. The $24,373M is an excess of assets over reserves, before Athene's debt, preferred stock and other balance-sheet items. Adjusted common equity is $21,826M, and it is a non-GAAP measure with its own adjustments.</p>
+      <p><strong>(e)</strong> The memo divided $32.6B, which is gross, by $80.2B, which is net: 40.6%. On one basis the answer is 32.6 / 98.6 = <strong>33.1%, gross</strong>. A net share cannot be calculated, because Athene gives no net FABN figure. The $94.8B GAAP balance is a third basis and does not fix the ratio.</p>
+    </details>
+  </article>
+
+  <article class="problem" id="problem-3">
+    <h3>Problem 3: Priority Under Iowa Code § 507C.42</h3>
+    <p>A <strong>hypothetical</strong> Iowa life insurer enters liquidation. All amounts are <strong>Illustrative</strong> units, and the insurer is not AAIA.</p>
+    <table>
+      <thead><tr><th>Item</th><th>Units</th></tr></thead>
+      <tbody>
+        <tr><td>Assets at liquidation value, including pledged collateral</td><td class="fig">92.0</td></tr>
+        <tr><td>Secured creditor claim</td><td class="fig">10.0</td></tr>
+        <tr><td>Collateral pledged to the secured creditor (included in the 92.0)</td><td class="fig">11.3</td></tr>
+        <tr><td>Administration costs</td><td class="fig">1.0</td></tr>
+        <tr><td>Annuity policyholder claims</td><td class="fig">70.0</td></tr>
+        <tr><td>Funding agreements backing FABNs, principal and interest</td><td class="fig">20.0</td></tr>
+        <tr><td>General creditors, including tax gross-up claims</td><td class="fig">3.0</td></tr>
+        <tr><td>Notes issued by the insurer's holding company</td><td class="fig">5.0</td></tr>
+      </tbody>
+    </table>
+    <p><strong>(a)</strong> Distribute the estate. What do FABN investors recover?</p>
+    <p><strong>(b)</strong> The collateral turns out to be worth 8.0, and all other assets hold their value. Redo the distribution.</p>
+    <p><strong>(c)</strong> Suppose funding agreements ranked with general creditors. What would FABN investors recover, and who would gain?</p>
+    <p><strong>(d)</strong> Name three limits on the claim that "FABNs are as safe as a policy."</p>
+    <div class="self-check"><label for="p3-rec">Self-check: Class 2 recovery (%)</label><input id="p3-rec" type="text"><button type="button" data-check="p3-rec" data-expect="90" data-tol="0.05">Check</button><span class="check-result" id="p3-rec-result"></span></div>
+    <details class="worked-solution">
+      <summary>Reveal Worked Solution</summary>
+      <p><strong>(a)</strong></p>
+      <table>
+        <thead><tr><th>Step</th><th>Units</th><th>Remaining</th></tr></thead>
+        <tbody>
+          <tr><td>Assets</td><td></td><td class="fig">92.0</td></tr>
+          <tr><td>Secured creditor, paid in full from collateral; surplus of 1.3 returns to the estate</td><td class="fig">10.0</td><td class="fig">82.0</td></tr>
+          <tr><td>Class 1, administration</td><td class="fig">1.0</td><td class="fig">81.0</td></tr>
+          <tr><td>Class 2 claims: 70.0 + 20.0 = 90.0</td><td class="fig">81.0</td><td class="fig">0.0</td></tr>
+          <tr><td>General creditors</td><td class="fig">0.0</td><td class="fig">0.0</td></tr>
+          <tr><td>Holding-company noteholders</td><td class="fig">0.0</td><td class="fig">0.0</td></tr>
+        </tbody>
+      </table>
+      <p>Class 2 recovers 81.0 / 90.0 = <strong>90.0%</strong>. Policyholders receive 63.0, and the trust receives 18.0 for noteholders. The holding-company notes are not claims on this estate. Their holders depend on a residual, which is zero.</p>
+      <p><strong>(b)</strong> Unpledged assets are 92.0 − 11.3 = 80.7. The secured creditor takes the 8.0 of collateral and has a 2.0 shortfall. Under the offering memorandum's description, that shortfall ranks pari passu with policyholders.</p>
+      <table>
+        <thead><tr><th>Item</th><th>Units</th></tr></thead>
+        <tbody>
+          <tr><td>Available to Class 2: 80.7 − 1.0</td><td class="fig">79.7</td></tr>
+          <tr><td>Class 2 claims: 70.0 + 20.0 + 2.0</td><td class="fig">92.0</td></tr>
+          <tr><td>Recovery rate</td><td class="fig"><strong>86.6%</strong></td></tr>
+          <tr><td>Policyholders / FABN trust / secured shortfall</td><td class="fig">60.6 / 17.3 / 1.7</td></tr>
+        </tbody>
+      </table>
+      <p>The secured creditor recovers 9.7 of 10.0, or 97%. Pledging assets protects one creditor first, and any shortfall then dilutes Class 2. That is why FHLB collateral belongs in FABN analysis.</p>
+      <p><strong>(c)</strong> Policyholders would be the only claimants in Class 2. They would take 70.0 of the 81.0 and be paid in full. The remaining 11.0 would be shared across 20.0 + 3.0 = 23.0 of claims, a recovery of <strong>47.8%</strong>. FABN investors would receive 9.6 in place of 18.0.</p>
+      <table>
+        <thead><tr><th></th><th>FABN recovery</th><th>Policyholder recovery</th></tr></thead>
+        <tbody>
+          <tr><td>Class 2 ranking</td><td class="fig">90.0%</td><td class="fig">90.0%</td></tr>
+          <tr><td>General creditor ranking</td><td class="fig">47.8%</td><td class="fig">100.0%</td></tr>
+        </tbody>
+      </table>
+      <p>In this example the ranking is worth 8.4 units to FABN investors. Policyholders give up 7.0, and general creditors give up 1.4. The higher rating on FABNs reflects a claim shared with policyholders.</p>
+      <p><strong>(d)</strong> Any three of these:</p>
+      <ol>
+        <li>The claim is indirect. Noteholders have no direct right of action against the insurer and act through the trust's collateral.</li>
+        <li>Tax gross-up amounts may rank only with general creditors.</li>
+        <li>Secured creditors are paid first from their collateral.</li>
+        <li>The ranking rests on statute and counsel's opinion. The offering memorandum says the underlying analysis has received little or no administrative or judicial consideration.</li>
+        <li>Priority sets the order of payment. It does not set the timing or guarantee full recovery.</li>
+      </ol>
+    </details>
+  </article>
+
+  <article class="problem" id="problem-4">
+    <h3>Problem 4: Diagnosing 61% and 19%</h3>
+    <p>Three people describe the same portfolio.</p>
+    <ul>
+      <li><strong>Analyst A:</strong> "Athene is 61% private credit, so it holds about $197B of leveraged direct lending."</li>
+      <li><strong>Analyst B:</strong> "The 61% is a scare number. The real figure is $61B."</li>
+      <li><strong>Analyst C:</strong> "Only 19% of the book is private, so 81% can be sold quickly."</li>
+    </ul>
+    <p>Use net invested assets of $322,491M, gross invested assets of $423,695M, commercial mortgage loans at 12.0% and residential mortgage loans at 13.6% of net invested assets. On the narrow definition, use $81B gross, 96% investment grade. Leveraged lending is about 0.4% of gross invested assets.</p>
+    <p><strong>(a)</strong> Convert both definitions to dollars on the net basis, and size the gap.</p>
+    <p><strong>(b)</strong> Explain as much of the gap as the disclosed data allows. State your assumptions.</p>
+    <p><strong>(c)</strong> Correct each statement.</p>
+    <p><strong>(d)</strong> Which definition answers each question: peer comparison; exit liquidity in stress; below-investment-grade corporate exposure?</p>
+    <details class="worked-solution">
+      <summary>Reveal Worked Solution</summary>
+      <p><strong>(a)</strong></p>
+      <table>
+        <thead><tr><th>Definition</th><th>Share</th><th>Net amount</th></tr></thead>
+        <tbody>
+          <tr><td>Broad</td><td class="fig">~61%</td><td class="fig">~$196.7B</td></tr>
+          <tr><td>Narrow</td><td class="fig">~19%</td><td class="fig">~$61.3B, which matches the $61B Athene reports</td></tr>
+          <tr><td>Gap</td><td class="fig">~42 points</td><td class="fig">~$135.4B</td></tr>
+        </tbody>
+      </table>
+      <p><strong>(b)</strong> Commercial and residential mortgage loans are 12.0 + 13.6 = 25.6 points, or $82.7B. The remainder is 42 − 25.6 = about 16 points, or about $53B. It includes Rule 144A and other credit that is neither government-backed nor publicly registered, and that the industry definition leaves out.</p>
+      <p>Two assumptions support this split. All mortgage loans meet the broad definition, and none meet the narrow one. Athene does not publish the bridge, so present it as an estimate.</p>
+      <p><strong>(c)</strong></p>
+      <table>
+        <thead><tr><th>Statement</th><th>Error</th><th>Correction</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>Treats a definition based on registration as a measure of leverage</td><td>$197B is approximately right for the broad definition. It includes mortgage loans, Rule 144A credit and investment-grade ABS. Leveraged lending is about 0.4% of gross assets, or $1.7B</td></tr>
+          <tr><td>B</td><td>Confuses a percentage with a dollar amount</td><td>61% is the broad share. $61B is the narrow amount, net. Both are reported by Athene</td></tr>
+          <tr><td>C</td><td>Treats "outside the narrow definition" as "liquid"</td><td>The other 81% includes $82.7B of mortgage loans, or 25.6% of the book, along with Rule 144A securities and alternatives</td></tr>
+        </tbody>
+      </table>
+      <p><strong>(d)</strong></p>
+      <table>
+        <thead><tr><th>Question</th><th>Best measure</th></tr></thead>
+        <tbody>
+          <tr><td>Peer comparison</td><td>Narrow, ~19%, because it follows the industry convention</td></tr>
+          <tr><td>Exit liquidity in stress</td><td>Broad, ~61%, as a starting point. Then examine each asset class and any pledged collateral</td></tr>
+          <tr><td>Below-investment-grade corporate exposure</td><td>Neither. Use NAIC designations (3.0% of designated assets below investment grade) and the leveraged-lending figure</td></tr>
+        </tbody>
+      </table>
+      <p>Within the narrow definition, 4% is below investment grade: 0.04 × $81B = $3.2B, gross.</p>
+    </details>
+  </article>
+
+  <article class="problem" id="problem-5">
+    <h3>Problem 5: Downgrades Meet a Maturity Wall</h3>
+    <p>All portfolio sizes and shocks are <strong>Illustrative</strong>. Capital factors are pre-tax life RBC bond factors (S23, secondary).</p>
+    <table>
+      <thead><tr><th>Designation</th><th>2.C</th><th>3.A</th><th>3.B</th><th>3.C</th><th>4.A</th></tr></thead>
+      <tbody>
+        <tr><td>Factor</td><td class="fig">2.17%</td><td class="fig">3.15%</td><td class="fig">4.54%</td><td class="fig">6.02%</td><td class="fig">7.39%</td></tr>
+      </tbody>
+    </table>
+    <p><strong>(a)</strong> An insurer holds $10B of NAIC 2.C bonds. Calculate the capital charge if the whole pool moves to 3.A, 3.C and 4.A. Is 2.C to 3.A a cliff?</p>
+    <p><strong>(b)</strong> Compare two downgrade patterns. In the first, 10% of the pool moves to 3.A. In the second, 40% of the pool shares one manager and platform, and all of it moves to 3.C.</p>
+    <p><strong>(c)</strong> The insurer also has $10B of funding agreements. Ladder A matures 20% in year 3. Ladder B matures 50%. Funding costs rise by 100 bp. Calculate the added annual cost and the net spread left on the refinanced balance, starting from 1.06%.</p>
+    <p><strong>(d)</strong> The market closes in year 3, and maturities must be met by selling bonds at 7.8% below amortized cost. Calculate the realized loss for each ladder.</p>
+    <p><strong>(e)</strong> For Ladder B, at what funding shock would selling cost the same as refinancing for five years? What does the comparison leave out?</p>
+    <details class="worked-solution">
+      <summary>Reveal Worked Solution</summary>
+      <p><strong>(a)</strong></p>
+      <table>
+        <thead><tr><th>Pool moves to</th><th>Charge on $10B</th><th>Increase</th></tr></thead>
+        <tbody>
+          <tr><td>2.C (start)</td><td class="fig">$217M</td><td></td></tr>
+          <tr><td>3.A</td><td class="fig">$315M</td><td class="fig">+$98M</td></tr>
+          <tr><td>3.C</td><td class="fig">$602M</td><td class="fig">+$385M</td></tr>
+          <tr><td>4.A</td><td class="fig">$739M</td><td class="fig">+$522M</td></tr>
+        </tbody>
+      </table>
+      <p>The move from 2.C to 3.A adds about 45% to the charge. That is a meaningful step. The larger increases come from falling further, so the severity of migration matters more than the crossing of the investment-grade line. These are factor-level charges, before covariance and other adjustments in the RBC formula.</p>
+      <p><strong>(b)</strong></p>
+      <table>
+        <thead><tr><th>Pattern</th><th>Calculation</th><th>Added charge</th></tr></thead>
+        <tbody>
+          <tr><td>Dispersed</td><td class="fig">$1B × (3.15% − 2.17%)</td><td class="fig">$9.8M</td></tr>
+          <tr><td>Clustered</td><td class="fig">$4B × (6.02% − 2.17%)</td><td class="fig">$154.0M</td></tr>
+        </tbody>
+      </table>
+      <p>The clustered case costs about <strong>16 times</strong> as much. Four times the balance moves, and each dollar moves almost four times as far. This is why related-party and manager concentration needs its own limit. For Athene, start with the $29.1B of structured securities managed by Apollo or an affiliate, and then test the overlap in underlying collateral.</p>
+      <p><strong>(c)</strong></p>
+      <table>
+        <thead><tr><th></th><th>Ladder A</th><th>Ladder B</th></tr></thead>
+        <tbody>
+          <tr><td>Refinanced in year 3</td><td class="fig">$2B</td><td class="fig">$5B</td></tr>
+          <tr><td>Added annual cost at +100 bp</td><td class="fig">$20M</td><td class="fig">$50M</td></tr>
+          <tr><td>Net spread before</td><td class="fig">$21.2M</td><td class="fig">$53.0M</td></tr>
+          <tr><td>Net spread after, at 0.06%</td><td class="fig">$1.2M</td><td class="fig">$3.0M</td></tr>
+        </tbody>
+      </table>
+      <p>On the refinanced balance, 106 bp of net spread falls to <strong>6 bp</strong>, and a shock of 106 bp would remove it. Both ladders have a weighted-average life of 3.0 years, yet Ladder B puts 2.5 times as much income at risk in one year.</p>
+      <p><strong>(d)</strong> Each $1 of amortized cost raises $0.922 of cash.</p>
+      <table>
+        <thead><tr><th></th><th>Ladder A</th><th>Ladder B</th></tr></thead>
+        <tbody>
+          <tr><td>Cash needed</td><td class="fig">$2.000B</td><td class="fig">$5.000B</td></tr>
+          <tr><td>Amortized cost sold: cash / 0.922</td><td class="fig">$2.169B</td><td class="fig">$5.423B</td></tr>
+          <tr><td>Realized loss</td><td class="fig"><strong>$169M</strong></td><td class="fig"><strong>$423M</strong></td></tr>
+        </tbody>
+      </table>
+      <p>SRE excludes realized investment losses, so the loss would reduce capital without appearing in the headline spread measure. The 7.8% is Athene's AFS average at September 30, 2026, applied here to a hypothetical insurer. The actual loss would depend on which bonds were sold.</p>
+      <p><strong>(e)</strong> Five years of added cost on $5B is $250M for each 100 bp. The break-even shock is 423 / 250 × 100 = <strong>169 bp</strong>, without discounting. Below that level, refinancing costs less.</p>
+      <p>The comparison leaves out four things:</p>
+      <ol>
+        <li><strong>Availability.</strong> Refinancing is an option only if the market is open. A closed market has no price.</li>
+        <li><strong>Income.</strong> Selling ends the spread on those assets. Refinancing keeps it.</li>
+        <li><strong>Recovery.</strong> Part of the discount reflects interest rates. A bond held to maturity and repaid in full recovers it. A sale does not.</li>
+        <li><strong>Feedback.</strong> The added capital charge in (b) and the realized loss in (d) reduce the same capital. Lower capital can weaken the insurer's rating, and FABNs are rated on that insurer, so the next maturity costs more.</li>
+      </ol>
+      <p><strong>Desk conclusion.</strong> Ask for the maturity ladder, the liquid unpledged assets available against the peak year, and the capital effect of a clustered downgrade. Run them together, because the refinancing and the downgrade are likely to arrive in the same market.</p>
+    </details>
+  </article>
+</section>

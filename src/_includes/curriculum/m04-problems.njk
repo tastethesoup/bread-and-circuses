@@ -1,0 +1,232 @@
+<section class="chapter" id="analyst-problems">
+  <h2>Five Analyst Mechanism Problems</h2>
+  <p>All cash flows, splits, margins, dates, and values are <strong>illustrative</strong> unless a source ID is given. Margins exclude SOFR. Ignore fees and enforcement costs unless the problem states them. Work each problem before reading its solution.</p>
+  <p><button type="button" class="problem-toggle" id="toggle-solutions">Show / Hide All Solutions</button></p>
+
+  <article class="problem">
+    <h3>Problem 1. Solve for the skim</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span></p>
+    <p>A sponsor-backed borrower with $100M of EBITDA needs $500M. It has two proposals:</p>
+    <ul>
+      <li><strong>Split structure:</strong> $400M first lien at SOFR + 350 bp, and $100M second lien at SOFR + 750 bp.</li>
+      <li><strong>Unitranche:</strong> $500M at SOFR + 550 bp. Behind the AAL, first-out holds $125M at SOFR + 325 bp.</li>
+    </ul>
+    <p>a. What margin does last-out earn?</p>
+    <p>b. What is the annual skim? Prove it from both sides.</p>
+    <p>c. What does the unitranche cost the borrower each year, compared with the split structure?</p>
+    <p>d. First-out asks to raise its share to $200M at the same 325 bp. The borrower's rate stays at 550 bp. What happens to last-out's margin and to its recovery if distributable value is 60% of par? Is last-out better off?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>a.</strong> Last-out principal is 500 − 125 = $375M.</p>
+      <pre class="fig">l = (500 × 550 − 125 × 325) / 375
+  = (275,000 − 40,625) / 375
+  = 625 bp</pre>
+      <p><strong>b.</strong> From first-out: $125M × (5.50% − 3.25%) = $2.8125M. From last-out: $375M × (6.25% − 5.50%) = $2.8125M. The two sides match, so the split is consistent.</p>
+      <p><strong>c.</strong></p>
+      <table>
+        <thead><tr><th>Structure</th><th>Annual margin cost</th><th>Blended margin</th></tr></thead>
+        <tbody>
+          <tr><td>Split: 400 × 3.50% + 100 × 7.50%</td><td class="fig">$21.5M</td><td class="fig">430 bp</td></tr>
+          <tr><td>Unitranche: 500 × 5.50%</td><td class="fig">$27.5M</td><td class="fig">550 bp</td></tr>
+          <tr><td><strong>Difference</strong></td><td class="fig"><strong>$6.0M</strong></td><td class="fig"><strong>120 bp</strong></td></tr>
+        </tbody>
+      </table>
+      <p>The borrower pays $6.0M more each year for one negotiation, one set of documents, and typically no market flex. This 120 bp is an illustrative result. It is not the 162 bp market premium reported from PitchBook LCD data (S21).</p>
+      <p><strong>d.</strong> With first-out at $200M and last-out at $300M:</p>
+      <pre class="fig">l = (500 × 550 − 200 × 325) / 300 = 700 bp
+
+Recovery at V = $300M:
+  before   (300 − 125) / 375 = 46.7%
+  after    (300 − 200) / 300 = 33.3%</pre>
+      <p>Last-out's margin rises by 75 bp, but its recovery in this scenario falls by 13.3 points. Whether it is better off depends on the probability and severity of default that it assumes. The higher margin pays for standing behind $75M more senior money.</p>
+      <p><strong>Desk takeaway:</strong> a last-out margin means little without the first-out share beside it. Always ask for both.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 2. Is last-out the same as second lien?</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span></p>
+    <p>Use the two $500M structures from Problem 1, with first-out at $125M. The borrower defaults, the AAL waterfall is active, and distributable value is $300M.</p>
+    <p>a. Calculate the recovery for each class in both structures.</p>
+    <p>b. At what value does each junior class first receive a recovery? At what value is it paid in full?</p>
+    <p>c. A colleague says, "Last-out is just second-lien risk with a different name." Apollo Debt Solutions tells its investors that last-out pieces are "similar to second lien loans" (S4). Is your colleague right?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>a.</strong></p>
+      <table>
+        <thead><tr><th>Class</th><th>Claim</th><th>Paid</th><th>Recovery</th></tr></thead>
+        <tbody>
+          <tr><td>Unitranche first-out</td><td class="fig">$125M</td><td class="fig">$125M</td><td class="fig">100%</td></tr>
+          <tr><td>Unitranche last-out</td><td class="fig">$375M</td><td class="fig">$175M</td><td class="fig">46.7%</td></tr>
+          <tr><td>First lien</td><td class="fig">$400M</td><td class="fig">$300M</td><td class="fig">75%</td></tr>
+          <tr><td>Second lien</td><td class="fig">$100M</td><td class="fig">$0M</td><td class="fig">0%</td></tr>
+        </tbody>
+      </table>
+      <p>Total recovery is 60% in both structures. The documents change who bears the loss, not how much is lost.</p>
+      <p><strong>b.</strong></p>
+      <table>
+        <thead><tr><th>Junior class</th><th>First dollar of recovery</th><th>Paid in full</th></tr></thead>
+        <tbody>
+          <tr><td>Last-out</td><td class="fig">Value above $125M (25% of par)</td><td class="fig">$500M</td></tr>
+          <tr><td>Second lien</td><td class="fig">Value above $400M (80% of par)</td><td class="fig">$500M</td></tr>
+        </tbody>
+      </table>
+      <p><strong>c.</strong> Partly. Payment order is similar, because both stand behind a senior class. Three things differ:</p>
+      <ul>
+        <li><strong>Attachment point.</strong> In this example, last-out begins to recover at 25% of par, and the second lien at 80%. Last-out combines much of what would be first-lien risk with all of the second-lien risk.</li>
+        <li><strong>Source of priority.</strong> The second lien ranks behind a separate senior lien. Last-out shares one lien and is subordinated by contract, so its position depends on the AAL being enforced.</li>
+        <li><strong>Control.</strong> Blue Owl Capital Corporation says AALs typically give last-out lenders greater voting rights than the intercreditor agreements that often bind second-lien lenders (S2). Check the actual AAL. The Acreage AAL let first-out approve most changes alone (S6 § 4).</li>
+      </ul>
+      <p><strong>Desk takeaway:</strong> compare junior positions by attachment point, then by control rights. The label comes last.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 3. What is the activation date worth?</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span></p>
+    <p>Use the module's facility: $200M, with first-out at $80M and last-out at $120M. The timeline is illustrative:</p>
+    <table>
+      <thead><tr><th>Day</th><th>Event</th></tr></thead>
+      <tbody>
+        <tr><td class="fig">0</td><td>A payment default occurs and continues</td></tr>
+        <tr><td class="fig">10</td><td>The agent receives $30M from the borrower and applies it ratably to principal</td></tr>
+        <tr><td class="fig">15</td><td>The agent receives a written activation notice from the required first-out lenders</td></tr>
+        <tr><td class="fig">200</td><td>A final $60M is distributed</td></tr>
+      </tbody>
+    </table>
+    <p>First-out claims that the $30M should have been paid entirely to first-out.</p>
+    <p>a. Calculate recoveries if (A) the ratable payment stands, and (B) first-out is right. How much is in dispute?</p>
+    <p>b. For what range of final distributions is the dispute worth nothing? What is the most it can be worth?</p>
+    <p>c. How would the U.S. Well Services AAL and the Acreage AAL each treat the $30M?</p>
+    <p>d. What documents do you request first?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>a.</strong></p>
+      <table>
+        <thead><tr><th></th><th>First-out</th><th>Last-out</th></tr></thead>
+        <tbody>
+          <tr><td><strong>A. Ratable payment stands</strong></td><td class="fig">12 + 60 = $72M, 90.0%</td><td class="fig">18 + 0 = $18M, 15.0%</td></tr>
+          <tr><td><strong>B. First-out first</strong></td><td class="fig">30 + 50 = $80M, 100.0%</td><td class="fig">0 + 10 = $10M, 8.3%</td></tr>
+        </tbody>
+      </table>
+      <p>In A, first-out is still owed 80 − 12 = $68M on Day 200, so it takes all $60M. In B it is owed $50M, and last-out receives the remaining $10M. <strong>The dispute is worth $8M.</strong></p>
+      <p><strong>b.</strong> In A, first-out needs a final distribution of $68M to be paid in full. At $68M or more, first-out recovers 100% either way, and last-out ends with the same total. The dispute is then worth nothing. If the final distribution is $50M or less, the dispute is worth its maximum, which is the $18M that last-out received on Day 10.</p>
+      <p>So the activation date has value only when final proceeds may not cover first-out's remaining balance. Lenders should be expected to fight over the date in the same cases in which they disagree about value.</p>
+      <p><strong>c.</strong></p>
+      <ul>
+        <li><strong>U.S. Well Services (S5).</strong> An Event of Default was a Waterfall Triggering Event, but no activation notice had been received by Day 10. Until activation, §§ 6 to 8 sent principal payments to the credit agreement's own application. If that application is ratable, as assumed here, an ordinary prepayment supports result A. If the $30M was Proceeds of Collateral, § 5(b) applied the first-out-first order "at all times", which supports result B. The case therefore turns on where the $30M came from. An asset sale is the hardest version: its cash is proceeds of collateral, but it may also be a mandatory prepayment under § 7. Each side would cite its own section.</li>
+        <li><strong>Acreage (S6).</strong> Section 5(b) applied first-out-first "in all cases regardless of whether an Event of Default has occurred and is continuing". That gives result B, and neither the date nor the source of cash matters.</li>
+      </ul>
+      <p><strong>d.</strong> Request these in order:</p>
+      <ol>
+        <li>The AAL's trigger, activation, turnover, and Proceeds of Collateral provisions.</li>
+        <li>The activation notice, with proof of when the agent received it.</li>
+        <li>The source of the $30M: sale documents, bank records, and any lien release.</li>
+        <li>The agent's payment instructions and register entries for Day 10.</li>
+        <li>Any waiver, forbearance, or cure that might mean the default was not "continuing".</li>
+      </ol>
+      <p><strong>Desk takeaway:</strong> delay in sending an activation notice can cost first-out money. Last-out should document the source of every payment it receives after a default.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 4. What does "paid in full" cost?</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span></p>
+    <p>The $200M borrower is in chapter 11, and the business is worth $120M. Last-out wants to credit bid its $120M claim and take ownership. First-out's position is:</p>
+    <ul>
+      <li>$80M of principal and $2M of accrued interest and costs.</li>
+      <li>A $20M cash reserve for indemnity claims. Third parties have threatened lawsuits in writing against first-out over the loan, but no court has ruled.</li>
+    </ul>
+    <p>After negotiation, the parties agree on a $12M reserve. This amount is illustrative, and matches the combined reserves in RadioShack (S9). Assume the borrower contributes no other cash.</p>
+    <p>a. How much cash must last-out pay at closing under each reserve amount?</p>
+    <p>b. What is last-out's economic recovery at closing, and if the $12M reserve is later released in full?</p>
+    <p>c. Would the two filed AALs support first-out's demand for a reserve?</p>
+    <p>d. Last-out's counsel says, "RadioShack establishes that AALs are enforceable in bankruptcy." First-out's counsel says, "Ion Media settles it." Assess both statements.</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>a.</strong> A credit bid uses debt in place of cash, but only for the bidder's own claim. The senior class must still be paid in cash.</p>
+      <table>
+        <thead><tr><th>Reserve</th><th>Cash at closing</th></tr></thead>
+        <tbody>
+          <tr><td>None</td><td class="fig">$82M</td></tr>
+          <tr><td>$12M, agreed</td><td class="fig">$94M</td></tr>
+          <tr><td>$20M, demanded</td><td class="fig">$102M</td></tr>
+        </tbody>
+      </table>
+      <p><strong>b.</strong> Last-out receives a business worth $120M and pays $94M.</p>
+      <pre class="fig">At closing:                120 − 94       = $26M    21.7% of $120M
+If the reserve is released: 120 − 94 + 12 = $38M    31.7% of $120M</pre>
+      <p>The reserve moves $12M of value into a contingent claim, for as long as the litigation lasts. At $20M, last-out's recovery at closing would fall to $18M, or 15.0%.</p>
+      <p><strong>c.</strong> Largely yes, on these facts. The amount could still be contested, and so could whether a written threat counts as an asserted claim. In both AALs, "Paid in Full" includes cash collateral for indemnification obligations "that have been asserted or threatened", in an amount the agent reasonably determines in good faith. Both exclude Unasserted Contingent Obligations, which are contingent obligations with no claim pending or asserted in writing (S5, S6 § 1).</p>
+      <p>Both also allow a last-out credit bid only with the required first-out lenders' consent, or if its cash proceeds pay the first-out priority obligations in full at closing (S5, S6 § 3(h)). Written threats therefore put first-out in a stronger position than a general concern about future claims.</p>
+      <p><strong>d.</strong> Both statements go too far.</p>
+      <table>
+        <thead><tr><th>Authority</th><th>What it supports</th><th>What it does not support</th></tr></thead>
+        <tbody>
+          <tr><td>RadioShack, term loan (S10)</td><td>The court applied an AAL to bar last-out objections that only a secured creditor could make</td><td>A general rule. The parties had consented to jurisdiction, and Davis Polk says the issue was not covered in a precedential ruling</td></tr>
+          <tr><td>RadioShack, ABL (S9)</td><td>The court said it would respect first-out's contingent indemnity rights through a reserve</td><td>A ruling on the AAL. The parties settled, and Paul Hastings says it is not binding precedent</td></tr>
+          <tr><td>Ion Media (S11)</td><td>Second-lien waivers in an intercreditor agreement were enforced</td><td>A holding on AALs. The case involved two liens and a conventional intercreditor agreement</td></tr>
+          <tr><td>§ 510(a) (S12)</td><td>Subordination agreements are enforced to the extent nonbankruptcy law allows</td><td>A finding that a particular AAL is a subordination agreement. An AAL that says so is evidence of intent, and the court still decides</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Desk takeaway:</strong> value a last-out credit bid on cash required at closing, including reserves. "Principal plus accrued interest" is only the starting point.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 5. Who pays post-petition interest?</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span></p>
+    <p>The $200M borrower files for bankruptcy. Collateral is worth $120M and stays at that value. The case lasts one year. First-out's all-in rate is 8.00% (illustrative), with no compounding. Compare the unitranche with a split structure that has an $80M first lien and a $120M second lien on the same collateral.</p>
+    <p>a. In the split structure, does the first-lien claim accrue post-petition interest? What does each class recover?</p>
+    <p>b. In the unitranche, does interest accrue on the claim against the debtor?</p>
+    <p>c. Calculate first-out and last-out recoveries in three cases:</p>
+    <ol>
+      <li>The AAL is enforced, and its waterfall includes post-petition interest.</li>
+      <li>The AAL's priority is enforced for principal, but not for post-petition interest.</li>
+      <li>The AAL is not applied at all, and the lenders share ratably.</li>
+    </ol>
+    <p>d. How much of first-out's recovery depends on the AAL? What drafting would you look for?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>a.</strong> Yes. The first-lien claim of $80M is oversecured by $40M. One year of interest is 80 × 8.00% = $6.4M, which fits within the $120M of collateral value.</p>
+      <ul>
+        <li>First lien: $86.4M.</li>
+        <li>Second lien: 120 − 86.4 = $33.6M, or 28.0% of its claim.</li>
+      </ul>
+      <p><strong>b.</strong> No, on Gibson Dunn's analysis. The unitranche is one claim of $200M against $120M of collateral, so it is undersecured, and no interest accrues on any part of it (S8). Davis Polk lists the same question as unresolved (S10). First-out's coverage of 1.5 times does not change this, because first-out does not have a separate secured claim against the debtor.</p>
+      <p><strong>c.</strong> Total proceeds are $120M in every case.</p>
+      <table>
+        <thead><tr><th>Case</th><th>First-out</th><th>% of $80M principal</th><th>Last-out</th><th>% of $120M principal</th></tr></thead>
+        <tbody>
+          <tr><td>1. AAL enforced, including interest</td><td class="fig">$86.4M</td><td class="fig">108.0%</td><td class="fig">$33.6M</td><td class="fig">28.0%</td></tr>
+          <tr><td>2. AAL enforced for principal only</td><td class="fig">$80.0M</td><td class="fig">100.0%</td><td class="fig">$40.0M</td><td class="fig">33.3%</td></tr>
+          <tr><td>3. AAL not applied</td><td class="fig">$48.0M</td><td class="fig">60.0%</td><td class="fig">$72.0M</td><td class="fig">60.0%</td></tr>
+        </tbody>
+      </table>
+      <p>Case 1 pays the same dollars as the split structure, but the source is different. A first-lien lender is paid interest on its claim against the debtor. First-out is paid from last-out's share, under a contract.</p>
+      <p>Case 3 is a boundary for the analysis, not a forecast. Even if a bankruptcy court declined to apply the AAL, first-out might still have a contract claim against last-out for turnover under nonbankruptcy law.</p>
+      <p><strong>d.</strong> In this example, $32.0M of principal recovery depends on the AAL's priority (80.0 − 48.0), and another $6.4M depends on its interest clause. Look for three provisions:</p>
+      <ul>
+        <li><strong>Post-petition amounts stated expressly.</strong> Both filed AALs cover amounts accruing after filing "whether or not such amounts are allowed or allowable" (S5, S6 § 1). This matters because Davis Polk cites Ionosphere Clubs, in which a subordination agreement's terms did not entitle lenders to § 506(b) post-petition interest (S10).</li>
+        <li><strong>A § 510(a) statement.</strong> Both AALs include one (S5, S6 § 3(j)).</li>
+        <li><strong>Separate classification.</strong> Both AALs have the parties agree that first-out and last-out secured claims will be separately classified (S5, S6 § 3(i)). The court is not bound to accept this.</li>
+      </ul>
+      <p><strong>Desk takeaway:</strong> in a unitranche, first-out's coverage ratio measures its position against last-out. It does not measure its position against the debtor.</p>
+    </details>
+  </article>
+
+  <details class="source-card">
+    <summary>Answer Key</summary>
+    <table>
+      <thead><tr><th>Problem</th><th>Key results</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>625 bp; $2.8125M; $6.0M or 120 bp; 700 bp, with recovery falling from 46.7% to 33.3%</td></tr>
+        <tr><td>2</td><td>100% / 46.7% vs. 75% / 0%; first recovery above $125M vs. $400M</td></tr>
+        <tr><td>3</td><td>$8M in dispute; worth nothing at $68M or more; maximum $18M at $50M or less</td></tr>
+        <tr><td>4</td><td>$82M / $94M / $102M in cash; 21.7% at closing; 31.7% if the reserve is released</td></tr>
+        <tr><td>5</td><td>$86.4M / $33.6M; $80.0M / $40.0M; $48.0M / $72.0M</td></tr>
+      </tbody>
+    </table>
+    <p>Educational material. Not legal or investment advice.</p>
+  </details>
+</section>

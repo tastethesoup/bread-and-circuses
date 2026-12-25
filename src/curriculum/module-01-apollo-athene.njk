@@ -1,0 +1,56 @@
+---
+layout: layouts/curriculum.njk
+title: "Apollo + Athene: Permanent Capital, FABNs, and the Insurance Balance Sheet"
+description: "Module 1 of the Credit and Fed Desk Private Credit Curriculum. Permanent capital, FABNs, Iowa priority, the 61% vs 19% private-credit split, and the 3Q 2026 spread bridge."
+permalink: /curriculum/module-01-apollo-athene/
+ogTitle: "Module 1: Apollo + Athene"
+ogImage: /assets/og/module-01-apollo-athene.png
+moduleJs: /assets/js/module-01.js
+---
+<article class="curr-wrap">
+  <p class="curr-eyebrow">CREDIT &amp; FED DESK · PRIVATE CREDIT CURRICULUM · MODULE 01</p>
+  <h1>Apollo + Athene: Permanent Capital, FABNs, and the Insurance Balance Sheet</h1>
+  <p class="curr-meta">Data as of Sep 30, 2026 · 4 Video Chapters (~16 min) · Live Spread Bridge Calculator · 28 Primary Sources · Printable Desk Brief</p>
+
+  <section class="lo-box" aria-labelledby="lo-heading">
+    <h2 id="lo-heading">Learning objectives</h2>
+    <ol>
+      <li><strong>LO1:</strong> Map the capital sources that fund Athene (annuities vs. funding agreements) and explain why the combination is called "permanent capital."</li>
+      <li><strong>LO2:</strong> Trace a FABN end-to-end: AAIA (Iowa insurer) → Funding Agreement → Athene Global Funding (Delaware trust) → institutional noteholders → asset deployment.</li>
+      <li><strong>LO3:</strong> Explain the ratings arbitrage (A1/A+/A+ vs. Baa1/A-/BBB+) and operational vs. financial leverage treatment.</li>
+      <li><strong>LO4:</strong> Reconcile Athene's broad (~61%) and narrow (~19%, $61B net) definitions of private credit.</li>
+      <li><strong>LO5:</strong> Identify the related-party origination channel (16 Apollo platforms) and the five linked stress fractures of the funding-agreement book.</li>
+    </ol>
+  </section>
+
+  <nav class="chapter-nav" aria-label="Module chapters">
+    <a href="#ch01">Ch. 1: Balance Sheet &amp; ACRA</a>
+    <a href="#ch02">Ch. 2: FABN &amp; § 507C.42</a>
+    <a href="#ch03">Ch. 3: 61% vs. 19% &amp; Spread Bridge</a>
+    <a href="#ch04">Ch. 4: Maturity &amp; 5 Stresses</a>
+    <a href="#desk-brief">Desk Cheat Sheet</a>
+    <a href="#problems">5 Analyst Problems</a>
+    <a href="#sources">Primary Sources</a>
+  </nav>
+
+  {% include "curriculum/m01-ch01.njk" %}
+  {% include "curriculum/m01-ch02.njk" %}
+  {% include "curriculum/m01-ch03.njk" %}
+  {% include "curriculum/m01-ch04.njk" %}
+  {% include "curriculum/m01-desk-brief.njk" %}
+  {% include "curriculum/m01-problems.njk" %}
+  {% include "curriculum/m01-sources.njk" %}
+</article>
+
+<aside class="drawer" id="clause-drawer" hidden>
+  <button type="button" class="drawer-close" id="clause-drawer-close">Close</button>
+  <h2>Offering memorandum clause</h2>
+  <p id="clause-drawer-body"></p>
+</aside>
+
+<noscript>
+  <section class="calc" aria-labelledby="noscript-calc">
+    <h2 id="noscript-calc">Case A static table (JavaScript off)</h2>
+    <p>3Q 2026 defaults. NIS 1.38%. Net spread 1.06%. Annual SRE $3,374M. Return 15.7%. Ticket $5.30M. Break-even cost of funds 5.11%.</p>
+  </section>
+</noscript>

@@ -1,0 +1,101 @@
+<section class="chapter" id="ch01">
+  <h2>Chapter 1: Borrower Simplicity vs. Traditional 1L/2L and BSL Architecture</h2>
+  <figure class="video-slot chapter-video" id="ch-01">
+    <p class="video-caption">Chapter 1 of 4 · 3:22 · Cues V1.1-V1.4, V2.3</p>
+    <video controls preload="metadata" poster="/assets/curriculum/module-04/video/module-04-ch01-poster.png">
+      <source src="/assets/curriculum/module-04/video/module-04-ch01.mp4" type="video/mp4">
+      <track kind="captions" src="/assets/curriculum/module-04/video/module-04-ch01.vtt" srclang="en" label="English" default>
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 1 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-04-ch01.mp4 at /assets/curriculum/module-04/video/ to replace this poster frame.</p>
+    </div>
+  </figure>
+
+  <div class="prose">
+    <p>A unitranche is one loan to the borrower and two positions to the lenders. The borrower sees one agreement, one agent, one blended rate, one covenant package, and one lien. A traditional first-lien / second-lien stack uses two credit agreements and an intercreditor agreement. The borrower is a party to that intercreditor agreement (S8).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1A: Traditional 1L/2L vs. Unitranche</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> $200M borrower example</p>
+    <div class="curr-toggle" role="group" aria-label="Credit structure">
+      <button type="button" data-structure="traditional" aria-pressed="true">Traditional 1L / 2L Stack</button>
+      <button type="button" data-structure="unitranche" aria-pressed="false">Unitranche Facility</button>
+    </div>
+    <div class="diagram-panel" id="structure-traditional">
+      <svg viewBox="0 0 1200 675" role="img" aria-labelledby="v12-title v12-desc">
+        <title id="v12-title">Traditional first-lien / second-lien stack</title>
+        <desc id="v12-desc">A borrower signs separate first-lien and second-lien credit agreements. An intercreditor agreement ranks the two liens.</desc>
+        <rect x="450" y="40" width="300" height="70" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="600" y="82" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="20">BORROWER</text>
+        <rect x="120" y="180" width="360" height="140" fill="#DBE6E3" stroke="#1F6E6C" stroke-width="3"></rect>
+        <text x="300" y="230" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">First-lien credit agreement</text>
+        <text x="300" y="260" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="16">own rate, own covenants</text>
+        <rect x="720" y="180" width="360" height="140" fill="#EDE0DF" stroke="#8B2635" stroke-width="3"></rect>
+        <text x="900" y="230" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">Second-lien credit agreement</text>
+        <text x="900" y="260" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="16">own rate, own covenants</text>
+        <rect x="120" y="380" width="360" height="80" fill="#DBE6E3" stroke="#1F6E6C" stroke-width="3"></rect>
+        <text x="300" y="428" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">FIRST LIEN</text>
+        <rect x="720" y="380" width="360" height="80" fill="#EDE0DF" stroke="#8B2635" stroke-width="3"></rect>
+        <text x="900" y="428" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">SECOND LIEN (hatched in print key)</text>
+        <line x1="480" y1="420" x2="720" y2="420" stroke="#111827" stroke-width="3"></line>
+        <line x1="480" y1="428" x2="720" y2="428" stroke="#111827" stroke-width="3"></line>
+        <text x="600" y="470" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="16">Intercreditor agreement ranks the liens; borrower is a party</text>
+        <text x="80" y="540" fill="#111827" font-family="Inter, sans-serif" font-size="16">Market flex: the arranger may change price or terms if investors will not buy</text>
+        <text x="80" y="570" fill="#111827" font-family="Inter, sans-serif" font-size="16">Non-uniform prepayment: repay the cheaper debt first, average cost of remaining debt rises</text>
+      </svg>
+      <p class="curr-source">Source: Gibson Dunn, Nov 2018 (S8).</p>
+    </div>
+    <div class="diagram-panel" id="structure-unitranche" hidden>
+      <svg viewBox="0 0 1200 675" role="img" aria-labelledby="v13-title v13-desc">
+        <title id="v13-title">Unitranche facility</title>
+        <desc id="v13-desc">Two credit agreements merge into a single unitranche credit agreement with one lien. A separate revolver sits beside it.</desc>
+        <rect x="450" y="40" width="300" height="70" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="600" y="82" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="20">BORROWER</text>
+        <rect x="300" y="180" width="600" height="140" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="600" y="230" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">ONE CREDIT AGREEMENT</text>
+        <text x="600" y="260" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="16">one agent, one blended rate, one covenant package</text>
+        <rect x="300" y="380" width="600" height="80" fill="#FAF9F6" stroke="#1E3A5F" stroke-width="3"></rect>
+        <text x="600" y="428" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18">ONE LIEN</text>
+        <line x1="200" y1="520" x2="1000" y2="520" stroke="#475569" stroke-width="3" stroke-dasharray="12 8"></line>
+        <text x="600" y="550" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="16">AAL BOUNDARY: no second document is visible to the borrower</text>
+        <text x="80" y="600" fill="#111827" font-family="Inter, sans-serif" font-size="16">No market flex (typical). Uniform prepayment. Revolver usually separate.</text>
+        <rect x="940" y="180" width="200" height="80" fill="#EFECE6" stroke="#475569" stroke-dasharray="8 6"></rect>
+        <text x="1040" y="226" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14">Revolver</text>
+      </svg>
+      <p class="curr-source">Source: Gibson Dunn, Nov 2018 (S8).</p>
+    </div>
+    <details class="view-data">
+      <summary>View data</summary>
+      <table>
+        <thead><tr><th>Feature</th><th>Traditional 1L / 2L</th><th>Unitranche</th></tr></thead>
+        <tbody>
+          <tr><td>Borrower documents</td><td>Two credit agreements plus intercreditor</td><td>One credit agreement</td></tr>
+          <tr><td>Liens</td><td>Two ranked liens</td><td>One lien</td></tr>
+          <tr><td>Market flex</td><td>Typical on syndicated first lien</td><td>No market flex (typical, S8)</td></tr>
+        </tbody>
+      </table>
+    </details>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 1B: Market Spread and Public BDC Portfolio Context</h3>
+    <p><span class="stamp stamp--tag">REPORTED BY KADENWOOD CAPITAL</span></p>
+    <ul>
+      <li>New-issue private credit spread: <span class="fig">502 bp</span> (<span class="fig">+162 bp</span> premium over syndicated loans, 3 months to Aug 31, 2026; S21).</li>
+      <li>Middle-market EBITDA scale: ARCC definition <span class="fig">$10M-$250M</span> (S1). BCRED weighted average portfolio company EBITDA <span class="fig">$264M</span> at Dec 31, 2025, excluding quoted and asset-backed investments (S3).</li>
+    </ul>
+    <p>Do not print a syndicated spread level. The source gives the premium only.</p>
+    <details>
+      <summary>Expandable BDC Unitranche Schedule</summary>
+      <ul>
+        <li><strong>Ares Capital (ARCC, S1):</strong> <span class="fig">$11,239M</span> unitranche loans at fair value = <span class="fig">38.1%</span> of <span class="fig">$29,484.8M</span> total investments (Dec 31, 2025).</li>
+        <li><strong>Blue Owl Capital Corp. (OBDC, S2):</strong> <span class="fig">50%</span> of first-lien debt (denominator is first-lien debt, not total investments; Dec 31, 2025).</li>
+        <li><strong>Blackstone Private Credit Fund (BCRED, S3):</strong> Does not disclose unitranche share; footnotes last-out loans as earning higher rates due to first-out payment priority.</li>
+        <li><strong>Apollo Debt Solutions BDC (ADS, S4):</strong> Does not disclose unitranche share; risk factor states last-out pieces are "similar to second lien loans."</li>
+      </ul>
+      <p>Do not place the ARCC and OBDC bars on one axis. Their denominators differ.</p>
+    </details>
+  </div>
+</section>
