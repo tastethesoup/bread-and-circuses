@@ -1,0 +1,89 @@
+<section class="chapter" id="analyst-problems">
+  <h2>Five Analyst Mechanism Problems</h2>
+  <p>Each stem states every input you need. Amounts are in USD millions unless noted. Payments fall at year end. Final figures are rounded to two decimals; carry full precision between steps. Model figures are <span class="stamp stamp--tag">ILLUSTRATIVE</span>. Work each problem before reading its solution.</p>
+  <p><button type="button" class="problem-toggle" id="toggle-solutions">Show / Hide All Solutions</button></p>
+
+  <article class="problem">
+    <h3>Problem 1. Footnote to balance sheet</h3>
+    <p>Five companies disclose leases not yet commenced: Microsoft $364.6B, Meta $355.73B, Amazon $164.922B and Alphabet $130.5B, all at Sep 30, 2026, and Oracle $263B at Nov 30, 2026. The Federal Reserve separately reports that such leases exceed $1 trillion for seven firms, with data through the second quarter of 2026.</p>
+    <p>Separately, and <span class="stamp stamp--tag">ILLUSTRATIVE</span>: a hyperscaler signs a data-center lease with 15 annual payments of $1,000M. The first is due one year after commencement. The building is under construction. The discount rate at commencement is 6%.</p>
+    <p>(a) Compute the five-company sum and Microsoft's share of it. (b) What lease liability does the hyperscaler record on the day it signs? (c) What does it record at commencement, and what share of the undiscounted total is that? (d) Why is the sum in (a) not the Fed's number?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>(a)</strong> <span class="stamp stamp--tag">DERIVED</span> 364.6 + 355.73 + 164.922 + 130.5 + 263 = <strong>$1,278.75B</strong>. Microsoft's share is 364.6 / 1,278.752 = <strong>28.51%</strong>.</p>
+      <p><strong>(b)</strong> <strong>Zero.</strong> ASC 842-20-25-1 requires recognition at the commencement date, when the lessor makes the asset available. Until then ASC 842-20-50-3(b) requires disclosure.</p>
+      <p><strong>(c)</strong> <span class="stamp stamp--tag">ILLUSTRATIVE</span> Undiscounted payments are 15 × 1,000 = $15,000M. Present value is 1,000 × (1 - 1.06^-15) / 0.06 = <strong>$9,712.25M</strong>, or <strong>64.75%</strong> of the undiscounted total. The other $5,287.75M is imputed interest. The payment due in year 15 has a present value of only $417.27M.</p>
+      <p><strong>(d)</strong> The dates differ (Sep 30 and Nov 30, 2026 against the second quarter). The company sets differ (the Fed's seven include Broadcom and Nvidia). Company wording differs too: Oracle reports "additional lease commitments". The sum supports the Fed's order of magnitude and nothing more.</p>
+      <p><strong>Desk takeaway:</strong> find the footnote total, then discount it before comparing it with debt.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 2. Spread saving and covenant headroom</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> An SPV borrows $4,000M at 7.4%, repaid in six level annual payments. The sponsor's unsecured debt would yield an assumed 15.0%. The customer contract supplies $1,000M a year for debt service. The loan requires a debt service coverage ratio of at least 1.15x.</p>
+    <p>(a) Compute annual debt service and coverage. (b) Compute the spread gap and the first-year interest saving. (c) By how much can annual contract cash fall before the covenant trips? (d) Does the saving measure value created by the SPV?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>(a)</strong> The annuity factor is (1 - 1.074^-6) / 0.074 = 4.7082. Debt service is 4,000 / 4.7082 = <strong>$849.57M</strong>. Coverage is 1,000 / 849.57 = <strong>1.18x</strong>.</p>
+      <p><strong>(b)</strong> 15.0% - 7.4% = <strong>760 bp</strong>. On the opening balance, 760 bp × 4,000 = <strong>$304.00M</strong>. The saving shrinks each year as the balance amortizes.</p>
+      <p><strong>(c)</strong> Minimum contract cash is 1.15 × 849.57 = $977.01M. Headroom is <strong>$22.99M</strong>, or <strong>2.30%</strong> of contract cash. The covenant trips well before the borrower misses a payment, which would require a fall of $150.43M.</p>
+      <p><strong>(d)</strong> Not by itself. The lower rate reflects better collateral, a stronger payer and a dedicated cash flow. Those assets no longer support the sponsor's other creditors, whose claims become riskier. Part of the saving is a transfer from them.</p>
+      <p><strong>Desk takeaway:</strong> a 1.15x DSCR floor can trip while the contract still covers debt service.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 3. Trigger, percentage and cap</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> At the end of year 3, an SPV owes $2,213.36M. Its GPUs have a modeled value of $1,715.00M, and a stressed sale brings 25% less. A guarantor pays only if the lessee defaults <strong>and</strong> sale proceeds are below the debt. The payment is 72.5% of the debt minus sale proceeds, with a floor of zero and a cap of $600M.</p>
+    <p>(a) The lessee defaults. Compute proceeds, guarantee payment, recovery and loss. (b) Repeat with a cap of $200M. (c) Repeat (a) with a percentage of 85%. (d) The lessee keeps paying, but the lenders sell the GPUs anyway. Compute the loss. (e) In a default, what modeled GPU value makes the guarantee payment zero?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>Case</th><th>Proceeds</th><th>Guarantee</th><th>Recovery</th><th>Rate</th><th>Loss</th></tr></thead>
+        <tbody>
+          <tr><td>(a) 72.5%, cap $600M</td><td class="fig">$1,286.25M</td><td class="fig">$318.43M</td><td class="fig">$1,604.68M</td><td class="fig">72.5%</td><td class="fig">$608.67M</td></tr>
+          <tr><td>(b) 72.5%, cap $200M</td><td class="fig">$1,286.25M</td><td class="fig">$200.00M</td><td class="fig">$1,486.25M</td><td class="fig">67.1%</td><td class="fig">$727.11M</td></tr>
+          <tr><td>(c) 85%, cap $600M</td><td class="fig">$1,286.25M</td><td class="fig">$595.10M</td><td class="fig">$1,881.35M</td><td class="fig">85.0%</td><td class="fig">$332.00M</td></tr>
+          <tr><td>(d) No default</td><td class="fig">$1,286.25M</td><td class="fig">$0</td><td class="fig">$1,286.25M</td><td class="fig">58.1%</td><td class="fig">$927.11M</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p><strong>(a)</strong> Proceeds are 1,715.00 × 0.75 = 1,286.25. The guarantee is 72.5% × 2,213.36 - 1,286.25 = 318.43, below the cap. While the cap does not bind, recovery is fixed at 72.5% of the debt, and lenders keep the first 27.5% of loss.</p>
+      <p><strong>(b)</strong> The formula still gives 318.43, but the cap binds at 200.00.</p>
+      <p><strong>(c)</strong> 85% × 2,213.36 - 1,286.25 = 595.10, just under the $600M cap. A slightly weaker sale would make the cap bind.</p>
+      <p><strong>(d)</strong> The default condition fails, so the payment is zero. This is a liquidation mark. The lenders avoid it by not selling while the lessee pays.</p>
+      <p><strong>(e)</strong> Proceeds must reach 72.5% × 2,213.36 = $1,604.68M. The modeled value is 1,604.68 / 0.75 = <strong>$2,139.58M</strong>. Above that value, lenders bear the whole shortfall even though both triggers are met.</p>
+      <p><strong>Desk takeaway:</strong> read the trigger before the cap.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 4. When the contract ends before the loan</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> An SPV borrows $4,000M at 7.4%, repaid in six level annual payments of $849.57M. The GPUs cost $5,000M and lose 30% of their value each year. The customer contract pays $1,000M a year and ends after year 4. The customer performs in full and then leaves. A residual value guarantee pays only if the lessee defaults. A stressed sale brings 25% less than modeled value.</p>
+    <p>(a) Compute the debt balance and LTV at the end of year 4. (b) The SPV cannot find a new customer and sells the GPUs. Compute recovery and loss. (c) Does the guarantee pay? (d) What annual cash must a replacement contract supply to cover years 5 and 6 at 1.00x, as a share of the original?</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>(a)</strong> Balance = 4,000 × 1.074^4 - 849.57 × (1.074^4 - 1) / 0.074 = <strong>$1,527.57M</strong>. GPU value = 5,000 × 0.70^4 = $1,200.50M. LTV = <strong>1.27x</strong>.</p>
+      <p><strong>(b)</strong> Proceeds = 1,200.50 × 0.75 = $900.38M. Loss = 1,527.57 - 900.38 = <strong>$627.19M</strong>. Recovery is <strong>58.94%</strong>.</p>
+      <p><strong>(c)</strong> <strong>No.</strong> The lessee performed every obligation, so there is no default. This is how the depreciation-only case in Problem 3(d) turns into a realized loss.</p>
+      <p><strong>(d)</strong> $849.57M a year, or <strong>84.96%</strong> of the original $1,000M, for hardware that is four years old. DBRS's phrase for DDTL 4.5, "no refinancing or releasing risk", describes a loan built to avoid this position.</p>
+      <p><strong>Desk takeaway:</strong> a performing contract that ends before the loan can turn a paper mark into a realized loss.</p>
+    </details>
+  </article>
+
+  <article class="problem">
+    <h3>Problem 5. Two bankruptcies</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> An SPV owns GPUs and leases them to OfftakeCo on hell-or-high-water terms with monthly rent. SponsorCo owns the SPV, operates the equipment and consolidates the SPV. SponsorCo's guarantee covers only fraud, willful misconduct, misappropriation of collateral and a voluntary SPV bankruptcy filing. For eight months SponsorCo has swept the SPV's rent into its own operating account, and the SPV has no separate financial statements.</p>
+    <p>(a) Is the SPV's loan on SponsorCo's consolidated balance sheet? (b) SponsorCo files Chapter 11. Are the GPUs in its estate, and what could change the answer? (c) Can the SPV's lenders claim against SponsorCo for missed payments? (d) Instead, OfftakeCo files Chapter 11. Rent falls due on days 30, 60 and 90 after the order for relief, and OfftakeCo rejects the lease on day 100. What does § 365 provide? (e) Now assume SponsorCo is also the lessee named in a guarantee that pays 72.5% of the debt minus sale proceeds, capped at $600M. It defaults with $2,213.36M of debt outstanding. The GPUs are modeled at $1,715.00M, less a 25% distress discount and a further 5% for replacing the operator. Compute the guarantee payment and the lender loss, and compare them with a 25% discount alone.</p>
+    <details class="worked-solution solution-reveal">
+      <summary>Reveal Worked Solution &amp; Desk Takeaway</summary>
+      <p><strong>(a)</strong> <strong>Yes.</strong> The facts say SponsorCo consolidates the SPV. Bankruptcy remoteness does not change that. If recourse is limited to the SPV's assets, the debt belongs with non-recourse debt.</p>
+      <p><strong>(b)</strong> Section 541(a) brings SponsorCo's property into the estate, including its equity in the SPV. The GPUs belong to the SPV, so they should stay outside. The swept cash and missing financial statements weaken that position: commingling and ignored formalities are factors courts weigh in substantive consolidation. A court could merge the two estates. Ask for the cash records before relying on the non-consolidation opinion.</p>
+      <p><strong>(c)</strong> Not for ordinary nonpayment. The guarantee covers listed bad acts only. The cash sweep needs review as possible misappropriation of collateral, which is on the list.</p>
+      <p><strong>(d)</strong> OfftakeCo may assume or reject with court approval under § 365(a). The hell-or-high-water clause does not prevent this. Under § 365(d)(5), obligations first arising from or after day 60 must be performed until rejection unless the court orders otherwise, so the day-60 and day-90 rents are covered and the day-30 rent is not. Rejection on day 100 is a breach under § 365(g), and the SPV holds a damages claim. The lenders then look to the GPUs and any guarantee, and need liquidity for the gap. All of this assumes the agreement is a true lease, which counsel should confirm.</p>
+      <p><strong>(e)</strong> Proceeds = 1,715.00 × (1 - 30%) = $1,200.50M. Guarantee = 1,604.68 - 1,200.50 = <strong>$404.18M</strong>. Lender loss = <strong>$608.67M</strong>. With the 25% discount alone, the guarantee pays $318.43M and the loss is the same. The extra $85.75M of operator drag falls on the guarantor, because the formula restores lenders to 72.5% of the debt until the cap binds.</p>
+      <p><strong>Desk takeaway:</strong> consolidation, estate property, and guarantee triggers are three different questions.</p>
+    </details>
+  </article>
+</section>

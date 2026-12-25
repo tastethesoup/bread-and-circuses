@@ -17,17 +17,31 @@ function mustExist(rel) {
 
 mustExist("curriculum/index.html");
 mustExist("curriculum/module-01-apollo-athene/index.html");
+mustExist("curriculum/module-02-off-balance-sheet-ai-credit/index.html");
 mustExist("curriculum/module-04-unitranche-direct-lending/index.html");
 mustExist("assets/js/module-01-bridge.js");
+mustExist("assets/js/module-02-spv.js");
 mustExist("assets/js/module-04-aal.js");
 mustExist("assets/css/curriculum.css");
 
 const index = readFileSync(path.join(site, "curriculum/index.html"), "utf8");
 const m01 = readFileSync(path.join(site, "curriculum/module-01-apollo-athene/index.html"), "utf8");
+const m02 = readFileSync(path.join(site, "curriculum/module-02-off-balance-sheet-ai-credit/index.html"), "utf8");
 const m04 = readFileSync(path.join(site, "curriculum/module-04-unitranche-direct-lending/index.html"), "utf8");
 
-if (!index.includes("/curriculum/module-01-apollo-athene/") || !index.includes("/curriculum/module-04-unitranche-direct-lending/")) {
+if (
+  !index.includes("/curriculum/module-01-apollo-athene/") ||
+  !index.includes("/curriculum/module-02-off-balance-sheet-ai-credit/") ||
+  !index.includes("/curriculum/module-04-unitranche-direct-lending/")
+) {
   fail("curriculum index is missing a module link");
+}
+
+const m02Index = index.indexOf("/curriculum/module-02-off-balance-sheet-ai-credit/");
+const m01Index = index.indexOf("/curriculum/module-01-apollo-athene/");
+const m04Index = index.indexOf("/curriculum/module-04-unitranche-direct-lending/");
+if (!(m01Index < m02Index && m02Index < m04Index)) {
+  fail("curriculum index is not in numerical order: Module 1, Module 2, Module 4");
 }
 
 const m01Urls = [
@@ -89,10 +103,19 @@ const m04Urls = [
   "https://alpha-maven.com/story/private-credit/2026-year-end-review-private-credit-continues-to-keep-restructurings-out-of-court-legal-500",
 ];
 
+const m02Sources = JSON.parse(readFileSync(path.join(root, "src/_data/curriculum/module-02-sources.json"), "utf8"));
+const m02Urls = m02Sources.sources.flatMap((source) => source.links.map((link) => link.url));
+
 let m01Found = 0;
 for (const url of m01Urls) {
   if (m01.includes(url)) m01Found += 1;
   else fail(`Module 1 HTML missing URL ${url}`);
+}
+
+let m02Found = 0;
+for (const url of m02Urls) {
+  if (m02.includes(url)) m02Found += 1;
+  else fail(`Module 2 HTML missing URL ${url}`);
 }
 
 let m04Found = 0;
@@ -104,6 +127,7 @@ for (const url of m04Urls) {
 for (const [label, html] of [
   ["index", index],
   ["module 1", m01],
+  ["module 2", m02],
   ["module 4", m04],
 ]) {
   if (html.includes("\u2014") || html.includes("&mdash;") || html.includes("\u2013") || html.includes("&ndash;")) {
@@ -122,6 +146,19 @@ for (const token of [
   "Card 4.3",
 ]) {
   if (!m01.includes(token)) fail(`Module 1 HTML missing ${token}`);
+}
+
+for (const token of [
+  "module-02-ch01.mp4",
+  "module-02-ch02.mp4",
+  "module-02-ch03.mp4",
+  "module-02-ch04.mp4",
+  "spv-calculator",
+  "desk-brief",
+  "Problem 1",
+  "Problem 5",
+]) {
+  if (!m02.includes(token)) fail(`Module 2 HTML missing ${token}`);
 }
 
 for (const token of [
@@ -145,6 +182,41 @@ for (const vector of bridge.TEST_VECTORS) {
   const ok = keys.every((key) => Math.abs(got[key] - vector[key]) <= 0.011);
   if (ok) m01Pass += 1;
   else fail(`Module 1 Case ${vector.id} mismatch: ${JSON.stringify(got)} vs ${JSON.stringify(vector)}`);
+}
+
+const spv = await import(pathToFileURL(path.join(root, "src/assets/js/module-02-spv.js")).href);
+let m02Pass = 0;
+const m02Keys = [
+  "debt0",
+  "annual_debt_service",
+  "balance_t",
+  "gpu_value_t",
+  "ltv_t",
+  "dscr_contract",
+  "spread_gap_bp",
+  "annual_interest_saving_yr1",
+  "stressed_proceeds",
+  "rvg_payment",
+  "lender_recovery",
+  "lender_loss",
+  "recovery_rate",
+  "offtake_gap_years",
+  "balance_at_offtake_end",
+];
+for (const vector of spv.TEST_VECTORS) {
+  const got = spv.runVector(vector);
+  let ok = true;
+  for (const key of m02Keys) {
+    const expected = vector[key];
+    const actual = got[key];
+    if (expected === null) {
+      if (actual !== null) ok = false;
+      continue;
+    }
+    if (actual === null || Math.abs(actual - expected) > 0.011) ok = false;
+  }
+  if (ok) m02Pass += 1;
+  else fail(`Module 2 vector ${vector.id} mismatch: ${JSON.stringify(got)}`);
 }
 
 const aal = await import(pathToFileURL(path.join(root, "src/assets/js/module-04-aal.js")).href);
@@ -174,4 +246,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`Curriculum checks passed. Module 1 URLs ${m01Found}/${m01Urls.length}. Module 4 URLs ${m04Found}/${m04Urls.length}. Module 1 vectors ${m01Pass}/10. Module 4 vectors ${m04Pass}/9.`);
+console.log(`Curriculum checks passed. Module 1 URLs ${m01Found}/${m01Urls.length}. Module 2 URLs ${m02Found}/${m02Urls.length}. Module 4 URLs ${m04Found}/${m04Urls.length}. Module 1 vectors ${m01Pass}/10. Module 2 vectors ${m02Pass}/11. Module 4 vectors ${m04Pass}/9.`);

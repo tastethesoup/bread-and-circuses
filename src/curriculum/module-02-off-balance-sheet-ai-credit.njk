@@ -1,0 +1,57 @@
+---
+layout: layouts/curriculum.njk
+title: "Off-Balance-Sheet AI and Data-Center Financing"
+description: "Module 2 of the Credit and Fed Desk Private Credit Curriculum. SPVs, GPU-backed loans, residual value guarantees, offtakes, and who reports the debt."
+permalink: /curriculum/module-02-off-balance-sheet-ai-credit/
+ogTitle: "Module 2: Off-Balance-Sheet AI and Data-Center Financing"
+ogImage: /assets/og/module-02-off-balance-sheet.png
+moduleJs: /assets/js/module-02.js
+---
+<article class="curr-wrap">
+  <p class="curr-eyebrow">CREDIT &amp; FED DESK · PRIVATE CREDIT CURRICULUM · MODULE 02</p>
+  <h1>Off-Balance-Sheet AI and Data-Center Financing</h1>
+  <p class="curr-meta">4Q 2026 Market &amp; Filing Snapshot · Data as of Dec 25, 2026 · 4 Video Chapters · Live SPV Waterfall Calculator · 38 Primary Sources · Printable Desk Brief</p>
+  <p>
+    <a class="curr-btn" href="#spv-calculator">Jump to Calculator</a>
+    <a class="curr-btn" href="#desk-brief">Print 1-Page Desk Brief</a>
+    <a class="curr-btn" href="#analyst-problems">5 Analyst Problems</a>
+  </p>
+
+  <section class="lo-box" aria-labelledby="lo-heading">
+    <h2 id="lo-heading">Learning objectives</h2>
+    <ol>
+      <li>Explain why a signed lease can sit in the notes, undiscounted, until commencement (V1.1-V1.6).</li>
+      <li>Separate bankruptcy remoteness from ASC 810 consolidation on a GPU financing SPV (V2.1-V2.6).</li>
+      <li>Read a residual value guarantee by trigger, percentage, and cap, and distinguish maximum exposure from the recorded liability (V3.1-V3.7).</li>
+      <li>Trace sponsor and offtaker bankruptcy paths under 11 U.S.C. §§ 541 and 365, and test correlation across payer, hardware, and guarantor (V4.1-V4.6).</li>
+      <li>Run the illustrative SPV loss waterfall and the five-question diagnostic on a live structure.</li>
+    </ol>
+  </section>
+
+  <nav class="chapter-nav" aria-label="Module chapters">
+    <a href="#ch01">Ch. 1: The $3 Trillion Footnote</a>
+    <a href="#ch02">Ch. 2: Synthetic Investment Grade</a>
+    <a href="#ch03">Ch. 3: Residual Value Guarantees</a>
+    <a href="#ch04">Ch. 4: Where the Ring-Fence Breaks</a>
+    <a href="#spv-calculator">Calculator</a>
+    <a href="#clauses">Clauses</a>
+    <a href="#desk-brief">Desk Cheat Sheet</a>
+    <a href="#analyst-problems">5 Problems</a>
+    <a href="#sources">Sources</a>
+  </nav>
+
+  {% include "curriculum/m02-ch01.njk" %}
+  {% include "curriculum/m02-ch02.njk" %}
+  {% include "curriculum/m02-ch03.njk" %}
+  {% include "curriculum/m02-ch04.njk" %}
+  {% include "curriculum/m02-desk-brief.njk" %}
+  {% include "curriculum/m02-problems.njk" %}
+  {% include "curriculum/m02-sources.njk" %}
+</article>
+
+<noscript>
+  <section class="calc" aria-labelledby="noscript-calc">
+    <h2 id="noscript-calc">Verified case V3 (JavaScript off)</h2>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> Offtaker default, year 3. Debt $2,213.36M. GPU value $1,715.00M. Proceeds $1,286.25M. Guarantee $318.43M. Recovery $1,604.68M (72.5%). Loss $608.67M. Worked cases are in Problems 2 to 5.</p>
+  </section>
+</noscript>

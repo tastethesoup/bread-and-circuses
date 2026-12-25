@@ -685,6 +685,50 @@ h2 {
   margin: 0.85rem 0;
 }
 
+.two-up-m02 {
+  display: grid;
+  gap: 1rem;
+}
+
+.spv-scenarios {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.spv-scenarios label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--hairline);
+  margin-bottom: 0.4rem;
+}
+
+.spv-scenarios label:has(:checked) {
+  border-color: var(--navy);
+  background: var(--sand);
+}
+
+#spv-calculator select,
+#spv-calculator input[type="number"] {
+  min-height: 44px;
+}
+
+#spv-waterfall svg,
+#spv-paths svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .two-up-m02 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .bar-track {
   height: 12px;
   border: 1px solid var(--hairline);

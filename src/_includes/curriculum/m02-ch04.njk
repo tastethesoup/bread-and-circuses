@@ -1,0 +1,100 @@
+<section class="chapter" id="ch04">
+  <h2>Chapter 4: Where the Ring-Fence Breaks: Bankruptcy, Rejection and Correlation Risk</h2>
+  <figure class="video-slot chapter-video" id="ch-04">
+    <p class="video-caption">Chapter 4 of 4 · 4:24 · Cues V4.1-V4.6</p>
+    <p class="video-snapshot">4Q 2026 Market &amp; Filing Snapshot</p>
+    <video controls preload="metadata" poster="/assets/curriculum/module-02/video/module-02-ch04-poster.png">
+      <source src="/assets/curriculum/module-02/video/module-02-ch04.mp4" type="video/mp4">
+      <track kind="captions" src="/assets/curriculum/module-02/video/module-02-ch04.vtt" srclang="en" label="English" default>
+    </video>
+    <div class="video-fallback">
+      <p>Chapter 4 video is not yet in the media folder.</p>
+      <p class="fig">Drop module-02-ch04.mp4 at /assets/curriculum/module-02/video/ to replace this poster frame.</p>
+    </div>
+  </figure>
+
+  <div class="prose">
+    <p>Two different companies can go bankrupt in these deals. One is the sponsor, which operates the equipment. The other is the offtaker, which pays for it. Under section 541 of the Bankruptcy Code, a filing creates an estate made up of the debtor's legal and equitable interests in property. If the vehicle owns the GPUs and the customer contract, and is truly separate, those assets should stay outside the sponsor's estate (S27).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4A: Who filed? (V4.1)</h3>
+    <div class="curr-toggle" role="group" aria-label="Which company files">
+      <button type="button" data-m02-toggle="file" data-m02-value="sponsor" aria-pressed="true">Sponsor files</button>
+      <button type="button" data-m02-toggle="file" data-m02-value="offtaker" aria-pressed="false">Offtaker files</button>
+    </div>
+    <div class="diagram-panel" data-m02-panel="file" data-m02-value="sponsor">
+      <p>The estate holds the sponsor's own property (§ 541). SPV assets stay outside it if the SPV is truly separate.</p>
+    </div>
+    <div class="diagram-panel" data-m02-panel="file" data-m02-value="offtaker" hidden>
+      <p class="fracture">It can assume or reject the contract with court approval (§ 365). Rejection turns the rent stream into a damages claim.</p>
+    </div>
+    <p class="curr-source">Source: 11 U.S.C. § 541(a) (S27); 11 U.S.C. § 365(a) (S26).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4B: Reasoned and limited (V4.2)</h3>
+    <div class="two-up-m02">
+      <div class="diagram-panel">
+        <p><strong>True sale:</strong> did the assets leave the sponsor?</p>
+      </div>
+      <div class="diagram-panel">
+        <p><strong>Non-consolidation:</strong> would a court merge the SPV with the sponsor?</p>
+      </div>
+    </div>
+    <p class="fracture">What weakens separateness: commingled cash, ignored formalities, thin capital. True-sale and non-consolidation opinions are reasoned and limited, not an absolute guarantee (A05). The credit agreement requires an independent manager and separate books (S10, sections 5.13-5.14).</p>
+    <p class="curr-source">Source: Lucosky Brookman, Structured Finance Opinions (A05); DDTL 4.5 credit agreement (S10).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4C: Section 365 in the offtaker's case (V4.3)</h3>
+    <ol>
+      <li>Order for relief</li>
+      <li>Day 60: equipment-lease obligations must generally be performed until assumption or rejection (§ 365(d)(5))</li>
+      <li>Assume: cure and keep paying. Reject: treated as a breach; rent stream becomes a damages claim</li>
+    </ol>
+    <p>Hell-or-high-water binds the contract. It does not remove § 365.</p>
+    <p class="curr-source">Source: 11 U.S.C. § 365(a), (b), (d)(5), (g) (S26).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4D: Payer and operator (V4.4)</h3>
+    <div class="fracture">
+      <p><strong>Payer:</strong> downgrade weakens the rating; rejection stops the cash.</p>
+    </div>
+    <div class="fracture">
+      <p><strong>Operations:</strong> no cross-default to CoreWeave's insolvency; operator replacement; step-in rights for Meta or lenders.</p>
+      <p>Open diligence item: performance remedies in the Meta contract were not reviewed.</p>
+    </div>
+    <p class="curr-source">Source: Morningstar DBRS, Dec 11, 2026 (S17).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4E: One shock, three supports (V4.5)</h3>
+    <p><span class="stamp stamp--tag">ILLUSTRATIVE</span> In an AI spending downturn, the offtaker weakens, used GPU prices fall, and the guarantee is called, all at once.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Guarantee cap</th><th>Guarantee pays</th><th>Lender loss</th></tr></thead>
+        <tbody>
+          <tr><td class="fig">$600M</td><td class="fig">$318.43M</td><td class="fig">$608.67M</td></tr>
+          <tr><td class="fig">$200M</td><td class="fig">$200.00M</td><td class="fig">$727.11M</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Federal Reserve staff noted that off-balance-sheet leasing commitments and circular financing "could amplify losses if returns on AI investment were to disappoint." FOMC minutes, October 27-28, 2026 (S22).</p>
+    <p class="curr-source">Source: desk model; FOMC minutes, meeting of October 27-28, 2026 (S22).</p>
+  </div>
+
+  <div class="companion">
+    <h3 class="diagram-heading">Companion 4F: Five questions for any AI or data-center SPV (V4.6)</h3>
+    <ol>
+      <li>Payer: who pays, and what if they reject the contract?</li>
+      <li>Amortization: does contracted cash retire all the debt before the contract ends?</li>
+      <li>Guarantee: what trigger, percentage and cap? Does the guarantor share the downturn?</li>
+      <li>Parent: what does it owe, and is separateness real in practice?</li>
+      <li>Operations: who takes over, and how quickly?</li>
+    </ol>
+    <p>Test each alone. Then test them failing together.</p>
+    <p class="curr-source">Credit &amp; Fed Desk. Educational material, not legal or investment advice.</p>
+  </div>
+</section>

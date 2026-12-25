@@ -1,0 +1,69 @@
+<section id="desk-brief" class="printable-sheet printable-brief desk-brief">
+  <h2>Desk Cheat Sheet: AI and data-center SPVs</h2>
+  <p><button type="button" class="print-btn" id="print-brief">Print / Save PDF</button></p>
+  <p><strong>"Off balance sheet" has a different meaning for each party.</strong> A hyperscaler's signed lease stays in the footnotes until commencement. A neocloud's SPV debt is usually consolidated. A guarantor discloses a maximum exposure that can be far larger than its recorded liability. The ring-fence allocates loss. It does not decide who reports the debt. CoreWeave consolidates its bankruptcy-remote financing subsidiaries (S06).</p>
+
+  <h3>Five questions</h3>
+  <ol>
+    <li><strong>Payer.</strong> Who pays, and what if they reject the contract?</li>
+    <li><strong>Amortization.</strong> Does contracted cash retire all the debt before the contract ends?</li>
+    <li><strong>Guarantee.</strong> What trigger, percentage and cap? Does the guarantor share the downturn?</li>
+    <li><strong>Parent.</strong> What does it owe, and is separateness real in practice?</li>
+    <li><strong>Operations.</strong> Who takes over, and how quickly?</li>
+  </ol>
+
+  <h3>Who reports it</h3>
+  <ul>
+    <li>Signed lease: notes only, until commencement (ASC 842).</li>
+    <li>Controlled SPV debt: on the sponsor's consolidated balance sheet (ASC 810).</li>
+    <li>Guarantee: maximum in the notes, recorded liability shown separately (ASC 460).</li>
+  </ul>
+
+  <h3>Formulas</h3>
+  <ul class="fig">
+    <li>P = D0 × r / (1 - (1 + r)^-n)</li>
+    <li>DSCR = contract cash / P</li>
+    <li>LTV = B(t) / V(t)</li>
+    <li>Guarantee = min(cap, max(0, p × B - proceeds))</li>
+    <li>Loss = B - min(B, proceeds + guarantee)</li>
+  </ul>
+
+  <h3>Worked case, year 3 <span class="stamp stamp--tag">ILLUSTRATIVE</span></h3>
+  <table>
+    <thead><tr><th>Case</th><th>Guarantee</th><th>Loss</th></tr></thead>
+    <tbody>
+      <tr><td>Contract performs</td><td class="fig">$0</td><td class="fig">$0</td></tr>
+      <tr><td>Offtaker defaults</td><td class="fig">$318.43M</td><td class="fig">$608.67M</td></tr>
+      <tr><td>Prices fall, no default, sold anyway</td><td class="fig">$0</td><td class="fig">$927.11M</td></tr>
+    </tbody>
+  </table>
+  <p>Debt $2,213.36M; GPU value $1,715.00M; LTV 1.29x; guarantee 72.5% of debt less proceeds. The third row is a liquidation mark. Nothing forces a sale while the contract performs.</p>
+
+  <h3>Filed terms to compare against</h3>
+  <table>
+    <thead><tr><th>Item</th><th>Terms</th><th>Read it as</th></tr></thead>
+    <tbody>
+      <tr><td>Fed, November 2026</td><td class="fig">&gt; $1 trillion leases; &gt; $2 trillion take-or-pay and RVGs</td><td>Undiscounted. Not comparable with reported debt</td></tr>
+      <tr><td>CoreWeave DDTL 4.5</td><td class="fig">$4.347 billion; SOFR + 300 bp; 7.4% yield; 1.15x DSCR floor</td><td>Limited recourse, consolidated by CoreWeave</td></tr>
+      <tr><td>CoreWeave DDTL 5.5</td><td class="fig">$2.6 billion; Term SOFR + 550 bp; 1.35x DSCR floor</td><td>Full parent guarantee, so recourse debt</td></tr>
+      <tr><td>SpaceX master lease</td><td class="fig">about $43.6B financed at about 8.28%</td><td>15% initial rent; nominal purchase option</td></tr>
+      <tr><td>Broadcom guarantees</td><td class="fig">72.5%, $43B cap; 85%, $29B cap</td><td>Maximum exposure. Needs lessee default and a value shortfall</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Escalate if you find</h3>
+  <ul>
+    <li>A loan balance left when the contract ends.</li>
+    <li>A guarantor that sells the same hardware the loan is secured on.</li>
+    <li>Shared bank accounts, or no separate SPV books.</li>
+    <li>No named replacement operator, or site access that depends on the sponsor.</li>
+  </ul>
+
+  <h3>If someone files</h3>
+  <ul>
+    <li><strong>Sponsor:</strong> check title to the GPUs, cash commingling, step-in rights and who can run the site.</li>
+    <li><strong>Offtaker:</strong> performance duty from day 60 on equipment leases, § 365(d)(5). On rejection, a damages claim, then hardware, then guarantee.</li>
+    <li><strong>Ask counsel:</strong> is the agreement a true lease or a secured financing?</li>
+  </ul>
+  <p>4Q 2026 Market &amp; Filing Snapshot. Educational material, not legal, accounting or investment advice.</p>
+</section>
