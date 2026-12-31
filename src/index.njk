@@ -15,6 +15,7 @@ homePage: true
     <nav class="home-nav" aria-label="Sections">
       {% if lead %}<a href="{{ lead.url }}">Credit &amp; Fed Desk</a>{% endif %}
       {% if logLatest %}<a href="{{ logLatest.url }}">The LOG</a>{% endif %}
+      <a href="/curriculum/">Curriculum</a>
       <a href="/archive/">All posts</a>
       <a href="#on-the-name">On the name</a>
     </nav>
@@ -76,6 +77,25 @@ homePage: true
     </aside>
     {% endif %}
   </div>
+
+  <section class="home-curriculum" aria-labelledby="curriculum-heading">
+    <h2 class="home-label" id="curriculum-heading">Private Credit Curriculum</h2>
+    <ul class="home-index">
+      <li class="home-index__item">
+        <span class="home-index__date">MODULE 01</span>
+        <a class="home-index__title" href="/curriculum/module-01-apollo-athene/">Apollo + Athene: Permanent Capital, FABNs, and the Insurance Balance Sheet</a>
+      </li>
+      <li class="home-index__item">
+        <span class="home-index__date">MODULE 02</span>
+        <a class="home-index__title" href="/curriculum/module-02-off-balance-sheet-ai-credit/">Off-Balance-Sheet AI and Data-Center Financing</a>
+      </li>
+      <li class="home-index__item">
+        <span class="home-index__date">MODULE 04</span>
+        <a class="home-index__title" href="/curriculum/module-04-unitranche-direct-lending/">Unitranche and Direct Lending Instruments vs. Bank/Syndicated Loans</a>
+      </li>
+    </ul>
+    <a class="home-more" href="/curriculum/">Curriculum &rarr;</a>
+  </section>
 
   {% include "partials/on-the-name.njk" %}
 </div>

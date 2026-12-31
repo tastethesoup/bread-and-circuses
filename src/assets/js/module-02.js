@@ -109,7 +109,7 @@ function waterfallSvg(o) {
   const cap = $("#spv-waterfall-cap");
   if (b === 0) {
     if (cap) cap.textContent = "No debt is outstanding at the event year.";
-    return `<svg viewBox="0 0 ${W} 60" role="img" aria-label="No debt outstanding"><text x="${L}" y="36" font-family="Inter, sans-serif" font-size="16" fill="#475569">Loan repaid. Nothing to recover.</text></svg>`;
+    return `<svg viewBox="0 0 ${W} 60" role="img" aria-label="No debt outstanding"><text x="${L}" y="36" font-family="Newsreader, Georgia, serif" font-size="16" fill="#5f594c">Loan repaid. Nothing to recover.</text></svg>`;
   }
   const performing = o.stressed_proceeds === null;
   const parts = performing
@@ -132,7 +132,7 @@ function waterfallSvg(o) {
   const legend = parts
     .map(
       ([label, v, fill], i) =>
-        `<rect x="${L}" y="${136 + i * 28}" width="18" height="18" fill="${fill}" stroke="${label === "Lender loss" ? "#8B2635" : "#1F6E6C"}"/><text x="${L + 28}" y="${151 + i * 28}" font-family="Inter, sans-serif" font-size="16" fill="#111827">${label}</text><text x="${L + w}" y="${151 + i * 28}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="16" fill="#111827">${money(v)}</text>`,
+        `<rect x="${L}" y="${136 + i * 28}" width="18" height="18" fill="${fill}" stroke="${label === "Lender loss" ? "#8B2635" : "#1F6E6C"}"/><text x="${L + 28}" y="${151 + i * 28}" font-family="Newsreader, Georgia, serif" font-size="16" fill="#1b1914">${label}</text><text x="${L + w}" y="${151 + i * 28}" text-anchor="end" font-family="Courier Prime, monospace" font-size="16" fill="#1b1914">${money(v)}</text>`,
     )
     .join("");
   if (cap) {
@@ -145,8 +145,8 @@ function waterfallSvg(o) {
       <pattern id="m02-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#EDE0DF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#8B2635" stroke-width="2.4" stroke-opacity=".5"/></pattern>
       <pattern id="m02-dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#DBE6E3"/><circle cx="4" cy="4" r="1.6" fill="#1F6E6C"/></pattern>
     </defs>
-    <text x="${L}" y="34" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#111827">Debt outstanding, year ${o.t}</text>
-    <text x="${L + w}" y="34" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="16" fill="#111827">${money(b)}</text>
+    <text x="${L}" y="34" font-family="Newsreader, Georgia, serif" font-size="16" font-weight="600" fill="#1b1914">Debt outstanding, year ${o.t}</text>
+    <text x="${L + w}" y="34" text-anchor="end" font-family="Courier Prime, monospace" font-size="16" fill="#1b1914">${money(b)}</text>
     ${bars}${legend}</svg>`;
 }
 
@@ -165,20 +165,20 @@ function pathsSvg() {
   const grid = [0, 0.5, 1]
     .map(
       (k) =>
-        `<line x1="${L}" x2="${W - R}" y1="${Y(top * k)}" y2="${Y(top * k)}" stroke="#D6D3CD"/><text x="${L - 8}" y="${Y(top * k) + 5}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="14" fill="#475569">${Math.round(top * k).toLocaleString("en-US")}</text>`,
+        `<line x1="${L}" x2="${W - R}" y1="${Y(top * k)}" y2="${Y(top * k)}" stroke="#cfc7b3"/><text x="${L - 8}" y="${Y(top * k) + 5}" text-anchor="end" font-family="Courier Prime, monospace" font-size="14" fill="#5f594c">${Math.round(top * k).toLocaleString("en-US")}</text>`,
     )
     .join("");
   const ticks = Array.from(
     { length: n + 1 },
     (_, t) =>
-      `<text x="${X(t)}" y="${H - 10}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#475569">${t}</text>`,
+      `<text x="${X(t)}" y="${H - 10}" text-anchor="middle" font-family="Courier Prime, monospace" font-size="14" fill="#5f594c">${t}</text>`,
   ).join("");
   const e = state.event_year;
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Debt ${money(balance(state, e))} against GPU value ${money(gpuValue(state, e))} in year ${e}">${grid}${ticks}
     <line x1="${X(e)}" x2="${X(e)}" y1="${T}" y2="${H - B}" stroke="#8B2635" stroke-width="2"/>
-    <polyline points="${line(balance)}" fill="none" stroke="#1E3A5F" stroke-width="3.5"/>
+    <polyline points="${line(balance)}" fill="none" stroke="#332f27" stroke-width="3.5"/>
     <polyline points="${line(gpuValue)}" fill="none" stroke="#1F6E6C" stroke-width="3.5" stroke-dasharray="8 6"/>
-    <circle cx="${X(e)}" cy="${Y(balance(state, e))}" r="5" fill="#1E3A5F"/><circle cx="${X(e)}" cy="${Y(gpuValue(state, e))}" r="5" fill="#1F6E6C"/></svg>`;
+    <circle cx="${X(e)}" cy="${Y(balance(state, e))}" r="5" fill="#332f27"/><circle cx="${X(e)}" cy="${Y(gpuValue(state, e))}" r="5" fill="#1F6E6C"/></svg>`;
 }
 
 function render() {

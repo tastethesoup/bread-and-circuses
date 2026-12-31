@@ -25,22 +25,34 @@
     {% endif %}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/curriculum.css">
     <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
   </head>
   <body class="curriculum-page">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="curr-sitebar">
-      <p class="curr-sitebar__brand"><a href="/">{{ site.title }}</a></p>
-      <nav class="curr-sitebar__nav" aria-label="Curriculum">
-        <a href="/curriculum/">Curriculum</a>
-        <a href="/archive/">All posts</a>
-      </nav>
-    </header>
-    <main id="main">
-      {{ content | safe }}
-    </main>
+    <div class="curr-paper">
+      {%- set lead = collections.desk | first %}
+      {%- set logLatest = collections.logWeeks | first %}
+      <header class="curr-masthead{% if mastheadFull %} curr-masthead--full{% endif %}">
+        <p class="curr-masthead__eyebrow">
+          <span>Curriculum</span>
+          <span>{{ site.domain }}</span>
+        </p>
+        <p class="curr-masthead__title"><a href="/">{{ site.title }}</a></p>
+        {% if mastheadFull %}<p class="curr-masthead__tagline">{{ site.description }}</p>{% endif %}
+        <nav class="curr-masthead__nav" aria-label="Sections">
+          {% if lead %}<a href="{{ lead.url }}">Credit &amp; Fed Desk</a>{% endif %}
+          {% if logLatest %}<a href="{{ logLatest.url }}">The LOG</a>{% endif %}
+          <a href="/curriculum/"{% if page.url == "/curriculum/" %} aria-current="page"{% endif %}>Curriculum</a>
+          <a href="/archive/">All posts</a>
+          <a href="/#on-the-name">On the name</a>
+        </nav>
+      </header>
+      <main id="main">
+        {{ content | safe }}
+      </main>
+    </div>
     <footer class="curr-footer">
       <p>Educational material. Not legal or investment advice. Illustrative figures are labelled.</p>
       <p><a href="/curriculum/">Curriculum index</a> · <a href="/">{{ site.title }}</a></p>
