@@ -341,8 +341,7 @@ h3,
 .video-slot,
 .calc,
 .problem,
-.desk-brief,
-.companion {
+.desk-brief {
   border: 1px solid var(--hairline);
   background: var(--card);
 }
@@ -431,6 +430,12 @@ h3,
   margin: 0.45rem 0 0;
   color: var(--slate);
   font-size: 13px;
+}
+
+/* Unboxed, like the home page sections. The 4px keeps focus outlines visible. */
+.companion {
+  margin: 32px -4px;
+  padding: 0 4px 4px;
 }
 
 .companion-grid {
@@ -713,7 +718,6 @@ select {
 .desk-brief,
 .problem {
   overflow-x: auto;
-  max-width: 100%;
 }
 
 .curr-wrap,
