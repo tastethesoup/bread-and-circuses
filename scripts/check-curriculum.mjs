@@ -241,9 +241,114 @@ for (const vector of aal.TEST_VECTORS) {
   else fail(`Module 4 vector ${vector.id} mismatch: ${JSON.stringify(got)}`);
 }
 
+const homepageFonts = ["Instrument Serif", "Newsreader", "Courier Prime"];
+const homepageFontLinks = ["Instrument+Serif", "Newsreader", "Courier+Prime"];
+const homepagePalette = ["#f7f4ec", "#e6e1d4", "#1b1914"];
+const bannedFontRes = [
+  /family=Inter(?:[:&"'\s>]|$)/i,
+  /family=IBM\+Plex/i,
+  /@import[^;{]*(?:\bInter\b|IBM[ +]Plex)/i,
+  /font-family\s*=\s*["'][^"']*\bInter\b/i,
+  /font-family\s*=\s*["'][^"']*IBM\s*Plex/i,
+  /font-family\s*:\s*[^;{}]*\bInter\b/i,
+  /font-family\s*:\s*[^;{}]*IBM\s*Plex/i,
+  /(?:^|[^\w-])font\s*:\s*[^;{}]*\bInter\b/i,
+  /(?:^|[^\w-])font\s*:\s*[^;{}]*IBM\s*Plex/i,
+  /--font-[\w-]+\s*:\s*[^;{}]*\bInter\b/i,
+  /--font-[\w-]+\s*:\s*[^;{}]*IBM\s*Plex/i,
+];
+
+function sitePathFromHref(href) {
+  const clean = String(href || "").split("?")[0].split("#")[0];
+  if (!clean || /^https?:\/\//i.test(clean) || clean.startsWith("//")) return null;
+  return clean.replace(/^\//, "");
+}
+
+function linkedStylesheets(html) {
+  const hrefs = [];
+  const re = /<link\b[^>]*>/gi;
+  let match;
+  while ((match = re.exec(html))) {
+    const tag = match[0];
+    if (!/rel\s*=\s*["'][^"']*stylesheet/i.test(tag)) continue;
+    const href = tag.match(/href\s*=\s*["']([^"']+)["']/i);
+    if (href) hrefs.push(href[1]);
+  }
+  return hrefs;
+}
+
+function bannedFontHit(text) {
+  return bannedFontRes.find((re) => re.test(text));
+}
+
+function rootTokenBlock(css) {
+  const match = css.match(/:root\s*\{([\s\S]*?)\}/);
+  return match ? match[1] : "";
+}
+
+const curriculumHtmlPages = [
+  ["index", index],
+  ["module 1", m01],
+  ["module 2", m02],
+  ["module 4", m04],
+];
+
+const curriculumCssHrefs = new Set();
+
+for (const [label, html] of curriculumHtmlPages) {
+  for (const token of homepageFontLinks) {
+    if (!html.includes(token)) fail(`${label} HTML missing homepage font ${token}`);
+  }
+  if (bannedFontHit(html)) {
+    fail(`${label} HTML loads Inter or IBM Plex`);
+  }
+  const sheets = linkedStylesheets(html);
+  if (!sheets.length) fail(`${label} HTML loads no stylesheet`);
+  for (const href of sheets) {
+    if (/fonts\.googleapis\.com/i.test(href) && bannedFontHit(href)) {
+      fail(`${label} font link loads Inter or IBM Plex`);
+    }
+    const rel = sitePathFromHref(href);
+    if (rel) curriculumCssHrefs.add(rel);
+  }
+}
+
+if (![...curriculumCssHrefs].some((rel) => rel.endsWith("curriculum.css"))) {
+  fail("curriculum pages do not load curriculum.css");
+}
+
+for (const rel of curriculumCssHrefs) {
+  const cssPath = path.join(site, rel);
+  if (!existsSync(cssPath)) {
+    fail(`missing curriculum stylesheet ${rel}`);
+    continue;
+  }
+  const css = readFileSync(cssPath, "utf8");
+  if (bannedFontHit(css)) fail(`${rel} loads Inter or IBM Plex`);
+  for (const font of homepageFonts) {
+    if (!css.includes(font)) fail(`${rel} missing homepage font ${font}`);
+  }
+  if (rel.endsWith("curriculum.css")) {
+    const tokens = rootTokenBlock(css);
+    if (!tokens) fail(`${rel} is missing a :root token block`);
+    const tokenText = tokens.toLowerCase();
+    for (const hex of homepagePalette) {
+      if (!tokenText.includes(hex)) {
+        fail(`${rel} tokens dropped homepage palette ${hex}`);
+      }
+    }
+    for (const font of homepageFonts) {
+      if (!tokens.includes(font)) fail(`${rel} tokens missing homepage font ${font}`);
+    }
+    if (/\bInter\b/i.test(tokens) || /IBM\s*Plex/i.test(tokens)) {
+      fail(`${rel} tokens load Inter or IBM Plex`);
+    }
+  }
+}
+
 if (failures.length) {
   console.error(failures.map((item) => `x ${item}`).join("\n"));
   process.exit(1);
 }
 
-console.log(`Curriculum checks passed. Module 1 URLs ${m01Found}/${m01Urls.length}. Module 2 URLs ${m02Found}/${m02Urls.length}. Module 4 URLs ${m04Found}/${m04Urls.length}. Module 1 vectors ${m01Pass}/10. Module 2 vectors ${m02Pass}/11. Module 4 vectors ${m04Pass}/9.`);
+console.log(`Curriculum checks passed. Module 1 URLs ${m01Found}/${m01Urls.length}. Module 2 URLs ${m02Found}/${m02Urls.length}. Module 4 URLs ${m04Found}/${m04Urls.length}. Module 1 vectors ${m01Pass}/10. Module 2 vectors ${m02Pass}/11. Module 4 vectors ${m04Pass}/9. Style check passed.`);
