@@ -292,6 +292,10 @@ body.home-page .home-log__past a {
   text-underline-offset: 0.2em;
 }
 
+.home-curriculum {
+  margin-top: 56px;
+}
+
 .home-quote {
   margin-top: 56px;
   padding-top: 28px;
